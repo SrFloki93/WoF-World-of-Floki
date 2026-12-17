@@ -1,0 +1,21 @@
+name: Sugerencia
+description: Una idea para mejorar WoF
+title: "[Sugerencia] "
+labels: ["sugerencia"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Qué te gustaría que hiciera
+      description: Contá la idea y para qué te serviría.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Cómo lo resolvés hoy (si lo resolvés)
+  - type: input
+    id: version
+    attributes:
+      label: Versión de WoF
+      placeholder: "Ej.: 0.69.0"

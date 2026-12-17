@@ -1,0 +1,316 @@
+# Cambios
+
+Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
+
+## 0.69.1
+- Mapa: vuelven a verse todos los íconos (flecha, misiones de Questie, números, rutas, puntos del juego). Estaban escondidos porque colgaban de la ventana invisible del mapa del juego.
+- Bolsa: usar un objeto con un toque ya no dispara el aviso "FlokiUI se ha bloqueado de una acción"; ahora se hace con un botón seguro del juego. En combate el juego no deja usar objetos desde la bolsa y se avisa.
+
+## 0.69.0
+- Acerca de: botón "Apoyá el proyecto" (con el logo de PayPal). Es solo un agradecimiento: nada se desbloquea donando, todo es gratis para todos. No hay avisos de donación dentro del juego.
+- El mapa usa Questie: la app ya no trae los paquetes de datos del mapa propio (FlokiUI_MapaDatos_*). Los puntos de interés propios (vuelo, portales, barcos) y los ! y ? de Floki UI no aparecen; con Questie los dibuja él.
+- Las actualizaciones se buscan en los Releases del repositorio público WoF-World-of-Floki.
+
+## 0.68.0
+- Bolsa: abre al instante con lo último que se vio (el botón Bolsas y la tecla B) y se actualiza en paralelo. Los datos viajan compactos (solo el objeto, la cantidad y las banderas; el nombre, el ícono y el precio los resuelve la app) y, después del estado completo, solo lo que cambió, con número de versión. La bolsa va primero que el chat en la tira, y la tira se lee más seguido mientras está abierta.
+- Bolsa: ya no frena al personaje. Abrir y cerrar no suelta el joystick, la cámara ni el correr automático; las ventanas de la bolsa no toman el foco. Solo se cierra con la X, la tecla B, Escape, o al cerrar el banco o el vendedor si se abrió desde ahí.
+- Bolsa: respuesta inmediata. Mover, usar, separar y destruir se ven al instante; el casillero queda "en proceso" (semitransparente) hasta que el juego confirma, y si no confirma en 3 segundos o confirma otra cosa, vuelve al estado real. Se redibuja solo lo que cambia, sin tocar la grilla mientras arrastrás; los íconos se cargan en segundo plano con caché.
+- Bolsa: arrastrar lleva el objeto con el dedo (soltar en otro casillero mueve o intercambia, sobre el mismo objeto junta la pila, fuera de la ventana cancela); doble toque usa o equipa; un toque elige y muestra la info; mantener abre el menú, dentro de la misma ventana y siempre entero. Columnas y tamaño de íconos automáticos según el ancho, y en horizontal la info va a la derecha.
+- Mapa: ahora es el mapa del juego de verdad, adaptado al celular, no una copia. Llena la pantalla sin deformarse, con zoom de 1x a 3x (botones + y −, o dos dedos) y arrastre. Questie y los puntos numerados de las misiones se dibujan solos, con sus tarjetas (por ejemplo, los objetivos y el progreso). Un toque corto en un ícono muestra su tarjeta y la deja fija; en un lugar vacío entra a la zona; mantener apretado aleja un nivel o, con zoom, ofrece Marcar acá.
+- Mapa: botón grande Poner flecha en cada tarjeta. Si hay TomTom usa la suya; si no, una flecha propia que muestra la distancia y se borra al llegar. El destino queda marcado en el mapa y el minimapa, y tocarlo permite quitarlo. Barra de abajo con tus coordenadas y las del dedo, Objetivos de misiones, Seguimiento y Cerrar. Con Questie, Floki UI ya no dibuja sus propios ! y ?.
+
+## 0.67.0
+- Nombre e identidad nuevos: la app se llama WoF y adentro dice "WoF - World of Floki" (carga, inicio y Acerca de). Ícono nuevo con el escudo de SrFloki (adaptativo, con versión de color único para los temas de Android 13+).
+- Pantalla de carga con el personaje y el nombre; la de inicio muestra al personaje junto al título.
+- Acerca de: personaje y botones grandes de TikTok y Kick (abren la app de la red o el navegador); en pantallas anchas, el banner completo. Incluye el crédito de Winlator con su licencia y enlace.
+- Al actualizar desde la versión anterior, las cuentas guardadas se borran una vez (cambió el formato cifrado): la app pide usuario y contraseña de nuevo.
+
+## 0.66.0
+- Aviso de actualización: al abrir la app (y cada 24 horas) mira si hay una versión nueva en GitHub y te muestra qué trae con los botones Descargar y Más tarde. Nunca instala nada sola. En Actualizaciones: buscar sí/no, Buscar ahora y la versión instalada. Después de actualizar sale "Se actualizó a la versión X" con las novedades.
+- Acerca de y Agradecimientos: autor, derechos y las licencias de lo que la app usa (Winlator, Wine, Box64, DXVK, Mesa…).
+- Guía: los textos de la sugerencia son cortos y con el nombre concreto ("Crear: Ágata de maná", "Falta: Veneno instantáneo", "Renovar: Escudo de agua", "Comprar: Munición"). Se acabó "No tenés: creala ahora, sin apuro".
+- Los consejos de la rama ya no salen en pantalla ni en combate: están solo en la ventana de la Guía, solo de lo que ya aprendiste, y se apagan con "Consejos de la rama".
+- Objetos creados por rango: el mago con una gema de maná vieja (Ágata, Jade, Citrino, Rubí, Esmeralda, Zafiro) no vuelve a crear otra; vale cualquier rango que puedas usar a tu nivel. Igual para brujo y comida/agua.
+- Las contraseñas guardadas se cifran con código reescrito (mismo formato: tus cuentas se siguen leyendo).
+
+## 0.65.0
+- Chat: pestaña nueva "Me afecta" con lo que te pegan, te curan o te ponen (rojo daño, verde cura, violeta perjuicios, celeste beneficios, naranja controles). Botones Me afecta / Lo que hice / Todo; el nombre del jugador se toca para susurrarle.
+- Al morir sale "Te mataron": quién fue, los últimos golpes con la vida que te quedaba y el daño por autor y por hechizo; Copiar al chat y Ver en Me afecta.
+- En los ajustes del chat: mostrar el resumen al morir y cuántos segundos guardar (5 a 30). Solo se procesa el combate si la pestaña está a la vista o el resumen está prendido.
+
+## 0.64.0
+- Niveles de ayuda con diferencia visible: Aprendiendo muestra debajo de la sugerencia el porqué corto y, fuera de combate, un consejo por minuto (se cierra a los 8 s o tocándolo); Normal, solo el nombre; Experto, nada.
+- La sugerencia se queda 0,8 s (Aprendiendo), 0,5 s (Normal) o 0,3 s (Experto); se puede fijar en Guía.
+
+## 0.63.0
+- Bolsa: tocar un objeto ya no lo usa: lo marca con borde dorado y abajo muestra su información (como el tooltip del juego), con Usar/Equipar, Comparar, Separar, Crear botón, Vincular y Destruir.
+- Doble toque usa o equipa; mantener apretado abre el menú; arrastrar un objeto a otro casillero lo mueve o lo cambia. Tocar afuera o cerrar la bolsa suelta la selección.
+- La bolsa habla con el juego por teclas internas: ya no escribe nada en el chat.
+
+## 0.62.0
+- El Cerebro usa datos de AzerothCore (archivo nuevo CerebroDatos): no sugiere aturdir, asustar, enraizar ni silenciar a lo que es inmune, mirando el número de criatura de tu objetivo.
+- Abalorios, guantes y cinturones con "Usar": se reconocen por su efecto real (daño, aguante, maná, cura).
+- Aviso nuevo "Tenés N hechizos para entrenar" según tu clase, nivel y bando (reemplaza a WhatsTraining).
+- Puntaje de equipo propio para comparar piezas, y los avisos de procs revisados contra el cliente y AzerothCore.
+
+## 0.61.0
+- Mapa: el punto que marcás ahora es un pin dorado propio (se acabó el círculo oscuro). Pasá el dedo por encima para ver las coordenadas; mantené apretado para borrarlo.
+- Misiones en el mapa: "!" amarillo para las que podés tomar (gris si te falta poco nivel, azul si son diarias) y "?" donde entregar las terminadas.
+- Áreas de los objetivos de las misiones de tu registro, de color por misión; tocá una para ver el cartel con el progreso. Se borran al cumplir el objetivo, y también se ven (más tenues) en el minimapa.
+- Puntos de interés: mazmorras y bandas con su nivel, puntos de vuelo, portales, barcos y zepelines. Botón Capas para elegir qué ver.
+- Los datos de misiones vienen de AzerothCore y se cargan solo del continente que mirás; /floki estado muestra la memoria antes y después de abrir el mapa.
+
+## 0.60.0
+- El aro cambia solo de página según tu forma o actitud (druida: humanoide, gato, gato en sigilo, oso, lechuza o árbol; guerrero: sus tres actitudes; pícaro en sigilo; sacerdote en Sombras), también en combate. Las otras clases tienen una sola página.
+- Al armar las páginas del druida feral, cada función queda en la misma posición en todas las formas: 1 ataque principal, 2 generador, 3 remate, 4 área, 5 interrupción.
+- Casilleros fijos: un hueco puede quedar igual en todas las páginas.
+
+## 0.59.0
+- Lectura de descripciones con una descripción propia y oculta (no molesta a otros addons) y guardada para no repetirse.
+
+## 0.58.0
+- Bolsa nueva en la app: ventana flotante que movés y estirás, con pestañas (Todo, Equipo, Consumibles, Misión, Materiales, Basura, Banco), buscador, Ordenar, Separar y Vender basura.
+- Tocá un objeto para usarlo o equiparlo; mantenelo apretado para Usar, Equipar, Separar, Crear botón, Vincular en chat o Destruir (siempre pregunta).
+- Engranaje: columnas, tamaño de íconos, transparencia y borde por calidad. Se apaga en Interfaz > Bolsa.
+
+## 0.57.0
+- Guía: la sugerencia se queda 0,5 s (no parpadea); el poder grande se marca aparte en el aro y se esconde a los 10 s.
+- Gato y pícaro: Destripar/Ruptura y Rugido/Picadillo ya no se desincronizan; la Mordedura solo con los dos firmes.
+- Sin varita caminando ni con un bicho encima.
+
+## 0.56.0
+- Menús: fondo sin transparencia, letra de siempre (aunque el celu tenga otra puesta) y al achicarlos ya no se cortan.
+- Chat: Global solo en su pestaña, sin copias en "Sistema", repetidos ocultos 10 minutos e ignorados que sí se ignoran.
+- Chat: mantené apretado un mensaje para silenciar, ignorar, susurrar, invitar o copiar.
+- Guía: nunca sugiere algo en enfriamiento; si te pegan de cerca y peleás de lejos, primero sacátelo de encima.
+
+## 0.55.0
+- Los mensajes de otros addons y del sistema ahora llegan al chat, en la pestaña general y en "Sistema", con sus colores.
+
+## 0.54.0
+- Arreglado: los avisos alrededor del personaje salían blancos. Ahora cada uno tiene su color, su halo y sus partículas.
+
+## 0.53.0
+- El centro del aro reacciona en las diez clases: habilidades listas, procs importantes (con su tiempo) y 67 momentos clave de cada rama, con diseños nuevos.
+- Cada tipo se puede apagar en el menú del aro, y los momentos se pueden probar 10 segundos en los avisos.
+
+## 0.52.0
+- El aro "Clase" volvió a estar animado, como antes. Una habilidad habilitada reemplaza el adorno del centro mientras dura.
+- El escudo de JcJ se puede mover, agrandar y ocultar en el modo edición, con la opción de aplicar la misma posición a todos los marcos.
+
+## 0.51.0
+- Los avisos de refuerzo ya no se apagan a los 3 segundos: duran lo que dura el efecto, con su contador.
+- Si el efecto se gasta o se cae antes, el aviso se apaga en el acto.
+
+## 0.50.0
+- El botón del centro recuperó su diseño, quieto.
+- Habilidades que se habilitan: su efecto aparece alrededor del centro (aunque no las tengas en el aro) y también en su botón.
+- Si lo que hay que apretar está en otra pestaña, se enciende su número.
+- Se fue el destello viejo del centro cuando entraba un proc.
+
+## 0.49.0
+- Avisos de procs nuevos, para las 10 clases: un dibujo a cada lado de tu personaje y solo el botón que se aprovecha. Reemplazan a Cheese.
+- Habilidades que se habilitan (Abrumar, Ejecutar, Disparo mortal…): un efecto en su botón, con el tiempo en el borde.
+- El aro en reposo queda limpio, sin llamas ni brillos: gasta y calienta menos.
+- Probar: WoF > Interfaz > Aro > "Avisos del personaje y efectos del aro", o escribí /floki avisos.
+
+## 0.48.0
+- "¿Estoy listo?" y la guía reconocen pociones, comida, vendas y frascos de cualquier nivel; la piedra de salud solo se pide si hay un brujo. Probar: con pociones chicas en la bolsa.
+- Botón grande "Salir" en vehículos, robots y Control mental. Probar: una misión de vehículo.
+- Muestra de avisos nuevos: escribí /floki avisos (Presteza del depredador y Abrumar, 10 segundos).
+
+## 0.47.1
+- Guía: los objetos salen con nombre e ícono; "lo que sigue" no queda vacío ni dice Atacar; caminando no pide varita ni nada que haya que lanzar. Probar: pícaro Asesinato y un lanzador caminando.
+- Guía: Potenciar arma de runas solo en momentos de daño; la piedra de alma va al que cura (a vos si estás solo); chamán: Ráfaga de lava después de Choque de llamas.
+
+## 0.47.0
+- Guía nueva: decide según la situación (vida, maná, enemigos, procs, grupo, JcJ) para las 10 clases y todas las ramas. Solo sugiere. Probar: peleá y leé el porqué en la ventana de la guía.
+- Tercer círculo de borde rojo para la emergencia (piedra de salud o poción). Probar: bajá de 35% de vida con una en la bolsa.
+- La primera vez pregunta cuánto conocés la rama; se cambia en la guía, junto con consumibles, poderes grandes y cuándo avisar. Probar: contestá y mirá los ajustes.
+- Recuerda venenos, piedras de brujo, armas del chamán, tótems, mascota, munición, frascos y componentes. Probar: sacate algo y mirá la sugerencia fuera de combate.
+- /cerebro dice cuánto cuesta pensar mientras peleás.
+
+## 0.46.0
+- Sugerencia: ya no se dibuja un círculo sin ícono, y si un ícono no se pudo leer se vuelve a intentar. En la edición, los círculos muestran dos poderes tuyos. Probar: peleá con un muñeco y mirá que los dos tengan dibujo.
+- Sugerencia: opción nueva "Orden" (en la guía, Cómo se muestra): principal arriba o abajo, o a la izquierda o la derecha. Probar: cambiala y mirá que el más grande cambie de lado.
+- JcJ: escudo de tu facción (o de todos contra todos) con borde neón en jugador, objetivo, foco, objetivo del objetivo, grupo y banda; en tu marco, cuenta atrás cuando se está por apagar; y escudo en las placas de jugadores enemigos ya vistos. Probar: activá y desactivá el JcJ.
+- Aro: mantené el dedo quieto sobre un casillero y salen Quitar, Cambiar (elegís de una lista) y Mover a otra pestaña. Probar: las tres cosas.
+- Aro: arrastrar de un casillero a otro los cambia de lugar; si lo soltás afuera vuelve solo (antes quedaba como botón suelto). Probar: arrastrá uno afuera.
+- Aro: candado "Aro bloqueado" en la configuración del aro. En combate los cambios quedan en espera y se aplican al salir. Probar: con el candado puesto y en pelea.
+
+## 0.45.0
+- Estilo Neón de los marcos rehecho: cada barra es una cápsula de neón con puntas redondeadas que no se deforman, relleno brillante, centro casi blanco, reflejo de vidrio, borde claro y halo de luz. La parte vacía queda oscura.
+- Se fueron las rayitas verticales (venían del halo anterior) y las rayas del escudo en Neón.
+- Curas, escudos, DoTs y daño recibido, también en cápsulas. El borde del marco ahora aparece solo cuando avisa algo (perjuicio, objetivo, combate o poca vida).
+
+## 0.44.0
+- Marcos de personaje, objetivo, foco, grupo y banda con 3 estilos para elegir en Interfaz > Marcos: Clásico (los del juego), Minimalista (el de antes) y Neón nuevo. Se aplica al recargar.
+- Neón: cada barra es un tubo de luz con halo suave sobre fondo verde muy oscuro. Vida con el color de la clase y recurso según su tipo (maná azul, ira roja, energía dorada, poder rúnico celeste, enfoque naranja).
+- Neón, lo que mueve la vida: curas que vienen en verde, escudos, el pedazo de vida perdido queda un instante en rojo y se apaga, tus DoTs con el color de su escuela (sangrado rojo oscuro, sombras violeta, naturaleza verde, fuego naranja) y un destello verde al recibir una cura.
+- Neón: debajo del 30 % de vida el borde late en rojo, más rápido debajo del 15 %. En grupo y banda el borde toma el color del perjuicio que podés quitar (magia azul, maldición violeta, veneno verde, enfermedad marrón).
+- Cada efecto del Neón se apaga por separado. En la banda (25 a 40 marcos) vienen reducidos por defecto (sin brillos ni animaciones); se suben con "Efectos completos en la banda".
+- Animaciones nativas del juego y texturas fijas: nada corre por cuadro, no suma calor.
+
+## 0.43.1
+- Arreglado un error al tocar la pantalla en modo edición (desborde de pila en el buscador de marcos) y un bloqueo de las placas de nombre en combate.
+- Menos avisos internos al dibujar el chat.
+
+## 0.43.0
+- Guía e Interfaz Floki ahora las dibuja la app, igual que el chat: letra grande, se mueven del título, se estiran de la esquina y se acuerdan de dónde y de qué tamaño las dejaste. FlokiUI solo les pasa los datos y aplica lo que tocás.
+- Fondo verde oscuro en todas las ventanas de la app (chat, ajustes, guía, interfaz y menús), con bordes neón.
+- Guía: íconos grandes, número de prioridad grande y cada poder en su color (verde: ya · dorado: en espera · gris: ahora no · oscuro: no lo tenés). "Armar pestañas" en morado.
+- Menú de jugador para el dedo: dejá apretado un retrato, un miembro del grupo o un nombre del chat. Susurrar, invitar, inspeccionar, comerciar, duelo, seguir, foco, marcas de banda, amigos, ignorar, echar, líder, salir, restablecer estancias y dificultades. Nunca se abre el menú chiquito del juego.
+- Al cambiar de rama de talentos (doble especialización o reasignar puntos) cada rama conserva sus pestañas: al volver, quedan como las dejaste. Una rama nueva se arma con la Guía. Se acabaron los "?" rojos.
+- Aro: los íconos siguen redondos con un borde neón fino del color de tu rama (sin el aro dorado). La marca de la guía ya no es un círculo blanco gigante: el mismo borde se enciende y late suave; se apaga en Guía > Ajustes.
+- Texto de combate: se va MSBT y se usa el del juego con la letra Bangers (licencia libre OFL, incluida). En Interfaz > Combate elegís qué ves de lo que hacés y de lo que te entra (daño, curas con nombre, absorciones, esquivas, beneficios) y el tamaño. Los números sobre el enemigo toman la letra al volver a entrar con el personaje, no con un /reload.
+- Calor y menús trabados: si hay una caja de texto abierta, la app la cierra antes de mandar una tecla; las teclas no se quedan apretadas; y FlokiUI anota cada falla (una sola vez) y apaga la parte que falla seguido. Se anotan también la memoria y el CPU de cada minuto.
+- Línea negra de arriba: sin espejo (filas de datos fuera de pantalla), ya en 0.42.1.
+
+## 0.42.1
+- Fuera la franja repetida de arriba: los datos del addon quedaron fuera de la pantalla y el juego se ve entero, sin estirar ni repetir imagen.
+
+## 0.42.0
+- Un solo estilo para todo, "Floki / Zoro": negro verdoso, verde, dorado y morado. En la app, en las ventanas del juego y en la Guía.
+- Interruptores en vez de casillas y de "Sí/No", deslizadores con perilla dorada y listas para elegir (ya no hay que tocar hasta dar la vuelta).
+- Interfaz Floki ordenada en nueve pestañas: Pantalla, Aro, Placas, Marcos, Combate, Mapa, Bolsa, Chat y Guía.
+- Un "?" al lado de las opciones que necesitan explicación.
+- Los ajustes de la app también en pestañas: Juego, Controles, Chat, Cuentas, Motor y Más.
+- La Guía con prioridades numeradas, lo recomendado en morado, "¿Estoy listo?" en verde, dorado y rojo, y sus ajustes agrupados.
+- Desde la Interfaz Floki podés abrir los ajustes de controles y del chat de la app (con el chat de la app prendido).
+- Arreglada la línea negra del borde de arriba: el juego vuelve a ocupar toda la pantalla.
+
+## 0.41.0
+- Chat nuevo, de la app: una burbuja que arrastrás a cualquier borde y un panel que se lee y se usa con el dedo.
+- Pestañas General, Comercio, Hermandad, Grupo/Banda, Susurros y Sistema; podés armar las tuyas.
+- Susurros como en un teléfono: una conversación por persona, aviso en la burbuja y vibración.
+- Escribís con el teclado del celular, con autocorrector y dictado. Un toque, un mensaje.
+- Respuestas rápidas con tus frases y gestos.
+- Filtro de spam e ignorados sin límite. Dejá el dedo en un mensaje para susurrar, invitar, ver o ignorar. Ignorar acá oculta los mensajes, pero no frena invitaciones ni duelos.
+- Peleando, el chat se achica solo y avisa solo por susurros, grupo y banda.
+- Tocá un objeto, hechizo o logro enlazado y ves su ficha.
+- El chat del juego queda escondido; se vuelve a mostrar en WoF → Ajustes del chat.
+- Reemplaza a STFU, WIM e IgnoreMore: antes de sacarlos, la app guarda una copia y trae tus ignorados y susurros.
+- La base de objetos es de AzerothCore (azerothcore.org). ¡Gracias!
+
+## 0.40.3
+- Chat nuevo: rectángulo de puntas redondeadas con el verde de la app, letra con sombra y, al principio de cada mensaje, qué es (Decir, Grito, Hermandad, Grupo, Banda, Susurro, Comercio...). Se apaga con «Chat limpio» en Interfaz.
+## 0.40.2
+- Los dos círculos de la guía van sin letras: el de ahora es más grande y tiene el borde grueso.
+- Podés ponerlos uno al lado del otro o uno arriba del otro (WoF → Guía → Ajustes).
+- Se fueron los textos que ensuciaban la pelea: se quitó el cartel «Ahora / Luego», que repetía lo de los círculos, y el aro ya no escribe nombres arriba. Queda el destello del botón central.
+## 0.40.1
+- Rendimiento: la app le avisa a Android cuánto le cuesta cada cuadro al juego, para que le dé un núcleo grande cuando le hace falta y lo deje descansar cuando no.
+- El modo juego del celular ya no puede cambiar la resolución ni los cuadros, que romperían los botones y la guía.
+## 0.40.0
+- Guía: ahora son dos círculos, "1 AHORA" y "2 SIGUIENTE". Tocás el que quieras. Si tocás el 1, el 2 pasa al 1; si tocás el 2, el 1 se queda donde está y entra otro en el 2.
+- No cambian mientras los tocás ni más rápido de lo que da tiempo a tocarlos.
+- La guía ya no pide Rezo de alivio (ni otro de los que se ponen en alguien) si ya lo tiene quien lo recibiría, aunque lo haya puesto otro.
+- Botón Esc: cierra lo que esté abierto y, cuando no queda nada, suelta el objetivo. Ya no abre el menú del juego.
+## 0.39.1
+- Guía: se fue la tira de botones. Ahora hay un solo círculo, arriba de los números de las pestañas, con lo que conviene hacer. Si querés, lo tocás y sale; si no, no pasa nada. Nada se tira solo: un toque tuyo es una acción.
+- Funciona igual peleando y sin pelear, y mientras lo tocás no cambia. Si se queda sin noticias del juego se apaga y no se puede tocar.
+- Sobre el aro de poderes y los números de las pestañas queda solo un aro que marca dónde está. El cartel «Ahora / Luego» ahora solo informa.
+- El círculo se mueve y se agranda desde el editor de la interfaz, y se apaga en los ajustes de la guía ("Botón para tocar la sugerencia").
+## 0.39.0
+- Escudos: se cuentan los de cualquier clase aunque el juego no diga quién los puso, se reconocen los que no están en la lista por su descripción, y ahora se ven también sobre las placas.
+- El objetivo queda siempre fijo: tocar la pantalla o girar la cámara no lo suelta. Se quitó el botón Fijar; Esc cierra ventanas y suelta el objetivo.
+- Diagnóstico del calor (Ajustes de la app, apagado): grabar temperatura, cuadros y procesador mientras jugás, y permitir que la PC mida sola cambiando una cosa por vez.
+## 0.38.0
+- Calor: la app tiene ahora su propio freno de cuadros (60, o el que elijas en WoF), así el celular no dibuja de más aunque el del juego falle. Sin pelea, los efectos del aro se mueven más tranquilos.
+- Gráficos recomendados nuevos (se aplican una vez): distancia, partículas y texturas al máximo, lo demás en medio. Si nunca elegiste resolución, arranca en 1600 de ancho.
+- Barras de vida sobre las cabezas: el estilo Neón es más fino y van más arriba, para que se vea el cuerpo entero. En Interfaz podés elegir la altura.
+- Mapa y minimapa: vos sos una flecha que apunta hacia donde mirás, y tu grupo son círculos del color de su clase.
+- Escudos: se ven también los de maná, y el Escudo sacro del paladín aparece desde que está puesto.
+- Guía: no pide lo que ya tenés puesto (Rezo de alivio), avisa qué perjuicio quitarte con la mejor versión (Suprimir enfermedad antes que Curar), te dice qué hacer con el aliado que elegiste, saca beneficios a jugadores enemigos, reacciona si te pegan varios y cambia más despacio.
+- Guía de sacerdote Disciplina: con la vida llena sugiere Penitencia como daño.
+- Cartel de la guía: fuera de combate, tocarlo tira lo que muestra, esté o no en tus pestañas. Peleando, el juego no deja que un addon elija el hechizo: el cartel grande dice "Tocá el 3" y tocarlo ya no te suelta el objetivo.
+- Nuevo botón Esc: cierra ventanas y suelta el objetivo.
+- Nuevo botón Fijar: con el objetivo fijo, tocar la pantalla o girar la cámara no lo suelta; solo Esc o elegir otro.
+- Talentos: el marco de los sugeridos es más fino y ya no tapa tus puntos.
+- Bolsas: los objetos que empiezan una misión muestran el signo "!", y los íconos tienen luz y sombra.
+## 0.37.0
+- Guía rehecha. Las barras de pelea ya no traen portales, teletransportes ni poderes que solo salen en sigilo (esos van en la barra de sigilo). Las pestañas ahora son: Un enemigo, Varios enemigos, Control y movimiento, y Utilidades (con tu mejor comida y tu mejor bebida).
+- Guía: los poderes de enfriamiento largo ya no se sugieren contra cualquier bicho. Aparecen con jefes, élites, en PvP o si estás en apuros, y en la ventana de la guía se lee por qué sí o por qué no.
+- Guía: avisa si te falta un beneficio tuyo, antes y durante la pelea (Fuego interno, gritos, sellos, aspectos, escudos, armaduras).
+- Pesca, nueva forma: tirás la caña, tocás la boya (vibra si le acertaste) y cuando pica la app vibra; tocás de nuevo o el botón grande para sacarla. Doble toque en el agua tira otra vez. La app ya no mueve el puntero sola: cada lanzamiento y cada recogida son tuyos.
+- Calor: el motor ya no gasta procesador mientras espera a los gráficos, la pantalla del celular baja su velocidad para acompañar el límite de cuadros, y el Modo liviano además limita a 30 cuadros y apaga las llamas y auras del aro.
+- Arreglos para partidas largas: se cerraron varias tareas que quedaban corriendo de más cada vez que entrabas al juego o escribías.
+- App más liviana: se sacó un sistema de sonido que no se usaba y textos e imágenes sin uso. Si te quedás sin sonido, avisame.
+## 0.36.1
+- Traer mi configuración de otra carpeta: ahora elegís "Sin addons" (solo tu configuración) o "Con addons" (además copia los que falten).
+## 0.36.0
+- Escudos: la cuenta de absorciones se rehizo con los datos del propio juego. Sabe qué daño frena cada escudo (la protección contra fuego solo frena fuego), cuánto dura, cuánto aguanta y en qué orden los gasta; cuando un escudo se rompe aprende cuánto aguantaba y así reconoce los críticos.
+- Escudos de absorción y curaciones que vienen sobre las barras de vida: ahora los calcula el propio addon. Las curas aprenden mirando lo que curan tus hechizos y los de tu grupo. Nuevo comando /floki curas para ver qué aprendió.
+- Mapa, botón Niebla: arma su lista de zonas leyendo los archivos de tu juego. Se arma la primera vez que abrís el juego después de actualizar.
+- Pesca: después de tirar la caña, la app busca sola el anzuelo en el agua (vas a ver moverse el puntero y vibra dos veces cuando lo encuentra; los bancos de peces ya no lo confunden). Cuando oís el chapoteo, tocá el botón grande del aro (o Pescar): saca el anzuelo sin tener que apuntarle. Esos botones ya no tiran la caña de nuevo mientras pescás, aunque tengas Pesca puesta en el grande. El saqueo automático queda como lo tengas puesto en el juego: el addon ya no lo cambia.
+- WeakAuras: las auras "Rogue - Trinket 1" y "Rogue - Trinket 2" (y otras bajadas de Classic) tiraban un error cada vez que aparecía un efecto. Ahora andan.
+- Ajustes del motor: la pantalla se rehízo más simple (controlador de Vulkan: Vortek para Mali o Turnip para Adreno, memoria gráfica máxima, versión de DXVK, límite de cuadros, contador de cuadros, sonido, ajuste del procesador, arranque de Wine y variables).
+- Los ajustes del motor y del juego se guardan de forma segura: si Android cierra la app justo al guardar, queda el archivo anterior entero.
+- Si tenés SexyMap, la app te propone sacarlo antes de jugar: el minimapa ya lo arma la interfaz Floki.
+- Memoria: el juego gasta menos, porque la app guardaba una copia de más de cada textura y ahora la libera. Si el juego se cierra o ves texturas rotas, avisame.
+- Para probar: en Ajustes del motor, "Texturas" → Comprimidas gasta mucha menos memoria (celulares con Mali). Se aplica la próxima vez que entrás al juego. Si ves bordes o brillos raros, volvé a Completas.
+- Menos tirones al cargar texturas nuevas (por ejemplo, volando): la descompresión ya no espera a otras tareas ni escribe copias en el almacenamiento.
+- En la pantalla de inicio, abajo, la app dice que es 100% original y que se lanza con Winlator, con el agradecimiento y el link (tocás y se abre).
+- Tutorial interactivo dentro del juego: te lleva de la mano y te pide que lo pruebes de verdad. Iluminás y tocás el joystick, Auto, Caminar, Saltar, Objetivo, la cámara, el puntero, el menú WoF y hasta Editar pantalla (mover un botón y guardar). Cuando lo hacés bien, sigue solo. Arranca la primera vez que entrás al mundo y se repite desde WoF → Tutorial.
+- Editar pantalla: al tocar Guardar, los cambios quedan escritos de verdad en el momento (el juego se recarga unos segundos). Antes quedaban en la memoria del juego y, si el celular cerraba la app sin salir bien, se perdían. Si empieza un combate mientras editás, se escriben al terminarlo.
+- La pantalla de inicio ya no corta los recuadros a los costados, y en Ajustes del motor las variables se leen.
+- La app es más liviana (de 122 a 103 MB) y más simple: se sacó el botón Avanzado y las pantallas que no se usaban para jugar. Quedan Ajustes del juego, Contenedor y la pantalla del juego.
+- Los botones "Entrar: ..." ya no aparecen jugando sobre agua azul (sin el addon se confundía con la pantalla de ingreso).
+- Menos trabajo para el celular en bandas y ciudades: botones de poderes, placas de nombre, botón de montura, escudos al cambiar de objetivo y la guía.
+- Guía: el cartel ahora aparece y se esconde bien también en combate (antes podía quedar trabado y el juego avisaba que no se pudo realizar una acción de interfaz). Tocar el cartel para lanzar el poder funciona fuera de combate; peleando, tocá el botón marcado del aro.
+- Mapa: los íconos de misiones se superponen en el orden correcto.
+- La app ya no vuelve a preguntar en cada partida por los addons que elegiste conservar.
+- Las animaciones de la pantalla de inicio se frenan mientras jugás.
+- Nuevo en el menú WoF: "Cuadros por segundo" (30, 40, 50 o 60). Se aplica al instante; con menos cuadros el celular calienta y gasta menos.
+- Pesca: al encontrar el anzuelo, la app ahora acomoda el puntero en el centro (antes quedaba en el borde y al picar podía errarle). Tarda unos segundos más después de la vibración.
+- Pesca: al tirar la caña la cámara se acerca para que la boya se vea más grande y se encuentre antes; vuelve sola al dejar de pescar, al caminar o si te atacan.
+- Guía: las pestañas 1 y 2 llenan los huecos libres con control, quitar efectos y utilidades. Los beneficios que faltan se recuerdan también en las ciudades y avisa a quién del grupo le falta (Entereza, Espíritu, Protección contra las Sombras, Intelecto y Marca).
+- Nuevo en el menú WoF: "Modo liviano" para ciudades y bandas (baja mucho la distancia de visión, sombras y efectos, y esconde los nombres sobre amigos y personajes del juego). Al apagarlo vuelven tus gráficos.
+- Mapa: en algunos personajes no se dibujaba (desaparecía toda la pantalla del juego al abrirlo). Pasaba si el mapa del juego estaba en pantalla completa; ahora el addon lo pone en modo ventana.
+- El tutorial ahora explica el Modo liviano y los cuadros por segundo (repetilo desde WoF → Tutorial).
+- Joystick: si un personaje tenía las teclas A y D de fábrica (girar), ahora igual se mueve de costado. No se cambian las teclas guardadas.
+- Ingreso: al volver desde la lista de personajes para cambiar de cuenta, los botones "Entrar:" no aparecían. Ya aparecen.
+- Todavía sin probar en el juego: si las curas que vienen o los escudos críticos se ven raros, o algo de entrar al juego cambió, avisame.
+## 0.35.0
+- El menú dentro del juego ahora dice "World of Floki".
+- Interfaz: "Traer mis barras del juego a los huecos vacíos" ahora se puede deshacer, con una fila nueva "Deshacer lo traído de las barras del juego" (también /floki deshacertraer). Solo deshace lo que trajo; lo que cambiaste vos después queda como lo pusiste.
+- Guía, pestaña de varios enemigos: ahora incluye los efectos que hay que poner en cada enemigo y antes faltaban. Druida: Fuego feérico (equilibrio) y Fuego feérico feral (felino y oso). Guerrero: Quebrar armadura (armas) y Ruptura (furia). Pícaro: Exponer armadura y su sangrado. Sacerdote sombras: Plaga devoradora. Brujo: Corrupción, Maldición de agonía y Aflicción inestable. Cazador: Marca del cazador y Picadura de serpiente.
+## 0.34.0
+- Una sola letra en todo: Roboto Condensed, en la app y en el juego (botones, menú y novedades). Se sacaron las fuentes que venían de más; las que ya estaban en tu celular se mueven a una carpeta de respaldo, no se borran.
+## 0.33.0
+- Se sacaron de la app componentes que el juego no usa. Probado sin ellos y anduvo. La app pesa unos 40 MB menos.
+## 0.32.0
+- Ajustes del juego: pruebas internas para poder sacar componentes de más.
+## 0.31.0
+- Nuevo estilo SrFloki: negro, verdes y dorado. La pantalla de inicio tiene tu logo con aura que respira, el título que brilla, el botón de jugar que late, hojas que caen y tu chibi al costado (si la pantalla es ancha).
+- El menú WoF y esta pantalla de Novedades usan el mismo estilo, con tu logo, borde que pulsa y el título "SrFloki · WoF".
+## 0.30.0
+- Por dentro: se reescribió el código que mira qué pantalla del juego se ve, el toque directo, la batería y la hora. Todo debería andar igual que antes: entrar solo, controles solo en el mundo, teclado, tocar para hacer clic y pescar.
+## 0.29.1
+- La pantalla de inicio ahora muestra la versión en un botón "Novedades", y las novedades aparecen solas al abrir la app después de actualizar (antes solo se veían adentro del juego).
+## 0.29.0
+- Esta pantalla de Novedades: te dice en qué versión estás y qué trae cada actualización. La encontrás en WoF → Novedades y aparece sola una vez después de actualizar.
+## 0.28.2
+- Mapa: los círculos de misión ya no se ven gigantes.
+## 0.28.1
+- Mapa: ya no se dibujan las rutas de los bichos como cuentas en fila ni como puntos dorados.
+- Mapa: los íconos de misión muestran el resplandor del color de su misión.
+## 0.28.0
+- Guía: el poder grande que aparece arriba del número de otra pestaña ahora se toca y se lanza, sin cambiar de pestaña.
+- Mapa: los círculos de misión se dibujan con su número y su signo.
+- Medidores: se anota lo que hace un compañero que pelea al lado tuyo aunque vos no estés en combate. La pelea termina sola cuando el grupo deja de pegar.
+- Nuevo comando /floki mapaiconos para ver de qué está hecho cada ícono del mapa.
+## 0.27.0
+- Escudos críticos: los escudos comunes del sacerdote también pueden salir críticos y absorber más. Se ve en la barra de vida como +N crít.
+- Nuevo comando /floki absorciones para ver qué manda el servidor sobre los escudos.
+## 0.26.0
+- Absorciones más exactas: medidores y escudos sobre las barras de vida.
+## 0.25.0
+- Medidores: sanación y absorción juntas.
+- Tocá a alguien en un medidor y ves lo que hizo con cada habilidad. En daño recibido ves quién te pegó y con qué.
+## 0.24.1
+- Mapa: la tarjeta de cada ícono se ve, y la cámara se puede girar con el mapa abierto.
+## 0.24.0
+- Mapa: botón Niebla para ver las zonas sin explorar.
+## 0.23.0
+- Mapa del mundo propio, hecho para el dedo: se mueve, se acerca y al tocar un ícono muestra qué es.

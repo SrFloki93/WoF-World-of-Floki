@@ -1,0 +1,92 @@
+WoF - World of Floki: avisos de terceros
+=========================================
+
+WoF - World of Floki es © 2026 Oscar Vaquero (todos los derechos reservados para lo propio: la app, el addon
+FlokiUI y sus dibujos). Se apoya en el trabajo de otros, que conserva su licencia. Este archivo lista lo que la
+app trae de otros, de dónde sale y bajo qué licencia. Los textos de las licencias están en la carpeta licencias/.
+
+Versión de este aviso: la de la app que figura en CHANGELOG.md (0.69.0).
+
+--------------------------------------------------------------------------------------------------------------
+1. BASE: WINLATOR (Bruno Jr / BrunoSX / brunodev85)  https://github.com/brunodev85/winlator
+--------------------------------------------------------------------------------------------------------------
+Copyright (c) 2023 BrunoSX (parte MIT) y colaboradores. La app está construida sobre Winlator.
+
+  - Hasta la versión 11.0.0 de Winlator: licencia MIT (licencias/MIT-Winlator.txt).
+  - Desde las versiones posteriores: licencia LGPL-2.1 (licencias/LGPL-2.1.txt).
+
+La parte de WoF que se apoya en la base más nueva (posterior a la 11.0.0) parte del commit
+ca3d735a60d653a787daf16d14fafef28d9c2c23 de ese repositorio (28/7/2026, "gladio: Skip glFinish by default"),
+que declara LGPL-2.1. Los archivos de ese origen que WoF modificó o usa se publican con sus cambios, bajo LGPL-2.1,
+en codigo-de-terceros/winlator-lgpl/ (ver su README.md). Una parte más chica de la app coincide casi exactamente con
+archivos de Winlator hasta la v11.0.0 (MIT): su lista está en codigo-de-terceros/ARCHIVOS-MIT.txt y conserva el aviso
+de copyright y el texto MIT.
+
+--------------------------------------------------------------------------------------------------------------
+2. VORTEK (traductor de Vulkan de Winlator)
+--------------------------------------------------------------------------------------------------------------
+  - Lado del celular (libvortekrenderer.so, VortekRendererComponent y cpp/vortekrenderer): salen de Winlator
+    (commit ca3d735, arriba). Licencia LGPL-2.1. Su código fuente, con los cambios de WoF, está en
+    codigo-de-terceros/winlator-lgpl/app/src/main/cpp/vortekrenderer/. Los encabezados Vulkan y SPIR-V que trae
+    (Khronos Group) son Apache-2.0 / MIT, con su propio aviso dentro de cada archivo.
+  - Lado del juego (libvulkan_vortek.so, empaquetado en graphics_driver/vortek-2.1.tzst): es un binario ya
+    compilado que se toma de Winlator. Su código fuente no está en el repositorio de Winlator ni acá. Mientras no
+    se publique su fuente, se lo trata según la licencia que declara el repositorio del que viene (LGPL-2.1) y no
+    se le atribuye otra. (El paquete de WoF no es byte por byte el de ese commit: ver codigo-de-terceros/README.md.)
+
+--------------------------------------------------------------------------------------------------------------
+3. EMULACIÓN, GRÁFICOS Y SISTEMA (dentro del APK)
+--------------------------------------------------------------------------------------------------------------
+Wine 10.10 ......................... LGPL-2.1 o posterior ...... https://www.winehq.org  (código fuente: winehq.org)
+Box64 0.4.5 (ptitSeb) .............. MIT ....................... https://github.com/ptitSeb/box64
+DXVK 1.10.3 y 2.4.1 ................ zlib ...................... https://github.com/doitsujin/dxvk
+Mesa / Turnip 26.1.0 ............... MIT ....................... https://www.mesa3d.org
+libadrenotools (Billy Laws) ........ BSD de 2 cláusulas ........ https://github.com/bylaws/libadrenotools
+                                     (copyright y texto: licencias/BSD-2-libadrenotools.txt)
+PRoot .............................. GPL-2.0 o posterior ....... https://proot-me.github.io  (código fuente: ahí)
+rootfs (glibc, GStreamer, X11 y     cada paquete con su licencia (LGPL / GPL / MIT).
+ otros paquetes del sistema)        El inventario completo del rootfs todavía no está listado: PENDIENTE.
+PulseAudio, libsndfile ............. LGPL-2.1 o posterior (librerías .so sueltas, reemplazables)
+FLAC, ogg, vorbis, opus ............ BSD
+libc++ (LLVM) ...................... Apache-2.0 con excepción LLVM
+
+Las partes LGPL / GPL de este punto no se modificaron para WoF y se obtienen de los proyectos originales indicados.
+Si necesitás el código fuente de una versión exacta, abrí un issue en este repositorio.
+
+--------------------------------------------------------------------------------------------------------------
+4. DEPENDENCIAS DE LA APP (Gradle)
+--------------------------------------------------------------------------------------------------------------
+AndroidX (appcompat, preference), Material Components, Apache Commons Compress ..... Apache-2.0
+zstd-jni ............................................................................ BSD de 2 cláusulas
+XZ for Java ......................................................................... dominio público
+
+--------------------------------------------------------------------------------------------------------------
+5. LETRAS
+--------------------------------------------------------------------------------------------------------------
+Roboto Condensed (Google) ........ Apache-2.0 ............ licencias/Apache-2.0-Roboto.txt
+Bangers (Vernon Adams) ........... SIL Open Font License 1.1 ... licencias/OFL-Bangers.txt
+  (Se usa tal cual, sin venderla sola; se conserva su aviso y su licencia.)
+
+--------------------------------------------------------------------------------------------------------------
+6. DATOS DEL JUEGO
+--------------------------------------------------------------------------------------------------------------
+AzerothCore (base de datos, GPL-2.0): de sus tablas se generaron listas que van dentro de la app y del addon:
+objetos y consumibles (objetos.bin, CerebroObjetos) e inmunidades de criaturas (CerebroDatos). Cada archivo dice su
+origen en la primera línea y esos datos siguen bajo la GPL-2.0 (licencias/GPL-2.0.txt). Son datos, no código; el
+código de AzerothCore (AGPL-3.0) no se redistribuye. Desde la versión 0.69.0 la app ya no trae los paquetes de datos
+del mapa (FlokiUI_MapaDatos_*): el mapa usa Questie.
+
+Spell.dbc del cliente 3.3.5a: de ahí salen valores de absorción de escudos que usa el addon. Son datos del juego de
+Blizzard derivados en la computadora del autor; no se incluye ningún archivo del cliente.
+
+El mapa se apoya en Questie (https://github.com/Questie/Questie, GPL-3.0) si el usuario lo tiene instalado en su
+juego. WoF no lo incluye ni lo redistribuye.
+
+--------------------------------------------------------------------------------------------------------------
+7. MARCAS
+--------------------------------------------------------------------------------------------------------------
+World of Warcraft es una marca de Blizzard Entertainment. Este proyecto es independiente, no tiene relación con
+Blizzard y no incluye ningún archivo del juego, ni arte, ni sonidos de Blizzard.
+PayPal es una marca de PayPal, Inc. Su logo se usa solo para señalar el botón de agradecimiento (la silueta del
+logo sale de Simple Icons, CC0).
+Microsoft: la app no trae DLL ni fuentes de Microsoft.

@@ -1,0 +1,20 @@
+# Nunca se sube: instaladores sueltos (van en Releases), llaves de firma y archivos de configuración local.
+*.apk
+*.aab
+*.apks
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+local.properties
+*.properties
+!gradle-wrapper.properties
+.env
+.env.*
+*.log
+Thumbs.db
+.DS_Store
+salida/
