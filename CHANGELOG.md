@@ -2,6 +2,9 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.69.2
+- Mapa: al acercar o alejar, los íconos, las áreas y las rutas ya no se corren de su lugar, y tocar una zona entra a la zona correcta (antes tocar Los Baldíos llevaba a Marjal Revolcafango o a Durotar). El mapa vuelve a acomodar su capa de íconos cada vez que cambia el zoom.
+
 ## 0.69.1
 - Mapa: vuelven a verse todos los íconos (flecha, misiones de Questie, números, rutas, puntos del juego). Estaban escondidos porque colgaban de la ventana invisible del mapa del juego.
 - Bolsa: usar un objeto con un toque ya no dispara el aviso "FlokiUI se ha bloqueado de una acción"; ahora se hace con un botón seguro del juego. En combate el juego no deja usar objetos desde la bolsa y se avisa.
