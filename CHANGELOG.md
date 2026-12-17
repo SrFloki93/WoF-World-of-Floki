@@ -2,6 +2,19 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.70.0
+- Bolsa: "Crear botón" ahora te deja elegir la barra del aro de poderes (1 a 8) y pone el objeto en esa barra; antes usaba una página equivocada y no se veía.
+- Bolsa: arreglé el cierre del juego al abrir la bolsa (error de vista que ya tenía padre).
+- Bolsa: usar comida, pociones y demás objetos ahora anda siempre, sin el cartel de "acción bloqueada", y también en combate. Las órdenes de la bolsa pasan por un canal seguro del juego.
+- Bolsa: con un vendedor abierto, el botón "Usar" pasa a "Vender" (con el precio) y pide confirmación si el objeto no es gris.
+- Bolsa: si una orden falla, se anota el error y la app muestra un aviso corto (sin cartel del juego); si queda un objeto en el cursor, se suelta.
+- Interfaz: revisé todo el addon y dejé para después del combate los cambios de marcos y botones seguros que el juego no deja hacer peleando.
+- Nuevo botón "Exportar registros" (pantalla de inicio): guarda en Descargas un zip con los errores del juego y de FlokiUI, el log de la app y los datos del celular, sin cuentas ni contraseñas.
+
+## 0.69.4
+- Mapa: ya no se adapta ni se cierra tocando marcos del juego en pleno combate (el juego lo bloquea y podía dejar sin abrir el mapa, el libro de hechizos y los talentos hasta recargar). Si pedís el mapa peleando, se ve el del juego; al salir del combate vuelve el adaptado.
+- Mapa: arreglé un error al medir la distancia a la flecha puesta.
+
 ## 0.69.3
 - Mapa: los números de las misiones ahora aparecen donde corresponde (antes salían corridos hacia la esquina de arriba a la izquierda, por ejemplo misiones de Mil Agujas dibujadas en Mulgore). Se acomodan solos al abrir el mapa, al acercar y al cambiar de zona.
 
