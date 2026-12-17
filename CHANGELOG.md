@@ -2,6 +2,9 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.69.3
+- Mapa: los números de las misiones ahora aparecen donde corresponde (antes salían corridos hacia la esquina de arriba a la izquierda, por ejemplo misiones de Mil Agujas dibujadas en Mulgore). Se acomodan solos al abrir el mapa, al acercar y al cambiar de zona.
+
 ## 0.69.2
 - Mapa: al acercar o alejar, los íconos, las áreas y las rutas ya no se corren de su lugar, y tocar una zona entra a la zona correcta (antes tocar Los Baldíos llevaba a Marjal Revolcafango o a Durotar). El mapa vuelve a acomodar su capa de íconos cada vez que cambia el zoom.
 
