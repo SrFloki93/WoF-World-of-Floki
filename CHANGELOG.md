@@ -2,6 +2,13 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.72.0
+- Flecha de ruta nueva y propia: sigue el camino de verdad (rodea montañas, lagos y edificios; pasa por túneles y puentes), dice cuánto falta al próximo tramo y al destino, y el tiempo estimado.
+- Flecha: se mueve arrastrándola y se guarda dónde la dejaste. Mantenela apretada para el menú: cancelar, bloquear, tamaño, opacidad y modo (a pie, volando o automático). La "×" quita la ruta; un toque simple ya no la borra.
+- Flecha: si conocés un vuelo que conviene, te lo ofrece ("Seguir esta ruta" o "Ir a pie"). Si el destino está en otro continente, te lleva al barco o zepelín. Con montura voladora va derecho.
+- Mapa: el camino de la flecha se dibuja como una línea dorada (lo ya caminado queda gris) y en el minimapa salen puntitos cada 40 yardas.
+- Chamán: los tótems se ven como efectos en sus 4 casillas (fuego titila, tierra respira, agua hace ondas, aire gira) y la casilla queda tenue si no hay tótem. Al apuntar la casilla dice el tótem y cuánto le queda.
+
 ## 0.71.3
 - Mapa: "Mostrar mapa" de una misión abre el mapa propio, en el lugar de la misión y con su zona resaltada.
 - Mapa: se sacó el botón "Juego". El mapa del juego sale solo en mazmorras, bandas y campos de batalla.
