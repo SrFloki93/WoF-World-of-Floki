@@ -2,6 +2,15 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.71.0
+- Bolsa: mantener apretado un objeto abre su menú (Usar o Equipar, Comparar, Separar, Crear botón). En combate, o con vendedor, banco o correo abierto, actúa directo como antes.
+- Botón Mapa: ahora sí abre el mapa nuevo.
+- Bolsa: al apuntar un objeto sale su descripción y la comparación con lo que llevás puesto.
+- Medidor: botón "Medidor" en el menú WoF para mostrarlo u ocultarlo.
+- Bolsa y banco: ahora son ventanas propias dentro del juego (se mueven, se estiran, se busca, se ordena y se separa); la app ya no dibuja la suya.
+- Medidor: una sola ventana con muchos modos, peleas anteriores, detalle por hechizo, muertes, comparar e informar al chat. La sanación y la absorción de los escudos se cuentan juntas.
+- Mapa: ventana propia con el continente entero para acercar y arrastrar, zonas con niveles, tu grupo, misiones y "Marcar acá". El mapa del juego queda en el botón "Juego".
+
 ## 0.70.0
 - Bolsa: "Crear botón" ahora te deja elegir la barra del aro de poderes (1 a 8) y pone el objeto en esa barra; antes usaba una página equivocada y no se veía.
 - Bolsa: arreglé el cierre del juego al abrir la bolsa (error de vista que ya tenía padre).
