@@ -2,6 +2,9 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.72.1
+- Chamán: arreglé el efecto del tótem de fuego que crecía sin parar hasta tapar media pantalla. Ahora los 4 efectos se calculan con el reloj y tienen un tamaño máximo; en modo liviano quedan quietos.
+
 ## 0.72.0
 - Flecha de ruta nueva y propia: sigue el camino de verdad (rodea montañas, lagos y edificios; pasa por túneles y puentes), dice cuánto falta al próximo tramo y al destino, y el tiempo estimado.
 - Flecha: se mueve arrastrándola y se guarda dónde la dejaste. Mantenela apretada para el menú: cancelar, bloquear, tamaño, opacidad y modo (a pie, volando o automático). La "×" quita la ruta; un toque simple ya no la borra.
