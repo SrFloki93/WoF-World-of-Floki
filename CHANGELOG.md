@@ -2,6 +2,12 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.71.2
+- Mapa: las capitales se abren (tocalas o acercate) y el zoom llega mucho más cerca.
+
+## 0.71.1
+- Aro de poderes: al cambiar de forma, actitud o sigilo los dibujos cambian en el momento. Druida: las formas se reconocen aunque te falte aprender alguna.
+
 ## 0.71.0
 - Bolsa: mantener apretado un objeto abre su menú (Usar o Equipar, Comparar, Separar, Crear botón). En combate, o con vendedor, banco o correo abierto, actúa directo como antes.
 - Botón Mapa: ahora sí abre el mapa nuevo.
