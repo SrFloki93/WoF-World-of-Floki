@@ -2,6 +2,10 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.71.3
+- Mapa: "Mostrar mapa" de una misión abre el mapa propio, en el lugar de la misión y con su zona resaltada.
+- Mapa: se sacó el botón "Juego". El mapa del juego sale solo en mazmorras, bandas y campos de batalla.
+
 ## 0.71.2
 - Mapa: las capitales se abren (tocalas o acercate) y el zoom llega mucho más cerca.
 
