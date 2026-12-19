@@ -1,6 +1,6 @@
 <p align="center">
   <img src="imagenes/icono.webp" alt="Escudo de SrFloki" width="96"><br>
-  <img src="imagenes/personaje.webp" alt="WoF - World of Floki" width="320">
+  <img src="imagenes/Personaje.png" alt="WoF - World of Floki" width="320">
 </p>
 
 <h1 align="center">WoF - World of Floki</h1>

@@ -2,6 +2,13 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.73.0
+- Estilo nuevo "Sello de Floki": la pantalla de inicio muestra el chibi dentro de un sello con aro de fuego morado, dorado y verde, runas que giran (dicen "Floki") y chispas que suben. JUGAR es verde y respira.
+- Chibi nuevo, con las dos dagas.
+- Todas las ventanas de la app tienen borde dorado doble, una banda de nudo celta que brilla debajo del título y botones redondeados de borde dorado.
+- En el juego: las ventanas del addon (Bolsas, Banco, Mapa, medidor de daño, comprar cantidad, listas y menús) tienen puntas redondeadas, borde dorado doble, cabecera con resplandor morado, el sello a la izquierda del título con letra medieval y la banda celta debajo. Los casilleros de las bolsas son redondeados, con el borde del color de la calidad, y los botones son píldoras de borde dorado.
+- Arreglado: las Bolsas y el Mapa propios no se abrían (salían los del juego).
+
 ## 0.72.2
 - Flecha de ruta: ahora usa los ascensores. Para ir a Mil Agujas te lleva hasta el Gran Ascensor y te avisa "Tomá el ascensor para bajar"; al salir sigue el camino de abajo. También el de Poblado Viento Libre, los de Fiordo Aquilonal y el de Tormenta Abisal.
 - Flecha de ruta: ya no te manda a trepar por la torre de un ascensor ni a subir a un puente desde el suelo de abajo (puentes colgantes de Mil Agujas y Cima del Trueno, Feralas, Terokkar, Rasganorte).
