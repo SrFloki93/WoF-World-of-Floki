@@ -2,6 +2,11 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.72.2
+- Flecha de ruta: ahora usa los ascensores. Para ir a Mil Agujas te lleva hasta el Gran Ascensor y te avisa "Tomá el ascensor para bajar"; al salir sigue el camino de abajo. También el de Poblado Viento Libre, los de Fiordo Aquilonal y el de Tormenta Abisal.
+- Flecha de ruta: ya no te manda a trepar por la torre de un ascensor ni a subir a un puente desde el suelo de abajo (puentes colgantes de Mil Agujas y Cima del Trueno, Feralas, Terokkar, Rasganorte).
+- Flecha de ruta: cuando te morís, como fantasma la flecha te lleva a tu cadáver (si moriste en una mazmorra, a la entrada). Al revivir vuelve la flecha que tenías antes.
+
 ## 0.72.1
 - Chamán: arreglé el efecto del tótem de fuego que crecía sin parar hasta tapar media pantalla. Ahora los 4 efectos se calculan con el reloj y tienen un tamaño máximo; en modo liviano quedan quietos.
 
