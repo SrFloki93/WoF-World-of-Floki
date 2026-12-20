@@ -2,6 +2,9 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.74.1
+- Barra de datos tocable: tocá FPS/MS para ver la memoria de cada addon y la conexión, el oro abre las bolsas, y el equipo o las estadísticas abren la ventana del personaje.
+
 ## 0.74.0
 - Medidor: ahora puede haber hasta 4 ventanas a la vez, cada una con lo suyo (por ejemplo una de daño y otra de sanación y absorción). Se suman desde "…" > "+ Otra ventana"; la nueva aparece debajo y mira lo contrario de la que la creó. La × de una ventana extra la quita; la de la primera esconde todas.
 - Auras de clase propias, para las 10 clases y sus ramas: debajo del personaje se ven tus procs y escudos (con cargas), tus efectos en el objetivo con su tiempo, las recargas principales, tu recurso con porcentaje, los tótems del chamán, los puntos de combo (pícaro y druida felino) o las runas del caballero de la muerte, y las recargas grandes. Andan desde nivel 1: solo aparece lo que ya aprendiste y lo nuevo se suma solo. Se ven en combate o con un enemigo marcado; se mueven con "Editar pantalla" y se apagan en WoF > Interfaz > Pantalla.
