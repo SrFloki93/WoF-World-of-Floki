@@ -2,6 +2,12 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.74.2
+- Tanques: el aviso de "Amenaza en riesgo" ahora también aparece alrededor del personaje: un ojo que vigila, del color de tu clase, que no usa ningún otro aviso. Sigue saliendo en el aro. En una banda se mira al personaje.
+- Avisos: 7 dibujos nuevos (ojo, cuernos, gota, reloj de arena, estallido, calavera y pluma) y un reparto nuevo: en ninguna rama hay dos avisos con el mismo dibujo ni dos que se parezcan.
+- Druida feral sin forma: el aro tiene su propio aspecto (verde y madera, con hojas y el tiempo de tu Marca de lo salvaje) en vez del de gato.
+- Barra de datos: el cartel de memoria muestra siempre el total de la interfaz.
+
 ## 0.74.1
 - Barra de datos tocable: tocá FPS/MS para ver la memoria de cada addon y la conexión, el oro abre las bolsas, y el equipo o las estadísticas abren la ventana del personaje.
 
