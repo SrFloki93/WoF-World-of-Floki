@@ -113,6 +113,9 @@ Account names are hidden on purpose.
 | **Bags and bank** | A single window, with search, sort and split. |
 | **Map** | Whole continents, zoom, zone levels and your party. Shows quests, objectives, dungeons, flight points and portals. |
 | **Route arrow** | Follows the real path: goes around mountains and uses lifts, boats and flights. |
+| **Best way there** 🧪 | The arrow compares flights, boats, portals, hearthstone and spells, then guides you step by step. |
+| **Map floors** | Dalaran, with the City and the Underbelly (on PC: 🧪). Other capitals and Northrend dungeons: 🧪. |
+| **Enemy boats and zeppelins** 🧪 | A map option, off by default, shows them in red: you can board, but it is risky. |
 | **Chat** | Tabs, repeat filter, quick replies and "Me afecta" (Affects me): what hits you, what heals you and who killed you. |
 | **Meter** | Damage, healing, absorbs, deaths and more, in up to 4 windows. |
 | **Restyled windows** 🧪 | Character, spells, talents, quests, mail, auction house, professions, vendor, trainer, PvP and scoreboard. They open and display well; some actions, such as sending mail, buying or training, still need testing. |
@@ -125,8 +128,6 @@ Account names are hidden on purpose.
 | **Touch controls** | Joystick, auto-run, jump, target, one-finger camera and two-finger zoom. |
 | **Pointer** | Moves the cursor without clicking, to read tooltips. |
 | **Mount, professions and fishing** | One tap away. When fishing, you make every cast and every catch yourself. |
-| **Best way there** 🧪 | The arrow compares flights, boats, portals, hearthstone and spells, then guides you step by step. |
-| **Map floors** | Dalaran, with the City and the Underbelly. Other capitals and Northrend dungeons: 🧪. |
 | **Light mode and frame limit** | For cities, raids and a cooler phone. |
 | **Several accounts** | Up to 4, encrypted on the phone. |
 | **New version notice** | Tells you and shows what's new. It never installs anything by itself. |

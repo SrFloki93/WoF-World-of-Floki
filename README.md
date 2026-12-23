@@ -110,6 +110,9 @@ Los nombres de las cuentas están tapados a propósito.
 | **Bolsas y banco** | Una sola ventana, con buscador, ordenar y separar. |
 | **Mapa** | Continente entero, zoom, niveles de cada zona y tu grupo. Muestra misiones, objetivos, mazmorras, vuelos y portales. |
 | **Flecha de ruta** | Sigue el camino de verdad: rodea montañas y usa ascensores, barcos y vuelos. |
+| **Mejor camino** 🧪 | La flecha compara vuelos, barcos, portales, piedra y hechizos, y te lleva paso a paso. |
+| **Mapa por pisos** | Dalaran, con la Ciudad y las Cloacas (en la PC: 🧪). Otras capitales y mazmorras de Rasganorte: 🧪. |
+| **Barcos y zepelines enemigos** 🧪 | Una opción del mapa, apagada de fábrica, los muestra en rojo: podés subir, pero es riesgoso. |
 | **Chat** | Pestañas, filtro de repetidos, respuestas rápidas y "Me afecta": qué te pega, qué te cura y quién te mató. |
 | **Medidor** | Daño, sanación, absorción, muertes y más, con hasta 4 ventanas. |
 | **Ventanas renovadas** 🧪 | Personaje, hechizos, talentos, misiones, correo, subasta, oficios, vendedor, entrenador, JcJ y marcador. Se abren y se ven bien; faltan probar algunas acciones, como mandar correo, comprar o aprender. |
@@ -122,8 +125,6 @@ Los nombres de las cuentas están tapados a propósito.
 | **Controles táctiles** | Joystick, correr solo, saltar, elegir objetivo, cámara con el dedo y zoom con dos. |
 | **Puntero** | Mueve el cursor sin tocar nada, para leer descripciones. |
 | **Montura, oficios y pesca** | A un toque. En la pesca, cada tirada y cada recogida las hacés vos. |
-| **Mejor camino** 🧪 | La flecha compara vuelos, barcos, portales, piedra y hechizos, y te lleva paso a paso. |
-| **Mapa por pisos** | Dalaran, con la Ciudad y las Cloacas. Otras capitales y mazmorras de Rasganorte: 🧪. |
 | **Modo liviano y límite de cuadros** | Para ciudades, bandas y para que caliente menos. |
 | **Varias cuentas** | Hasta 4, cifradas en el celular. |
 | **Aviso de versión nueva** | Te avisa y te muestra qué trae. No instala nada sola. |

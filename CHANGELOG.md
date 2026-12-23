@@ -2,6 +2,13 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.3
+- Arreglado: la app se cerraba al tocar Jugar después de instalarla o actualizarla. Pasaba en la 0.100.1 y la 0.100.2.
+- El cartel de la flecha ahora es chiquito: el dibujo y el tiempo. Tocalo para abrirlo, con los pasos y las otras formas, y tocalo de nuevo para achicarlo. Se abre solo unos segundos cuando hay algo nuevo que hacer, como tomar un vuelo o un ascensor.
+- El mapa muestra solo los vuelos, barcos y zepelines de tu bando y los neutrales. Antes salían también los del otro bando.
+- Opción nueva en las capas del mapa: "Barcos y zepelines enemigos". Salen en rojo; podés subirte, pero es riesgoso. Viene apagada.
+- Se sacaron del mapa puntos de vuelo que no existen, y Zabra'jin y Puerto Orebor figuran con el bando que corresponde.
+
 ## 0.100.2
 - El mapa ya trae las misiones ("!" y "?"), sus objetivos, las mazmorras, los puntos de vuelo y los portales. Antes esos datos no venían en la descarga.
 - Punto de vuelo en las ciudades donde faltaba: Forjaz, Cima del Trueno, Orgrimmar, Lunargenta y Shattrath. Sale en la ciudad y también en la zona.
