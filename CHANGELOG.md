@@ -2,6 +2,14 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.1
+- Anillos de los momentos clave por encima del botón grande (antes el aro de piedra los tapaba): late el dibujo y suelta un eco que se abre. Los que cuentan cargas (puntos de combo del pícaro y del druida, Tejido de las Sombras, Explosión arcana) se prenden de a un pedazo por carga, con un destello, hasta llenarse. Lo que está por vencerse titila cada vez más rápido.
+- En /wof avisos, al tocar un aviso de la lista aparece "Este aviso": su tamaño, transparencia y altura propios, aparte de los generales. Tocar el número lo deja como lo general.
+- "El centro reacciona a" ahora también se respeta al probar un aviso de la lista.
+- Alas de los avisos con vida: entran estallando con un destello, laten suave, cuando están por vencer laten más rápido y al terminar se apagan de a poco. El resplandor y el brillo se mueven a destiempo del dibujo y se desprenden chispas.
+- La ventana de /wof avisos ya no cambia de tamaño al tocar opciones: respeta el que le diste con el editor de HUD.
+- El mapa propio ahora te ubica en las tierras de los elfos de sangre (Bosque Canción Eterna, Lunargenta, Tierras Fantasma, Isla de Quel'Danas) y de los draeneis (Isla Bruma Azur, Isla Bruma de Sangre, El Exodar): antes abría el mapa del juego.
+
 ## 0.100.0
 - La flecha elige sola la forma más rápida de llegar: compara caminar o montar, volar, los vuelos que conocés, barcos, zepelines, tranvía, portales, la piedra y los hechizos de tu clase. Solo usa lo que tenés listo.
 - Cartel nuevo debajo de la flecha: qué hacer ahora, en qué paso vas y en cuánto llegás. Pasa al paso siguiente solo cuando cumplís el anterior.
