@@ -2,6 +2,12 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.2
+- El mapa ya trae las misiones ("!" y "?"), sus objetivos, las mazmorras, los puntos de vuelo y los portales. Antes esos datos no venían en la descarga.
+- Punto de vuelo en las ciudades donde faltaba: Forjaz, Cima del Trueno, Orgrimmar, Lunargenta y Shattrath. Sale en la ciudad y también en la zona.
+- Los objetivos de misión que eran un puntito casi invisible ahora son una marca redonda que se ve y se puede tocar.
+- Dalaran: sus misiones y su punto de vuelo salen en la ciudad y en el piso que corresponde. Antes estaban en el Bosque Canto de Cristal.
+
 ## 0.100.1
 - Anillos de los momentos clave por encima del botón grande (antes el aro de piedra los tapaba): late el dibujo y suelta un eco que se abre. Los que cuentan cargas (puntos de combo del pícaro y del druida, Tejido de las Sombras, Explosión arcana) se prenden de a un pedazo por carga, con un destello, hasta llenarse. Lo que está por vencerse titila cada vez más rápido.
 - En /wof avisos, al tocar un aviso de la lista aparece "Este aviso": su tamaño, transparencia y altura propios, aparte de los generales. Tocar el número lo deja como lo general.
@@ -173,12 +179,6 @@ Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es 
 - Avisos con el arte nuevo de Oscar, a todo color: cada uno de los 74 avisos tiene su propio dibujo (espadas, hachas, alas, arcos, fuego, hielo, sombras, enredaderas...) y ninguno se repite.
 - Momentos clave: un anillo dibujado rodea al botón grande, uno distinto para cada uno de los 67 momentos; los efectos de las habilidades también usan los dibujos nuevos.
 - Las 10 clases con los dibujos nuevos de Oscar, hechos de a uno y en grande (mucho más nítidos): los 74 avisos alrededor del personaje y los 67 anillos de los momentos clave del botón central.
-- Anillos de los momentos clave por encima del botón grande (antes el aro de piedra los tapaba): late el dibujo y suelta un eco que se abre. Los que cuentan cargas (puntos de combo del pícaro y del druida, Tejido de las Sombras, Explosión arcana) se prenden de a un pedazo por carga, con un destello, hasta llenarse. Lo que está por vencerse titila cada vez más rápido.
-- En /wof avisos, al tocar un aviso de la lista aparece "Este aviso": su tamaño, transparencia y altura propios, aparte de los generales. Tocar el número lo deja como lo general.
-- "El centro reacciona a" ahora también se respeta al probar un aviso de la lista.
-- Alas de los avisos con vida: entran estallando con un destello, laten suave, cuando están por vencer laten más rápido y al terminar se apagan de a poco. El resplandor y el brillo se mueven a destiempo del dibujo y se desprenden chispas.
-- La ventana de /wof avisos ya no cambia de tamaño al tocar opciones: respeta el que le diste con el editor de HUD.
-- El mapa propio ahora te ubica en las tierras de los elfos de sangre (Bosque Canción Eterna, Lunargenta, Tierras Fantasma, Isla de Quel'Danas) y de los draeneis (Isla Bruma Azur, Isla Bruma de Sangre, El Exodar): antes abría el mapa del juego.
 - Avisos alrededor del personaje más justos: solo aparecen si lo que aprovechan se puede usar ya (no estás muerto ni montado, alcanza el maná, la ira o la energía, no está en espera y, si es un golpe, tenés un enemigo vivo a tu alcance). Si hay varios, manda el más importante de tu rama.
 - Dibujos más nítidos y limpios: sin cajas de fondo ni pedazos de otros dibujos.
 - Avisos en su lugar: uno solo va a los dos lados; dos, uno a cada lado; la amenaza de los tanques y un tercer aviso, arriba de la cabeza.

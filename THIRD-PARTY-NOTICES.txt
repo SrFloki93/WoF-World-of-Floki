@@ -5,7 +5,7 @@ WoF - World of Floki es © 2026 Oscar Vaquero (todos los derechos reservados par
 FlokiUI y sus dibujos). Se apoya en el trabajo de otros, que conserva su licencia. Este archivo lista lo que la
 app trae de otros, de dónde sale y bajo qué licencia. Los textos de las licencias están en la carpeta licencias/.
 
-Versión de este aviso: la de la app que figura en CHANGELOG.md (0.69.0).
+Versión de este aviso: la de la app que figura en CHANGELOG.md (0.100.2).
 
 --------------------------------------------------------------------------------------------------------------
 1. BASE: WINLATOR (Bruno Jr / BrunoSX / brunodev85)  https://github.com/brunodev85/winlator
@@ -73,14 +73,16 @@ Bangers (Vernon Adams) ........... SIL Open Font License 1.1 ... licencias/OFL-B
 AzerothCore (base de datos, GPL-2.0): de sus tablas se generaron listas que van dentro de la app y del addon:
 objetos y consumibles (objetos.bin, CerebroObjetos) e inmunidades de criaturas (CerebroDatos). Cada archivo dice su
 origen en la primera línea y esos datos siguen bajo la GPL-2.0 (licencias/GPL-2.0.txt). Son datos, no código; el
-código de AzerothCore (AGPL-3.0) no se redistribuye. Desde la versión 0.69.0 la app ya no trae los paquetes de datos
-del mapa (FlokiUI_MapaDatos_*): el mapa usa Questie.
+código de AzerothCore (AGPL-3.0) no se redistribuye.
+Desde la versión 0.100.2 (addon de PC 0.50.3) también van los datos de misiones y lugares del mapa
+(FlokiUI_MapaDatos_* en la app y WoF_MapaDatos_* en el addon de PC). Van legibles y con el texto de la GPL-2.0 al lado
+(LICENCIA-AZEROTHCORE.txt): se pueden copiar y cambiar bajo esa licencia.
 
 Spell.dbc del cliente 3.3.5a: de ahí salen valores de absorción de escudos que usa el addon. Son datos del juego de
 Blizzard derivados en la computadora del autor; no se incluye ningún archivo del cliente.
 
-El mapa se apoya en Questie (https://github.com/Questie/Questie, GPL-3.0) si el usuario lo tiene instalado en su
-juego. WoF no lo incluye ni lo redistribuye.
+El mapa también aprovecha Questie (https://github.com/Questie/Questie, GPL-3.0) si el usuario lo tiene instalado en
+su juego. WoF no lo incluye ni lo redistribuye.
 
 --------------------------------------------------------------------------------------------------------------
 7. MARCAS

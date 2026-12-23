@@ -108,7 +108,7 @@ Los nombres de las cuentas están tapados a propósito.
 | **Avisos por clase** | Dibujos propios para los efectos y momentos importantes de las 10 clases. |
 | **Marcos y placas** | Tu personaje, objetivo, grupo y banda, con escudos, curaciones que llegan y daño que falta. |
 | **Bolsas y banco** | Una sola ventana, con buscador, ordenar y separar. |
-| **Mapa** | Continente entero, zoom, niveles de cada zona y tu grupo. |
+| **Mapa** | Continente entero, zoom, niveles de cada zona y tu grupo. Muestra misiones, objetivos, mazmorras, vuelos y portales. |
 | **Flecha de ruta** | Sigue el camino de verdad: rodea montañas y usa ascensores, barcos y vuelos. |
 | **Chat** | Pestañas, filtro de repetidos, respuestas rápidas y "Me afecta": qué te pega, qué te cura y quién te mató. |
 | **Medidor** | Daño, sanación, absorción, muertes y más, con hasta 4 ventanas. |
@@ -177,7 +177,6 @@ Con **WoF → Editar pantalla** (en la PC, `/wof edit`) movés y cambiás de tam
 - **Pantalla negra o parpadeos:** en **Ajustes del motor**, probá el otro controlador de Vulkan o poné **Texturas** en Completas.
 - **Se cierra al entrar:** suele ser falta de memoria. Probá con menos addons.
 - **Va lento en ciudades o bandas:** activá **WoF → Modo liviano**.
-- **El mapa no muestra los "!" de las misiones ni las mazmorras:** esos datos no vienen en las descargas.
 
 ## Preguntas frecuentes
 
@@ -235,7 +234,7 @@ WoF existe gracias al trabajo de mucha gente.
 | [Mesa / Turnip](https://www.mesa3d.org) | Controlador para Adreno | MIT |
 | [PRoot](https://proot-me.github.io) | Sistema interno | GPL-2.0 o posterior |
 | [libadrenotools](https://github.com/bylaws/libadrenotools) (Billy Laws) | Carga de controladores | BSD de 2 cláusulas |
-| [AzerothCore](https://github.com/azerothcore/azerothcore-wotlk) | Datos de objetos y criaturas | GPL-2.0 |
+| [AzerothCore](https://github.com/azerothcore/azerothcore-wotlk) | Datos de objetos, criaturas, misiones y lugares del mapa | GPL-2.0 |
 | [Bangers](https://fonts.google.com/specimen/Bangers) (Vernon Adams) | Letra del texto de combate | SIL OFL 1.1 |
 | [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed) (Google) | Letra de la interfaz | Apache-2.0 |
 

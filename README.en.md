@@ -111,7 +111,7 @@ Account names are hidden on purpose.
 | **Class alerts** | Original art for the important effects and moments of all 10 classes. |
 | **Unit frames and nameplates** | You, your target, party and raid, with shields, incoming heals and remaining damage. |
 | **Bags and bank** | A single window, with search, sort and split. |
-| **Map** | Whole continents, zoom, zone levels and your party. |
+| **Map** | Whole continents, zoom, zone levels and your party. Shows quests, objectives, dungeons, flight points and portals. |
 | **Route arrow** | Follows the real path: goes around mountains and uses lifts, boats and flights. |
 | **Chat** | Tabs, repeat filter, quick replies and "Me afecta" (Affects me): what hits you, what heals you and who killed you. |
 | **Meter** | Damage, healing, absorbs, deaths and more, in up to 4 windows. |
@@ -180,7 +180,6 @@ With **WoF → Editar pantalla** (Edit screen; `/wof edit` on PC) you can move a
 - **Black screen or flickering:** in **Ajustes del motor** (Engine settings), try the other Vulkan driver or set **Texturas** (Textures) to Completas (Full).
 - **Closes when entering the world:** usually out of memory. Try fewer addons.
 - **Slow in cities or raids:** turn on **WoF → Modo liviano** (Light mode).
-- **The map doesn't show quest "!" marks or dungeons:** that data is not part of the downloads.
 
 ## FAQ
 
@@ -238,7 +237,7 @@ WoF exists thanks to the work of many people.
 | [Mesa / Turnip](https://www.mesa3d.org) | Adreno driver | MIT |
 | [PRoot](https://proot-me.github.io) | Internal system | GPL-2.0 or later |
 | [libadrenotools](https://github.com/bylaws/libadrenotools) (Billy Laws) | Driver loading | BSD 2-Clause |
-| [AzerothCore](https://github.com/azerothcore/azerothcore-wotlk) | Item and creature data | GPL-2.0 |
+| [AzerothCore](https://github.com/azerothcore/azerothcore-wotlk) | Item, creature, quest and map location data | GPL-2.0 |
 | [Bangers](https://fonts.google.com/specimen/Bangers) (Vernon Adams) | Combat text font | SIL OFL 1.1 |
 | [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed) (Google) | Interface font | Apache-2.0 |
 
