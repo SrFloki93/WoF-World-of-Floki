@@ -1,130 +1,248 @@
-<p align="center">
-  <img src="imagenes/icono.webp" alt="Escudo de SrFloki" width="96"><br>
-  <img src="imagenes/Personaje.png" alt="WoF - World of Floki" width="320">
-</p>
+<p align="center"><a href="README.en.md"><img src="imagenes/boton-idioma-es.svg" alt="English version" height="40"></a></p>
+
+<p align="center"><img src="imagenes/Personaje.png" alt="WoF - World of Floki" width="300"></p>
 
 <h1 align="center">WoF - World of Floki</h1>
 
-<p align="center">
-  Jugá <b>World of Warcraft 3.3.5a</b> en tu celular Android, con controles hechos para el dedo,<br>
-  una interfaz completa (aro de hechizos, bolsa, mapa, chat y guía) y tu propio cliente del juego.
-</p>
+<h3 align="center">Tu WoW 3.3.5a, en el celular y a tu gusto.</h3>
 
 <p align="center">
-  <a href="https://github.com/SrFloki93/WoF-World-of-Floki/releases/latest"><b>⬇ Descargar la última versión</b></a> ·
-  <a href="CHANGELOG.md">Cambios</a> ·
-  <a href="#preguntas-frecuentes">Preguntas frecuentes</a> ·
-  <a href="#apoyá-el-proyecto">Apoyá el proyecto</a>
+  <a href="https://github.com/SrFloki93/WoF-World-of-Floki/releases/latest"><img src="imagenes/boton-apk-es.svg" alt="Descargar APK" height="44"></a>
+  <a href="https://github.com/SrFloki93/WoF-World-of-Floki/releases/latest/download/WoF.zip"><img src="imagenes/boton-addon-es.svg" alt="Descargar addon" height="44"></a><br>
+  <a href="CHANGELOG.md"><img src="imagenes/boton-novedades-es.svg" alt="Novedades" height="44"></a>
+  <a href="https://github.com/SrFloki93/WoF-World-of-Floki/issues/new/choose"><img src="imagenes/boton-problema-es.svg" alt="Reportar un problema" height="44"></a>
 </p>
 
-> **WoF no trae el juego.** Necesitás tu propio cliente de World of Warcraft 3.3.5a. La app no incluye ningún archivo de Blizzard.
+![Jugando con WoF: el aro de poderes, los marcos y los controles](capturas/juego.jpg)
+
+> [!IMPORTANT]
+> **WoF no trae el juego.** Necesitás tu propio cliente de World of Warcraft 3.3.5a. Es un proyecto no oficial, sin relación con Blizzard Entertainment.
 
 ## Qué es
 
-WoF es una app para Android que ejecuta el cliente de WoW 3.3.5a en el celular y le agrega una interfaz táctil completa: el juego se maneja con el dedo, sin teclado ni mouse. Incluye el addon **FlokiUI**, que se instala solo en la carpeta de tu juego.
+WoF son dos cosas, las dos gratis:
 
-## Funciones principales
+- **La app para Android:** abre tu cliente de WoW 3.3.5a en el celular y le pone controles para jugar con los dedos, sin teclado ni mouse. El addon para celular ya viene adentro y se instala solo.
+- **El addon para PC:** la misma interfaz, adaptada a mouse y teclado, para tu WoW 3.3.5a de la computadora.
 
-| | |
+| Si jugás en… | Descargá |
 |---|---|
-| **Aro de hechizos** | Tus poderes alrededor del pulgar, arrastrados desde el libro de hechizos y acomodables con el editor de pantalla. | 
-| **Bolsa y banco** | Una bolsa propia que abre al instante, con arrastrar y soltar, doble toque para usar y menú por casillero. No frena al personaje. |
-| **Mapa con Questie** | El mapa del juego adaptado al celular: zoom, arrastre y tarjetas de Questie con objetivos y progreso. Un botón "Poner flecha" marca el destino. |
-| **Chat** | Burbujas de chat y una pestaña **Me afecta** (qué te pegan, qué te curan, qué te ponen) y resumen de quién te mató. |
-| **Guía** | Ordena tus poderes, te dice qué talentos poner y qué te falta, y por qué. |
-| **Cerebro** | Sugerencias de qué lanzar a continuación. Solo **sugiere**: nunca lanza nada por vos. |
-| **Rendimiento** | Modo liviano y medidor de cuadros por segundo para ciudades y bandas. |
-
-<!-- CAPTURAS: poné tus imágenes en /capturas y descomentá o editá las líneas de abajo. -->
-
-| | |
-|---|---|
-| <!-- CAPTURA: aro de hechizos --> `capturas/aro.jpg` | <!-- CAPTURA: bolsa --> `capturas/bolsa.jpg` |
-| <!-- CAPTURA: mapa con Questie --> `capturas/mapa.jpg` | <!-- CAPTURA: chat y "Me afecta" --> `capturas/chat.jpg` |
-| <!-- CAPTURA: guía --> `capturas/guia.jpg` | <!-- CAPTURA: editor de pantalla --> `capturas/editor.jpg` |
+| Celular | Solo el APK |
+| PC | Solo el addon (`WoF.zip`) |
 
 ## Requisitos
 
-- **Android 8.0 o más nuevo** (API 26) y un procesador **ARM de 64 bits** (casi todos los celulares de los últimos años).
-- **GPU con soporte de Vulkan.** Los celulares con Adreno (Snapdragon) usan el controlador Turnip; los demás pueden usar el traductor de Vulkan de la app. Si te sale la pantalla negra, probá el otro controlador en *Ajustes del motor*.
-- **Espacio libre:** el APK pesa unos 100 MB, y la primera vez la app arma su sistema interno (varios cientos de MB más). Sumá el espacio de tu carpeta del juego.
-- **Tu cliente de World of Warcraft 3.3.5a (build 12340)**, en una carpeta del celular. La app no trae el juego.
+**Celular**
 
-## Instalación paso a paso
+- Android 8.0 o más nuevo, de 64 bits (ARM64).
+- Placa gráfica con Vulkan. Hay un controlador para Adreno (Snapdragon) y otro para Mali y demás.
+- Lugar libre para el APK (unos 130 MB), lo que la app prepara la primera vez (varios cientos de MB más) y tu carpeta del juego.
+- Tu cliente 3.3.5a (build 12340) copiado en el celular.
 
-1. **Descargá el APK** desde [Releases](https://github.com/SrFloki93/WoF-World-of-Floki/releases/latest) (`WoF-<versión>.apk`). Si querés verificarlo, bajá también el archivo `.sha256` y comparalo.
-2. **Permití las fuentes desconocidas:** al abrir el APK, Android te pide permiso para instalar apps desde ese origen (navegador o administrador de archivos). Aceptalo solo para esta instalación.
-3. **Copiá la carpeta del juego** al celular (la carpeta donde está `Wow.exe`). Usá **una copia**: la app le cambia la configuración gráfica y le instala el addon.
-4. **Primer inicio:** abrí WoF, aceptá el permiso para leer archivos y tocá **Elegir carpeta del juego**. La primera vez tarda más porque arma su sistema interno.
-5. **Configurá el servidor (realmlist):** en *Ajustes del juego* elegí el servidor de la lista o tocá **Otro…** y escribí el tuyo. La app lo guarda en `realmlist.wtf`.
-6. Tocá **JUGAR**. Al entrar al mundo empieza un tutorial corto (se repite desde *WoF → Tutorial*).
+**PC:** un cliente 3.3.5a.
 
-Para salir, usá *WoF → Menú de la app → Salir*, así el juego guarda tus cambios.
+La app y el addon están **en español**. Se probó sobre todo en un Motorola Edge 60 Pro; en otros celulares puede haber diferencias.
 
-## Servidores
+## Cómo empezar
 
-Está pensada para **cualquier servidor 3.3.5a**. WoF no está asociado a ningún servidor en particular. Cada servidor tiene sus propias reglas: usá interfaces y programas de terceros bajo tu responsabilidad.
+**En el celular**
 
-## Preguntas frecuentes
+1. Copiá la carpeta de tu juego (donde está `Wow.exe`) al celular. Usá **una copia**: la app cambia los gráficos y agrega el addon.
+2. Descargá e instalá el APK. Android te va a pedir permiso para instalar desde el navegador.
+3. Abrí WoF, aceptá el permiso para leer archivos y elegí la carpeta del juego.
+4. En **Ajustes del juego**, elegí el servidor o escribí el tuyo.
+5. Tocá **JUGAR**. La primera vez tarda más. Al entrar al mundo arranca un tutorial corto.
 
-**¿Incluye el juego?** No. Hace falta tu propio cliente 3.3.5a.
+Para salir usá **WoF → Menú de la app → Salir del juego**: así el juego guarda tus cambios.
 
-**¿Sirve para el WoW oficial o Classic?** No: es para clientes 3.3.5a y servidores privados compatibles.
+> [!NOTE]
+> Si tenés addons que hacen lo mismo que WoF (ElvUI, Bagnon, Bartender y otros), la app te avisa y pregunta antes de borrarlos. También podés elegir que solo los aparte.
 
-**¿Cuesta algo?** No. Todo es gratis para todos. Si querés agradecer, mirá [Apoyá el proyecto](#apoyá-el-proyecto).
+**En la PC**
 
-**¿Se actualiza sola?** No instala nada sola: al abrirla (y cada 24 horas) mira si hay una versión nueva en [Releases](https://github.com/SrFloki93/WoF-World-of-Floki/releases), te muestra qué trae y te ofrece **Descargar**. Se apaga en *Actualizaciones*.
+1. Cerrá el juego.
+2. Descomprimí `WoF.zip` y copiá las carpetas que trae a `Interface\AddOns` de tu WoW.
+3. Entrá con tu personaje y escribí `/wof`.
 
-**¿Puedo jugar con otros addons?** Sí, pero cada addon pesa en un celular. Si el juego se cierra al entrar, probá con menos addons.
+## Capturas
 
-**¿Dónde pido ayuda o reporto un error?** En [Issues](https://github.com/SrFloki93/WoF-World-of-Floki/issues/new/choose), con el modelo de tu celular y qué pasó.
+| El menú WoF: todo en un botón | El mapa |
+|---|---|
+| ![Menú WoF](capturas/menu-wof.jpg) | ![Mapa de Rasganorte](capturas/mapa.jpg) |
+
+| Libro de hechizos | Talentos |
+|---|---|
+| ![Libro de hechizos](capturas/hechizos.jpg) | ![Talentos](capturas/talentos.jpg) |
+
+| Guía: talentos recomendados | Guía: ¿estoy listo? |
+|---|---|
+| ![Guía de talentos](capturas/guia-talentos.jpg) | ![Guía: estoy listo](capturas/guia-estoy-listo.jpg) |
+
+| Bolsas | Chat |
+|---|---|
+| ![Bolsas](capturas/bolsa.jpg) | ![Chat](capturas/chat.jpg) |
+
+<details>
+<summary><b>Más capturas: la app</b></summary>
+
+| Inicio | Ajustes del motor |
+|---|---|
+| ![Pantalla de inicio](capturas/inicio.jpg) | ![Ajustes del motor](capturas/ajustes-del-motor.jpg) |
+
+Los nombres de las cuentas están tapados a propósito.
+
+</details>
+
+## Todo lo que trae
+
+🧪 = ya está incluido, pero **todavía no se probó del todo dentro del juego**. Si algo falla, contanos.
+
+### En el celular y en la PC
+
+| | |
+|---|---|
+| **Aro de poderes** | Tus hechizos alrededor de un botón grande, en varias barras. Cambia con la forma, la actitud o el sigilo. |
+| **Barras que se arman solas** 🧪 | Llena los huecos vacíos u ordena todo por uso, con vista previa y Deshacer. |
+| **Guía** | Talentos recomendados, qué poder conviene y por qué, y qué te falta antes de pelear. **Solo sugiere: nunca pelea por vos.** |
+| **Sugerencias en pantalla** 🧪 | Tres ayudas separadas: preparación, rotación y momento. |
+| **Avisos por clase** | Dibujos propios para los efectos y momentos importantes de las 10 clases. |
+| **Marcos y placas** | Tu personaje, objetivo, grupo y banda, con escudos, curaciones que llegan y daño que falta. |
+| **Bolsas y banco** | Una sola ventana, con buscador, ordenar y separar. |
+| **Mapa** | Continente entero, zoom, niveles de cada zona y tu grupo. |
+| **Flecha de ruta** | Sigue el camino de verdad: rodea montañas y usa ascensores, barcos y vuelos. |
+| **Chat** | Pestañas, filtro de repetidos, respuestas rápidas y "Me afecta": qué te pega, qué te cura y quién te mató. |
+| **Medidor** | Daño, sanación, absorción, muertes y más, con hasta 4 ventanas. |
+| **Ventanas renovadas** 🧪 | Personaje, hechizos, talentos, misiones, correo, subasta, oficios, vendedor, entrenador, JcJ y marcador. Se abren y se ven bien; faltan probar algunas acciones, como mandar correo, comprar o aprender. |
+| **Perfiles** 🧪 | Guardá tu interfaz con un nombre y usala en tus otros personajes. |
+
+### Solo en el celular
+
+| | |
+|---|---|
+| **Controles táctiles** | Joystick, correr solo, saltar, elegir objetivo, cámara con el dedo y zoom con dos. |
+| **Puntero** | Mueve el cursor sin tocar nada, para leer descripciones. |
+| **Montura, oficios y pesca** | A un toque. En la pesca, cada tirada y cada recogida las hacés vos. |
+| **Mejor camino** 🧪 | La flecha compara vuelos, barcos, portales, piedra y hechizos, y te lleva paso a paso. |
+| **Mapa por pisos** | Dalaran, con la Ciudad y las Cloacas. Otras capitales y mazmorras de Rasganorte: 🧪. |
+| **Modo liviano y límite de cuadros** | Para ciudades, bandas y para que caliente menos. |
+| **Varias cuentas** | Hasta 4, cifradas en el celular. |
+| **Aviso de versión nueva** | Te avisa y te muestra qué trae. No instala nada sola. |
+
+### Solo en la PC
+
+| | |
+|---|---|
+| **Aro, barras o los dos** | Elegís con qué jugar en cada personaje. |
+| **Teclas** | Pasá el mouse por un poder y apretá la tecla que quieras. |
+| **Chat flexible** | Ventanitas sueltas por pestaña, modo limpio y candado. |
+
+## Controles
+
+| En el celular | Qué hace |
+|---|---|
+| Tocar | Elegir, usar un hechizo, apretar un botón |
+| Mantener apretado | Clic derecho: atacar, hablar, juntar el botín |
+| Arrastrar | Girar la cámara |
+| Dos dedos | Acercar o alejar |
+| **WoF** | Abre el menú con todo |
+| **Puntero** | El dedo solo mueve el cursor |
+| **Auto** / **Caminar** | Correr solo / cambiar entre caminar y correr |
+| **Objetivo** | Elegir el enemigo siguiente |
+
+| En la PC | Qué hace |
+|---|---|
+| `/wof` | Configuración |
+| `/wof edit` | Mover, agrandar, ocultar y colorear |
+| `/wof teclas` | Asignar teclas |
+| `/wof menu` | Menú con todo |
+| `/wof version` | Ver si hay una versión nueva |
+
+## Personalización
+
+![Editor de pantalla](capturas/editar-pantalla.jpg)
+
+Con **WoF → Editar pantalla** (en la PC, `/wof edit`) movés y cambiás de tamaño casi todo: botones, marcos, chat, minimapa, bolsas y también cosas de otros addons.
+
+| Distribución y perfiles | Estilo del aro |
+|---|---|
+| ![Interfaz: pantalla](capturas/interfaz.jpg) | ![Interfaz: aro](capturas/interfaz-aro.jpg) |
+
+- **Aro:** estilo Simple o Clase, en arco o en círculo, con la cantidad de filas y barras que quieras.
+- **Placas de nombre:** Neón, Fina o las del juego.
+- **Misma pantalla para todos** tus personajes o una propia para cada uno.
+- **Accesos directos:** en el celular, dejá apretada una opción del menú WoF y queda como botón en la pantalla.
 
 ## Problemas conocidos
 
-- **Pantalla negra al abrir el juego:** en *Ajustes del motor* probá el otro controlador de Vulkan.
-- **El juego se cierra al entrar con muchos addons:** probablemente se queda sin memoria. Probá con menos addons.
-- **Ciudades y bandas con muchos jugadores:** activá *WoF → Modo liviano*.
-- Al actualizar desde la 0.66 o anterior a la 0.67, las cuentas guardadas se borran una vez (cambió el formato cifrado): la app pide usuario y contraseña de nuevo.
-- Se probó principalmente en un Motorola Edge 60 Pro. En otros modelos puede haber diferencias: contanos.
+- **Pantalla negra o parpadeos:** en **Ajustes del motor**, probá el otro controlador de Vulkan o poné **Texturas** en Completas.
+- **Se cierra al entrar:** suele ser falta de memoria. Probá con menos addons.
+- **Va lento en ciudades o bandas:** activá **WoF → Modo liviano**.
+- **El mapa no muestra los "!" de las misiones ni las mazmorras:** esos datos no vienen en las descargas.
+
+## Preguntas frecuentes
+
+<details>
+<summary><b>¿Sirve para el WoW oficial o Classic?</b></summary>
+
+No. Es para clientes 3.3.5a. WoF no está asociado a ningún servidor. Cada uno tiene sus reglas: revisalas antes de usarlo.
+
+</details>
+
+<details>
+<summary><b>¿Cuesta algo?</b></summary>
+
+No. Todo es gratis para todos y nada se desbloquea donando.
+
+</details>
+
+<details>
+<summary><b>¿Cómo sé que el archivo es el original?</b></summary>
+
+Descargalo solo desde este repositorio. Al lado de cada archivo hay otro terminado en `.sha256` para compararlo.
+
+</details>
+
+<details>
+<summary><b>¿Dónde pido ayuda?</b></summary>
+
+En [Reportar un problema](https://github.com/SrFloki93/WoF-World-of-Floki/issues/new/choose). Contá qué celular tenés y qué pasó. No pongas contraseñas ni datos de tu cuenta.
+
+</details>
 
 ## Apoyá el proyecto
 
-Si te gusta WoF, podés invitarme un café. **Es solo un agradecimiento: todo es gratis para todos** y nada se desbloquea donando.
+Si te gusta WoF, podés invitarme un café. Es solo un agradecimiento.
 
 <p align="center">
-  <a href="https://paypal.me/OscarVaquero"><img src="imagenes/apoya-paypal.png" alt="Apoyá el proyecto con PayPal" width="260"></a>
+  <a href="https://paypal.me/OscarVaquero"><img src="imagenes/apoya-paypal.png" alt="Apoyá el proyecto con PayPal" width="240"></a>
 </p>
-
-## Redes
-
 <p align="center">
-  <a href="https://www.tiktok.com/@sr_floki"><img src="imagenes/tiktok.webp" alt="TikTok: @sr_floki" height="64"></a>
+  <a href="https://www.tiktok.com/@sr_floki"><img src="imagenes/tiktok.webp" alt="TikTok: @sr_floki" height="56"></a>
   &nbsp;
-  <a href="https://kick.com/srfloki93"><img src="imagenes/kick.webp" alt="Kick: srfloki93" height="64"></a>
+  <a href="https://kick.com/srfloki93"><img src="imagenes/kick.webp" alt="Kick: srfloki93" height="56"></a>
 </p>
 
 ## Créditos y licencias
 
-WoF se apoya en el trabajo de mucha gente. Gracias a todos.
+WoF existe gracias al trabajo de mucha gente.
 
-| Proyecto | Para qué | Licencia | Enlace |
-|---|---|---|---|
-| **Winlator** (Bruno Jr / brunodev85) | Base de la app | MIT hasta la v11.0.0, LGPL-2.1 desde entonces | [código](https://github.com/brunodev85/winlator) |
-| **Box64** (ptitSeb) | Ejecuta programas x86-64 en ARM | MIT | [código](https://github.com/ptitSeb/box64) |
-| **Wine** | Capa de compatibilidad con Windows | LGPL-2.1 o posterior | [winehq.org](https://www.winehq.org) |
-| **DXVK** (Philip Rebohle) | Direct3D sobre Vulkan | zlib | [código](https://github.com/doitsujin/dxvk) |
-| **Mesa / Turnip** | Controlador Vulkan para Adreno | MIT | [mesa3d.org](https://www.mesa3d.org) |
-| **PRoot** | Sistema interno (rootfs) sin root | GPL-2.0 o posterior | [proot-me.github.io](https://proot-me.github.io) |
-| **libadrenotools** (Billy Laws) | Carga de controladores de GPU | BSD de 2 cláusulas | [código](https://github.com/bylaws/libadrenotools) |
-| **Vortek** (parte de Winlator) | Traductor de Vulkan | LGPL-2.1 (el de Winlator) | [código](https://github.com/brunodev85/winlator) |
-| **Bangers** (Vernon Adams) | Letra del texto de combate | SIL Open Font License 1.1 | [Google Fonts](https://fonts.google.com/specimen/Bangers) |
-| **Roboto Condensed** (Google) | Letra de la interfaz | Apache-2.0 | [Google Fonts](https://fonts.google.com/specimen/Roboto+Condensed) |
+| Proyecto | Para qué | Licencia |
+|---|---|---|
+| [Winlator](https://github.com/brunodev85/winlator) (Bruno Jr / brunodev85), con Vortek | Base de la app y traductor de Vulkan | MIT hasta la 11.0.0, LGPL-2.1 desde entonces |
+| [Wine](https://www.winehq.org) | Compatibilidad con Windows | LGPL-2.1 o posterior |
+| [Box64](https://github.com/ptitSeb/box64) (ptitSeb) | Ejecuta programas de PC en ARM | MIT |
+| [DXVK](https://github.com/doitsujin/dxvk) (Philip Rebohle) | Direct3D sobre Vulkan | zlib |
+| [Mesa / Turnip](https://www.mesa3d.org) | Controlador para Adreno | MIT |
+| [PRoot](https://proot-me.github.io) | Sistema interno | GPL-2.0 o posterior |
+| [libadrenotools](https://github.com/bylaws/libadrenotools) (Billy Laws) | Carga de controladores | BSD de 2 cláusulas |
+| [AzerothCore](https://github.com/azerothcore/azerothcore-wotlk) | Datos de objetos y criaturas | GPL-2.0 |
+| [Bangers](https://fonts.google.com/specimen/Bangers) (Vernon Adams) | Letra del texto de combate | SIL OFL 1.1 |
+| [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed) (Google) | Letra de la interfaz | Apache-2.0 |
 
-El detalle completo está en [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). El código fuente de las partes LGPL con mis modificaciones, con instrucciones para recompilarlas y reemplazarlas, está en [`codigo-de-terceros/`](codigo-de-terceros/).
+- Lista completa: [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). Textos: [licencias/](licencias/).
+- Código fuente de las partes LGPL, con sus cambios: [codigo-de-terceros/](codigo-de-terceros/).
+- Lo propio de WoF (app, addon y dibujos): © 2026 Oscar Vaquero, todos los derechos reservados. Ver [LICENSE.md](LICENSE.md).
 
-## Avisos
+## Aviso
 
-- WoF es un **proyecto independiente, sin relación con Blizzard Entertainment**. *World of Warcraft* es una marca de Blizzard Entertainment. Este repositorio y la app **no incluyen archivos del juego**.
-- PayPal es una marca de PayPal, Inc.; su logo se usa solo para señalar el botón de agradecimiento.
-
-© 2026 Oscar Vaquero. Todos los derechos reservados para la app y el addon, salvo los componentes de terceros indicados, que conservan su propia licencia. Ver [LICENSE.md](LICENSE.md).
+WoF es un **proyecto no oficial e independiente**. No está hecho, avalado ni patrocinado por Blizzard Entertainment. *World of Warcraft* es una marca de Blizzard Entertainment. Ni este repositorio ni las descargas traen archivos del juego; las capturas muestran el juego de un usuario en funcionamiento. PayPal es una marca de PayPal, Inc.

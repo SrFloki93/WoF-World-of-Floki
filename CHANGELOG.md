@@ -2,6 +2,181 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.0
+- La flecha elige sola la forma más rápida de llegar: compara caminar o montar, volar, los vuelos que conocés, barcos, zepelines, tranvía, portales, la piedra y los hechizos de tu clase. Solo usa lo que tenés listo.
+- Cartel nuevo debajo de la flecha: qué hacer ahora, en qué paso vas y en cuánto llegás. Pasa al paso siguiente solo cuando cumplís el anterior.
+- Tocá el cartel para ver todos los pasos y elegir otra forma, por ejemplo para no gastar la piedra.
+- La flecha va por los pasillos en las nueve capitales, adentro, para salir y para entrar, y avisa cuándo tomar el ascensor. El mapa marca puertas, ascensores y portales.
+- Mazmorras de Rasganorte con varios pisos: flechas grandes para cambiar de piso y "Volver a donde estoy".
+- Si algo no se puede calcular, te dice por qué.
+- Arreglado: al cambiar de continente y volver, la flecha se quedaba sin camino hasta reiniciar el juego.
+
+## 0.99.0
+- Dalaran en el mapa: un mapa para la Ciudad y otro para las Cloacas, con flechas grandes para cambiar de piso.
+- El mapa se abre en el piso donde estás y cambia solo cuando subís o bajás. Si mirás el otro, tenés "Volver a donde estoy".
+- Se ven las escaleras, los portales de tu facción y la salida volando.
+- La flecha te lleva por los pasillos de Dalaran y te dice por qué escalera subir o bajar. Para salir usa un vuelo, un portal o tu montura voladora; ya no te manda caminando al vacío.
+- Barcos y zepelines en español, y el cartel dice adónde te llevan.
+- Arreglado: el barco de Ventormenta no se le ofrecía a la Alianza, y el de Bahía del Botín figuraba solo para la Horda.
+
+## 0.98.0
+- La Guía ahora son tres sugerencias separadas, que no se tapan entre sí. Cada una se mueve y se agranda en WoF > Editar pantalla, y se apaga en los ajustes de la Guía.
+- Preparación, a la izquierda: solo fuera de combate, lo que te falta antes de pelear. Nunca un ataque.
+- Rotación, en el centro: solo tus golpes (o tus curas, si sos sanador), con cuenta regresiva y destello. Si el golpe no llega dice "Acercate"; si conviene aguantar, "Esperá".
+- Momento, a la derecha: defenderte, cortar, maná, tótems, lo grande con élites y jefes, y el golpe en área con 3 enemigos o más. Se va al usarlo o a los 6 segundos, y no insiste enseguida.
+- Arreglado: una sugerencia quedaba trabada en el medio y no dejaba ver la rotación.
+- Arreglado: los golpes alrededor tuyo ya no se sugieren con el enemigo lejos.
+
+## 0.97.0
+- Chat en tres tamaños, tocando el botón redondo: solo el botón, limpio (unos renglones sin fondo que se apagan solos) y completo.
+- En limpio los toques pasan al juego: podés girar la cámara, moverte y pelear por encima de las letras.
+- En combate el completo pasa solo a limpio y después vuelve. Se puede apagar.
+- El chat se mueve y se agranda en WoF > Editar pantalla, y no se deja soltar encima de los controles.
+- Ajustes del chat: opacidad, segundos a la vista, renglones, qué canales salen en limpio y "Volver a como estaba".
+
+## 0.96.1
+- Ordenar mis barras: ya no repite adentro lo que tenés a mano afuera (botones sueltos, barra de formas, actitudes o auras, y los botones de la barra de tótems).
+- Chamán: Sanación en cadena va a la barra 1, para ayudar al sanador en mazmorras. Lo mismo con Rezo de sanación en el sacerdote Sombras.
+
+## 0.96.0
+- Barras: "Llenar los huecos vacíos" pone lo que aprendiste y no tenés a mano, sin mover lo que ya pusiste. Está en WoF > Guía > Mis pestañas.
+- "Ordenar mis barras" acomoda todo por uso y sin repetir. Primero te muestra cómo queda, y se puede deshacer.
+- Al aprender un poder, te pregunta dónde ponerlo. En pelea espera a que termines.
+- El número de una barra vacía se esconde, y aparece cuando arrastrás algo.
+- Druida feral: ya no se pierden Rugido salvaje, Triturar ni Furia del tigre al armar las barras.
+
+## 0.95.1
+- Libro de hechizos: la página de qué podés aprender tiene la barra para desplazar de las demás ventanas, y no muestra botones que ahí no servían.
+
+## 0.95.0
+- Bolsas y banco: botón "Ajustes" con columnas, tamaño del ícono, espaciado, escala, transparencia, separar por categorías, ordenar al abrir y más, igual que en la PC.
+- Batallas: botón "Marcador" arriba para ver el puntaje en plena pelea. Se cierra con la X y se puede mover con el editor.
+
+## 0.94.0
+- Pantalla de inicio nueva, con la estética "Drakkar": madera, marco de metal y Floki más grande.
+- Con el celular acostado, Floki va a la izquierda y todos los botones a la derecha, sin deslizar. Al girarlo se acomoda sola.
+- Gasta menos mientras está abierta.
+
+## 0.93.0
+- Marcador de batallas y arenas nuevo, con la estética "Drakkar": renglones más grandes, tu renglón en morado y los nombres con el color de su clase.
+- Quién ganó se ve en grande, y el marcador trabaja menos mientras está abierto.
+
+## 0.92.0
+- Perfiles: armás tu interfaz una vez, la guardás con un nombre y la usás en todos los personajes de la cuenta. Está en WoF > Interfaz > Pantalla: "Exportar configuración" e "Importar configuración".
+- Lleva posiciones, opciones, teclas, chat, escala y los botones de cada clase. Elegís qué traer, y los hechizos que falten se saltean.
+- Antes de importar se guarda lo que tenías: se vuelve con "Deshacer la importación".
+
+## 0.91.0
+- Ventana de JcJ nueva, con la estética "Drakkar": honor, equipos de arena, campos de batalla y la gente de cada equipo.
+- Los siete campos de batalla entran en la lista sin correrla, y los textos que salían en negro ahora se leen.
+- El maestro de batalla tiene la misma ventana.
+
+## 0.90.0
+- Listas desplegables nuevas, con la estética "Drakkar": madera, lo elegido en morado y renglones altos para tocar. Cambian en todas las ventanas del juego.
+- Ahora esperan 10 segundos antes de cerrarse solas, y las muy largas se achican para entrar en la pantalla.
+
+## 0.89.0
+- El cartel de novedades y los ajustes de la app, con la estética "Drakkar": madera, metal y trenza dorada.
+- Llaves y barras nuevas, con broche dorado. También cambian las listas, las preguntas, las fichas de objetos y el menú de cada jugador.
+- Los adornos de esas ventanas quedan quietos, así trabajan menos el celular y la batería.
+
+## 0.88.0
+- Ventana del entrenador nueva, con la estética "Drakkar": más grande y con renglones altos para tocar.
+- La lista del entrenador muestra cuánto cuesta cada cosa que te falta aprender, en rojo si no te alcanza.
+- El rango de cada hechizo se lee al lado de su nombre.
+
+## 0.87.0
+- Ventana de oficios nueva, con la estética "Drakkar": más grande, con renglones altos para tocar y espacio para tener las bolsas abiertas al lado.
+- Cada material dice cuánto tenés: en verde si alcanza, en rojo si falta.
+- Si usás Ackis Recipe List o Auctionator, sus botones quedan ordenados dentro de la ventana.
+
+## 0.86.1
+- Al escribir en una casilla de la parte de arriba (como el buscador de la subasta o el de las bolsas), la pantalla ya no sube: se ve lo que escribís.
+
+## 0.86.0
+- Casa de subastas nueva, con la estética "Drakkar": más grande, con el color de la calidad de cada objeto y los textos más fáciles de leer.
+- Con las bolsas abiertas, la subasta se achica sola para no taparlas; al cerrarlas vuelve a crecer.
+- Si usás Auctionator, sus pestañas Comprar, Vender y Más, y sus ventanitas, tienen el mismo aspecto.
+
+## 0.85.0
+- Correo nuevo, con la estética "Drakkar": más grande, y se toca el renglón entero para abrir una carta. Las que no leíste van en dorado.
+- Cada carta avisa en la lista si trae dinero o si hay que pagar para sacar lo que trae.
+- La carta abierta dice cuánto trae, y las ventas de la subasta muestran la cuenta completa.
+- Al escribir se ven siempre los doce lugares para objetos.
+- Si usás Postal, sus botones y casillas quedan ordenados dentro de la ventana.
+
+## 0.84.0
+- Mapa nuevo, con la estética "Drakkar": cada lugar tiene su medalla (vuelos, mazmorras, bandas, portales, barcos, zepelines y misiones) y los bordes son de pergamino quemado.
+- Al tocar un lugar del mapa aparece su tarjeta con su medalla, y el botón principal pone la flecha.
+- "Capas" muestra la medalla de cada cosa y abre al primer toque; "Mundo" deja elegir el continente por su nombre.
+- Tu flecha, el destino y el camino ahora son de metal, también en el minimapa.
+- Cuando un guardia de la ciudad te indica un lugar, se marca en el mapa y la flecha te lleva.
+- El mapa muestra solo las misiones que podés tomar: saca las que ya hiciste, las del otro bando, las de fiestas y las que piden algo que te falta.
+
+## 0.83.0
+- Vendedor nuevo, con la estética "Drakkar": más grande, con el color de la calidad de cada objeto y en rojo lo que tu personaje no puede usar.
+- Los productos del vendedor se tocan en todo el renglón, no solo en el dibujito.
+- Intercambio con otro jugador renovado: tu lado y el suyo bien separados; cuando alguien acepta, su lado se enciende en verde.
+
+## 0.82.0
+- Chat nuevo, con la estética "Drakkar": panel de madera con marco de metal y los mensajes en un hueco oscuro, para leer mejor sobre el juego.
+- Los susurros que te llegan van en una placa morada y lo que escribís vos, en una verde.
+- La burbuja del chat es una medalla de metal: con algo sin leer se enciende el aro y el número va en la esquina.
+
+## 0.81.0
+- Talentos y glifos nuevos, con la estética "Drakkar": árbol más grande con el paisaje de cada rama, y las ramas a la izquierda con sus puntos.
+- Cada talento dice cuánto tiene y cuánto entra. El marco verde es que podés ponerle puntos; el dorado, que está completo.
+- Las dos especializaciones se eligen arriba, y se ve siempre cuántos puntos te quedan sin usar.
+
+## 0.80.0
+- Buscador de mazmorras nuevo, con la estética "Drakkar": los roles son placas grandes que se tocan enteras y la lista se marca tocando el nombre.
+- Buscador de bandas con dos pestañas: "Anotarme" y "Ver quién busca". Al tocar a alguien se ve su clase, su nivel y su mensaje.
+- Los avisos de grupo listo, confirmar la función y tiempo en cola, más grandes y con el mismo estilo.
+
+## 0.79.0
+- Registro de misiones y charla con los personajes nuevos, con la estética "Drakkar": lista y detalle lado a lado, y los premios con el aro del color de su calidad.
+- Amigos, ¿quién?, hermandad, chat y banda con el mismo estilo: lo elegido en morado y los botones importantes siempre a mano.
+- Al tocar un amigo se ve su ficha, con "Invitar al grupo" y "Enviar mensaje". En la hermandad, la ficha de cada miembro se abre al costado.
+- La banda muestra los 8 grupos juntos.
+
+## 0.78.0
+- Bolsas y banco nuevos, con la estética "Drakkar": cada objeto va engarzado en metal y el metal se enciende con el color de su calidad. Los de misión, en dorado.
+- Separar y Llaves quedan en morado mientras están encendidos, y las pilas que se pueden separar se marcan del mismo color.
+- Letras más grandes en las bolsas, y el botón "..." ahora dice "Opciones".
+- Abrir las bolsas es más liviano: usan menos de un tercio de las imágenes que antes.
+- Los círculos de la Guía ya no se ven encima de las ventanas.
+
+## 0.77.0
+- Ventana del personaje nueva, con la estética "Drakkar": cada pieza de equipo lleva un aro del color de su calidad y tu personaje va en el medio, con aura de haki morado.
+- Los grupos de números del personaje se cambian con dos flechas grandes en vez de una lista chiquita, y se ve la durabilidad del equipo.
+- Mascotas, monturas, reputación, habilidades y monedas con el mismo estilo: lo elegido en morado y el detalle a la derecha.
+
+## 0.76.0
+- Libro de hechizos nuevo, con la estética "Drakkar": 12 hechizos por página con ícono y letra grandes, las ramas a la izquierda con su nombre y la elegida encendida en morado.
+- Los hechizos se tocan y se arrastran desde toda la chapa, no solo desde el ícono. Los pasivos van en gris y abajo dice en qué página estás y cuántas hay.
+
+## 0.75.0
+- Estética nueva "Drakkar": las ventanas propias son de madera quemada con marco de hierro y filo de oro, cantoneras talladas y una trenza dorada debajo del título. Los botones son chapas de cuero y metal que se hunden al tocarlos; lo elegido se enciende en morado.
+- Menú WoF nuevo: las ventanas del juego en losas con su ícono grande y lo de World of Floki al lado, todo a la vista.
+- Títulos con la letra del juego, más fácil de leer.
+- Más liviano: cada botón usa 3 imágenes en vez de 15.
+
+## 0.74.3
+- Avisos con el arte nuevo de Oscar, a todo color: cada uno de los 74 avisos tiene su propio dibujo (espadas, hachas, alas, arcos, fuego, hielo, sombras, enredaderas...) y ninguno se repite.
+- Momentos clave: un anillo dibujado rodea al botón grande, uno distinto para cada uno de los 67 momentos; los efectos de las habilidades también usan los dibujos nuevos.
+- Las 10 clases con los dibujos nuevos de Oscar, hechos de a uno y en grande (mucho más nítidos): los 74 avisos alrededor del personaje y los 67 anillos de los momentos clave del botón central.
+- Anillos de los momentos clave por encima del botón grande (antes el aro de piedra los tapaba): late el dibujo y suelta un eco que se abre. Los que cuentan cargas (puntos de combo del pícaro y del druida, Tejido de las Sombras, Explosión arcana) se prenden de a un pedazo por carga, con un destello, hasta llenarse. Lo que está por vencerse titila cada vez más rápido.
+- En /wof avisos, al tocar un aviso de la lista aparece "Este aviso": su tamaño, transparencia y altura propios, aparte de los generales. Tocar el número lo deja como lo general.
+- "El centro reacciona a" ahora también se respeta al probar un aviso de la lista.
+- Alas de los avisos con vida: entran estallando con un destello, laten suave, cuando están por vencer laten más rápido y al terminar se apagan de a poco. El resplandor y el brillo se mueven a destiempo del dibujo y se desprenden chispas.
+- La ventana de /wof avisos ya no cambia de tamaño al tocar opciones: respeta el que le diste con el editor de HUD.
+- El mapa propio ahora te ubica en las tierras de los elfos de sangre (Bosque Canción Eterna, Lunargenta, Tierras Fantasma, Isla de Quel'Danas) y de los draeneis (Isla Bruma Azur, Isla Bruma de Sangre, El Exodar): antes abría el mapa del juego.
+- Avisos alrededor del personaje más justos: solo aparecen si lo que aprovechan se puede usar ya (no estás muerto ni montado, alcanza el maná, la ira o la energía, no está en espera y, si es un golpe, tenés un enemigo vivo a tu alcance). Si hay varios, manda el más importante de tu rama.
+- Dibujos más nítidos y limpios: sin cajas de fondo ni pedazos de otros dibujos.
+- Avisos en su lugar: uno solo va a los dos lados; dos, uno a cada lado; la amenaza de los tanques y un tercer aviso, arriba de la cabeza.
+- Arreglado: con 3 cargas de Escudo de relámpagos (o cualquier efecto lleno) su ícono se agrandaba y tapaba al personaje. Ahora late con brillo.
+- Arreglado: la ventana de avisos (WoF > Interfaz > Aro > Avisos del personaje y efectos del aro) mostraba la lista vacía.
+
 ## 0.74.2
 - Tanques: el aviso de "Amenaza en riesgo" ahora también aparece alrededor del personaje: un ojo que vigila, del color de tu clase, que no usa ningún otro aviso. Sigue saliendo en el aro. En una banda se mira al personaje.
 - Avisos: 7 dibujos nuevos (ojo, cuernos, gota, reloj de arena, estallido, calavera y pluma) y un reparto nuevo: en ninguna rama hay dos avisos con el mismo dibujo ni dos que se parezcan.
