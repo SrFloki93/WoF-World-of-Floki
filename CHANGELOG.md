@@ -2,6 +2,22 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.10
+- Las bolsas avisan qué equipo te conviene: flecha verde si mejora tu especialización y un 2 si le sirve a la otra.
+- "Comparar", en el menú del objeto, abre una ficha con el puntaje de los dos objetos, las estadísticas una al lado de la otra y el efecto en tu personaje: poder, crítico, golpe, vida y más.
+- Tiene en cuenta los topes, los efectos de los abalorios, los bonos de conjunto y las armas de una o dos manos. Subiendo de nivel usa las prioridades de cada especialización.
+- Nunca equipa nada solo: hay que tocar Equipar. Se apaga en WoF, Interfaz, Bolsa: "Avisar qué equipo te conviene".
+
+## 0.100.9
+- Las sugerencias de la guía siguen el estilo que elegiste: escudos de barco en Drakkar, un trazo limpio en Minimalista, pincel y tinta en Tinta y papel. El Neón conserva su aro.
+- El tablero de auras (recargas, tu recurso, tótems, runas y puntos de combo) también: marcos y barras con el material de cada estilo.
+- Los colores que avisan algo (peligro, curar, lo que te falta) son los mismos de siempre.
+
+## 0.100.8
+- Las barras de vida y las descripciones ahora siguen siempre el estilo que elegiste al entrar. Antes, si tenías guardada una opción vieja, quedaban lisas o las del juego.
+- En Drakkar, el marco de las descripciones es mucho más chico: ocupa casi la mitad y los carteles de un renglón se leen mejor.
+- Si preferís las del juego, las dos se cambian en WoF, Interfaz: Marcos y Bolsa.
+
 ## 0.100.7
 - La línea del mapa va mucho más por los caminos: sigue sus curvas en vez de cortar derecho por el campo, y arranca siempre desde donde estás.
 - Drakkar es ahora un barco vikingo: madera del casco, vigas talladas, cabezas de dragón que echan fuego y brasas en los bordes. Cada poder es un escudo con llamas del color de tu clase, tu especialización o el elemento del tótem.
