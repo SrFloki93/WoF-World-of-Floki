@@ -68,7 +68,7 @@ Para salir usá **WoF → Menú de la app → Salir del juego**: así el juego g
 
 | El menú WoF: todo en un botón | El mapa |
 |---|---|
-| ![Menú WoF](capturas/menu-wof.jpg) | ![Mapa de Rasganorte](capturas/mapa.jpg) |
+| ![Menú WoF](capturas/menu-wof.jpg) | ![Mapa de Tanaris: misiones, vuelo y mazmorras](capturas/mapa.jpg) |
 
 | Libro de hechizos | Talentos |
 |---|---|
@@ -107,13 +107,14 @@ Los nombres de las cuentas están tapados a propósito.
 | **Sugerencias en pantalla** 🧪 | Tres ayudas separadas: preparación, rotación y momento. |
 | **Avisos por clase** | Dibujos propios para los efectos y momentos importantes de las 10 clases. |
 | **Marcos y placas** | Tu personaje, objetivo, grupo y banda, con escudos, curaciones que llegan y daño que falta. |
-| **Bolsas y banco** | Una sola ventana, con buscador, ordenar y separar. |
+| **Bolsas y banco** | Una sola ventana, con buscador, ordenar y separar. Tus opciones quedan guardadas para toda la cuenta. |
 | **Mapa** | Continente entero, zoom, niveles de cada zona y tu grupo. Muestra misiones, objetivos, mazmorras, vuelos y portales. |
 | **Flecha de ruta** | Sigue el camino de verdad: rodea montañas y usa ascensores, barcos y vuelos. |
 | **Mejor camino** 🧪 | La flecha compara vuelos, barcos, portales, piedra y hechizos, y te lleva paso a paso. |
 | **Mapa por pisos** | Dalaran, con la Ciudad y las Cloacas (en la PC: 🧪). Otras capitales y mazmorras de Rasganorte: 🧪. |
 | **Barcos y zepelines enemigos** 🧪 | Una opción del mapa, apagada de fábrica, los muestra en rojo: podés subir, pero es riesgoso. |
 | **Chat** | Pestañas, filtro de repetidos, respuestas rápidas y "Me afecta": qué te pega, qué te cura y quién te mató. |
+| **Editor de ventanas** | Cambiá el tamaño y el lugar del libro, el mapa, las bolsas, el banco, las misiones, los talentos y más, o volvé cada una al original (en la PC: 🧪). |
 | **Medidor** | Daño, sanación, absorción, muertes y más, con hasta 4 ventanas. |
 | **Ventanas renovadas** 🧪 | Personaje, hechizos, talentos, misiones, correo, subasta, oficios, vendedor, entrenador, JcJ y marcador. Se abren y se ven bien; faltan probar algunas acciones, como mandar correo, comprar o aprender. |
 | **Perfiles** 🧪 | Guardá tu interfaz con un nombre y usala en tus otros personajes. |
@@ -162,13 +163,16 @@ Los nombres de las cuentas están tapados a propósito.
 
 ![Editor de pantalla](capturas/editar-pantalla.jpg)
 
-Con **WoF → Editar pantalla** (en la PC, `/wof edit`) movés y cambiás de tamaño casi todo: botones, marcos, chat, minimapa, bolsas y también cosas de otros addons.
+Con **WoF → Editar pantalla** (en la PC, `/wof edit`) movés y cambiás de tamaño casi todo: botones, marcos, chat, minimapa y también cosas de otros addons. Con el botón **Ventanas** elegís una ventana de la lista (libro, mapa, bolsas, banco, misiones…) y le das el tamaño y el lugar que quieras.
+
+<p align="center"><img src="capturas/ventanas.jpg" alt="Lista de ventanas del editor" width="560"></p>
 
 | Distribución y perfiles | Estilo del aro |
 |---|---|
 | ![Interfaz: pantalla](capturas/interfaz.jpg) | ![Interfaz: aro](capturas/interfaz-aro.jpg) |
 
 - **Aro:** estilo Simple o Clase, en arco o en círculo, con la cantidad de filas y barras que quieras.
+- **Mantener objetivo:** lo prendés o apagás en **Interfaz → Marcos** y queda así con todos tus personajes.
 - **Placas de nombre:** Neón, Fina o las del juego.
 - **Misma pantalla para todos** tus personajes o una propia para cada uno.
 - **Accesos directos:** en el celular, dejá apretada una opción del menú WoF y queda como botón en la pantalla.

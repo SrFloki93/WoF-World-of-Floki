@@ -71,7 +71,7 @@ To quit, use **WoF → Menú de la app → Salir del juego** (App menu → Quit 
 
 | The WoF menu: everything in one button | The map |
 |---|---|
-| ![WoF menu](capturas/menu-wof.jpg) | ![Northrend map](capturas/mapa.jpg) |
+| ![WoF menu](capturas/menu-wof.jpg) | ![Tanaris map: quests, flight point and dungeons](capturas/mapa.jpg) |
 
 | Spellbook | Talents |
 |---|---|
@@ -110,13 +110,14 @@ Account names are hidden on purpose.
 | **On-screen suggestions** 🧪 | Three separate helpers: preparation, rotation and key moments. |
 | **Class alerts** | Original art for the important effects and moments of all 10 classes. |
 | **Unit frames and nameplates** | You, your target, party and raid, with shields, incoming heals and remaining damage. |
-| **Bags and bank** | A single window, with search, sort and split. |
+| **Bags and bank** | A single window, with search, sort and split. Your options are saved for the whole account. |
 | **Map** | Whole continents, zoom, zone levels and your party. Shows quests, objectives, dungeons, flight points and portals. |
 | **Route arrow** | Follows the real path: goes around mountains and uses lifts, boats and flights. |
 | **Best way there** 🧪 | The arrow compares flights, boats, portals, hearthstone and spells, then guides you step by step. |
 | **Map floors** | Dalaran, with the City and the Underbelly (on PC: 🧪). Other capitals and Northrend dungeons: 🧪. |
 | **Enemy boats and zeppelins** 🧪 | A map option, off by default, shows them in red: you can board, but it is risky. |
 | **Chat** | Tabs, repeat filter, quick replies and "Me afecta" (Affects me): what hits you, what heals you and who killed you. |
+| **Window editor** | Resize and move the spellbook, map, bags, bank, quests, talents and more, or set each one back to the original (on PC: 🧪). |
 | **Meter** | Damage, healing, absorbs, deaths and more, in up to 4 windows. |
 | **Restyled windows** 🧪 | Character, spells, talents, quests, mail, auction house, professions, vendor, trainer, PvP and scoreboard. They open and display well; some actions, such as sending mail, buying or training, still need testing. |
 | **Profiles** 🧪 | Save your interface under a name and use it on your other characters. |
@@ -165,13 +166,16 @@ Account names are hidden on purpose.
 
 ![Screen editor](capturas/editar-pantalla.jpg)
 
-With **WoF → Editar pantalla** (Edit screen; `/wof edit` on PC) you can move and resize almost everything: buttons, frames, chat, minimap, bags and even parts of other addons.
+With **WoF → Editar pantalla** (Edit screen; `/wof edit` on PC) you can move and resize almost everything: buttons, frames, chat, minimap and even parts of other addons. Use the **Ventanas** (Windows) button to pick a window from the list (spellbook, map, bags, bank, quests…) and set its size and position.
+
+<p align="center"><img src="capturas/ventanas.jpg" alt="Window list in the editor" width="560"></p>
 
 | Layout and profiles | Ring style |
 |---|---|
 | ![Interface: screen](capturas/interfaz.jpg) | ![Interface: ring](capturas/interfaz-aro.jpg) |
 
 - **Ring:** Simple or Class style, as an arc or a circle, with as many rows and bars as you like.
+- **Mantener objetivo** (Keep target): turn it on or off in **Interfaz → Marcos** (Interface → Frames) and it stays that way on all your characters.
 - **Nameplates:** Neon, Thin or the game's own.
 - **One layout for all** your characters, or a separate one for each.
 - **Shortcuts:** on the phone, press and hold an option in the WoF menu to keep it on screen as a button.

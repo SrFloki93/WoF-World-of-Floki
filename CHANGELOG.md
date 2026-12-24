@@ -2,6 +2,13 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.4
+- Arreglado: lo que elegís en el menú de las bolsas y del banco (como esconder la fila de bolsas) queda guardado para todos los personajes de la cuenta. Antes había que elegirlo de nuevo con cada uno. Lo mismo con el mapa.
+- "Mantener objetivo" ya no viene forzado: se prende o se apaga en WoF, Interfaz, Marcos, y queda así con todos tus personajes.
+- El editor ahora tiene "Ventanas": cambiá el tamaño y el lugar del libro, el mapa, las bolsas, el banco, las misiones, los talentos y más, o volvé cada una al original.
+- Botones de la pantalla con el estilo de hierro, cuero y oro. El botón WoF ahora es la medalla de Floki.
+- La ventana de avisos tiene el mismo estilo que las demás.
+
 ## 0.100.3
 - Arreglado: la app se cerraba al tocar Jugar después de instalarla o actualizarla. Pasaba en la 0.100.1 y la 0.100.2.
 - El cartel de la flecha ahora es chiquito: el dibujo y el tiempo. Tocalo para abrirlo, con los pasos y las otras formas, y tocalo de nuevo para achicarlo. Se abre solo unos segundos cuando hay algo nuevo que hacer, como tomar un vuelo o un ascensor.
