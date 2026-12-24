@@ -2,6 +2,11 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.11
+- Drakkar es más liviano: marcos finos de roble y bronce en las barras de vida, la barra de lanzamiento y las descripciones, en lugar de las vigas gruesas.
+- Los poderes llevan un aro fino con hilo de oro y un fuego bajo, que ya no tapa al poder de al lado. El color sigue siendo el de tu clase.
+- El tablero de auras queda más limpio: cada ícono lleva solo su filo de color y una raya de bronce.
+
 ## 0.100.10
 - Las bolsas avisan qué equipo te conviene: flecha verde si mejora tu especialización y un 2 si le sirve a la otra.
 - "Comparar", en el menú del objeto, abre una ficha con el puntaje de los dos objetos, las estadísticas una al lado de la otra y el efecto en tu personaje: poder, crítico, golpe, vida y más.

@@ -117,7 +117,7 @@ Account names are hidden on purpose.
 | **Map floors** | Dalaran, with the City and the Underbelly (on PC: 🧪). Other capitals and Northrend dungeons: 🧪. |
 | **Enemy boats and zeppelins** 🧪 | A map option, off by default, shows them in red: you can board, but it is risky. |
 | **Chat** | Tabs, repeat filter, quick replies and "Me afecta" (Affects me): what hits you, what heals you and who killed you. |
-| **Four styles** 🧪 | Drakkar, Neon, Minimalist or Ink and paper. On the phone, pick one on the start screen: it changes the whole app and the game. On PC: WoF, Interfaz, Pantalla. |
+| **Four styles** | Drakkar, Neon, Minimalist or Ink and paper. On the phone, pick one on the start screen: it changes the whole app and the game. On PC: WoF, Interfaz, Pantalla. |
 | **Window editor** | Resize and move the spellbook, map, bags, bank, quests, talents and more, or set each one back to the original (on PC: 🧪). |
 | **Meter** | Damage, healing, absorbs, deaths and more, in up to 4 windows. |
 | **Restyled windows** 🧪 | Character, spells, talents, quests, mail, auction house, professions, vendor, trainer, PvP and scoreboard. They open and display well; some actions, such as sending mail, buying or training, still need testing. |
