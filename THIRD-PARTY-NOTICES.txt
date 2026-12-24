@@ -64,6 +64,8 @@ XZ for Java ....................................................................
 5. LETRAS
 --------------------------------------------------------------------------------------------------------------
 Roboto Condensed (Google) ........ Apache-2.0 ............ licencias/Apache-2.0-Roboto.txt
+  (La letra de combate del estilo Neon, neon_LetraCombate.ttf, es Roboto Condensed MODIFICADA: solo el contorno, con otro
+  nombre. Sigue bajo Apache-2.0. Las de Drakkar y Tinta y papel son propias.)
 Bangers (Vernon Adams) ........... SIL Open Font License 1.1 ... licencias/OFL-Bangers.txt
   (Se usa tal cual, sin venderla sola; se conserva su aviso y su licencia.)
 

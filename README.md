@@ -114,6 +114,7 @@ Los nombres de las cuentas están tapados a propósito.
 | **Mapa por pisos** | Dalaran, con la Ciudad y las Cloacas (en la PC: 🧪). Otras capitales y mazmorras de Rasganorte: 🧪. |
 | **Barcos y zepelines enemigos** 🧪 | Una opción del mapa, apagada de fábrica, los muestra en rojo: podés subir, pero es riesgoso. |
 | **Chat** | Pestañas, filtro de repetidos, respuestas rápidas y "Me afecta": qué te pega, qué te cura y quién te mató. |
+| **Cuatro estilos** 🧪 | Drakkar, Neón, Minimalista o Tinta y papel. En el celular se eligen en la pantalla de inicio y cambian toda la app y el juego; en la PC, en WoF, Interfaz, Pantalla. |
 | **Editor de ventanas** | Cambiá el tamaño y el lugar del libro, el mapa, las bolsas, el banco, las misiones, los talentos y más, o volvé cada una al original (en la PC: 🧪). |
 | **Medidor** | Daño, sanación, absorción, muertes y más, con hasta 4 ventanas. |
 | **Ventanas renovadas** 🧪 | Personaje, hechizos, talentos, misiones, correo, subasta, oficios, vendedor, entrenador, JcJ y marcador. Se abren y se ven bien; faltan probar algunas acciones, como mandar correo, comprar o aprender. |

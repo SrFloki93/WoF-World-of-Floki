@@ -2,6 +2,21 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.7
+- La línea del mapa va mucho más por los caminos: sigue sus curvas en vez de cortar derecho por el campo, y arranca siempre desde donde estás.
+- Drakkar es ahora un barco vikingo: madera del casco, vigas talladas, cabezas de dragón que echan fuego y brasas en los bordes. Cada poder es un escudo con llamas del color de tu clase, tu especialización o el elemento del tótem.
+- Cada estilo tiene su propio efecto alrededor de los poderes, sus barras de vida y de lanzamiento, su descripción de hechizos y objetos, y su letra en los números del combate.
+- La línea del mapa, tu flecha, el destino y la flecha de guía también tienen dibujo en cada estilo.
+- Tinta y papel ahora se lee bien: letra en tinta oscura sobre papel, sin borde negro.
+
+## 0.100.6
+- "Estilo", en la pantalla de inicio, debajo del logo: Drakkar, Neón, Minimalista o Tinta y papel. Cambia toda la app en el momento, y el juego arranca con ese estilo al tocar Jugar. Vale para todas tus cuentas.
+- Se sacó del menú del juego: ahí daba un error y no cambiaba nada.
+- Tinta y papel es nuevo y puede tener algún texto difícil de leer: si encontrás uno, avisanos.
+
+## 0.100.5
+- Versión de prueba con el primer selector de estilo.
+
 ## 0.100.4
 - Arreglado: lo que elegís en el menú de las bolsas y del banco (como esconder la fila de bolsas) queda guardado para todos los personajes de la cuenta. Antes había que elegirlo de nuevo con cada uno. Lo mismo con el mapa.
 - "Mantener objetivo" ya no viene forzado: se prende o se apaga en WoF, Interfaz, Marcos, y queda así con todos tus personajes.
