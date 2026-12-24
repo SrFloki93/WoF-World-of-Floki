@@ -2,6 +2,14 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.13
+- La guía ya no ofrece poderes que no podés usar con tus armas: sin escudo no aparecen Muro de escudo, Reflejo de hechizos, Azote, Bloquear ni Embate con escudo. Lo mismo para el paladín, y para el pícaro sin daga.
+- En Guía, Mis pestañas podés marcar qué arma va en cada mano. Con eso esos poderes vuelven a aparecer: el primer toque pone el arma, el escudo y la actitud, y el segundo usa el poder.
+- Botón nuevo "Cambiar de armas": pone el escudo y, si ya lo tenés, vuelve a tus armas de siempre.
+- Aviso de equipo: se corrigió cuánto rinden los efectos de muchos abalorios y cuánto vale el golpe con dos armas.
+- La ficha de equipo explica por qué conviene un objeto y no el otro, y de dónde sale cada punto.
+- Pícaro: el valor de cada estadística se ajusta a tu personaje.
+
 ## 0.100.11
 - Drakkar es más liviano: marcos finos de roble y bronce en las barras de vida, la barra de lanzamiento y las descripciones, en lugar de las vigas gruesas.
 - Los poderes llevan un aro fino con hilo de oro y un fuego bajo, que ya no tapa al poder de al lado. El color sigue siendo el de tu clase.

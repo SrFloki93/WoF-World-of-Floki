@@ -106,6 +106,7 @@ Account names are hidden on purpose.
 |---|---|
 | **Spell ring** | Your spells around one big button, on several bars. Changes with your form, stance or stealth. |
 | **Bars that fill themselves** 🧪 | Fills empty slots or sorts everything by use, with preview and Undo. |
+| **Weapon swap** 🧪 | Choose what goes in each hand and shield abilities swap your weapons and stance for you: one tap prepares, the next one casts. |
 | **Guide** | Recommended talents, which spell to use and why, and what you are missing before a fight. **It only suggests: it never plays for you.** |
 | **On-screen suggestions** 🧪 | Three separate helpers: preparation, rotation and key moments. |
 | **Class alerts** | Original art for the important effects and moments of all 10 classes. |

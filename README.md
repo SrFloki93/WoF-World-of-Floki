@@ -103,6 +103,7 @@ Los nombres de las cuentas están tapados a propósito.
 |---|---|
 | **Aro de poderes** | Tus hechizos alrededor de un botón grande, en varias barras. Cambia con la forma, la actitud o el sigilo. |
 | **Barras que se arman solas** 🧪 | Llena los huecos vacíos u ordena todo por uso, con vista previa y Deshacer. |
+| **Cambio de armas** 🧪 | Marcás qué va en cada mano y los poderes con escudo cambian las armas y la actitud por vos: un toque prepara y el otro usa el poder. |
 | **Guía** | Talentos recomendados, qué poder conviene y por qué, y qué te falta antes de pelear. **Solo sugiere: nunca pelea por vos.** |
 | **Sugerencias en pantalla** 🧪 | Tres ayudas separadas: preparación, rotación y momento. |
 | **Avisos por clase** | Dibujos propios para los efectos y momentos importantes de las 10 clases. |
