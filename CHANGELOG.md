@@ -2,6 +2,21 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.15
+- Marco del enemigo: élite en dorado, raro en plateado y jefe en rojo, con el borde entero y la palabra al lado del nombre.
+- Barritas sobre los enemigos con el diseño que elegiste. Rojo vivo: te ataca. Naranja: está por atacarte. Verde: pelea con otro. Apagado: no está peleando. Si sos tanque, el verde es que lo tenés vos.
+- Mi daño sale en una lista arriba del marco del enemigo, con el ícono de cada poder. En el centro quedan solo los críticos, y lo que recibís sale arriba de tu barra de vida.
+- Los avisos de refuerzo se ven en el tablero y ya no ocupan los costados del personaje. Cada poder del tablero se marca con un color: dorado, ya volvió; verde, tu mejor golpe; violeta, lo deja un aviso; rojo, momento de rematar.
+- Medidores: el que tocás pasa adelante y tapa entero al de atrás.
+- Minimapa: las zonas de misión se cortan justo en el borde y ya no se salen.
+- Textos más claros en la guía, los avisos y la ficha de equipo: primero dicen qué conviene y después por qué. Un grito o refuerzo que falta ya no aparece como listo.
+
+## 0.100.14
+- Ficha de equipo: si un objeto puede ir en dos lugares, elegís cuál cambiar. Furia con dos armas de dos manos, o una con escudo, puede comparar y equipar en la mano derecha o en la izquierda.
+- La ficha se achica y se agranda con - y +, y con Resumir queda solo lo importante. Se acuerda de cómo la dejaste.
+- Las ventanas ya no se mezclan: la que abrís o tocás pasa entera adelante de las demás.
+- Armas marcadas: con Empuñadura de titán, el arma de dos manos también se puede marcar junto al escudo.
+
 ## 0.100.13
 - La guía ya no ofrece poderes que no podés usar con tus armas: sin escudo no aparecen Muro de escudo, Reflejo de hechizos, Azote, Bloquear ni Embate con escudo. Lo mismo para el paladín, y para el pícaro sin daga.
 - En Guía, Mis pestañas podés marcar qué arma va en cada mano. Con eso esos poderes vuelven a aparecer: el primer toque pone el arma, el escudo y la actitud, y el segundo usa el poder.
