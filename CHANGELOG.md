@@ -2,6 +2,12 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.16
+- Tinta y papel: el papel ahora es un papiro viejo, más oscuro y con fibras, en ventanas, bolsas, descripciones, mapa y botones.
+- Tinta y papel: la letra es blanca con borde negro, y los colores que avisan algo quedan vivos.
+- Tinta y papel: tu marco y el del enemigo van en solo tinta, sin hoja atrás. Élite, raro y jefe llevan el trazo de color alrededor de la vida, y si el enemigo no usa maná, furia ni energía, ese renglón no aparece.
+- Tinta y papel: el tablero tiene un borde fino y ocupa menos lugar, con los íconos del mismo tamaño.
+
 ## 0.100.15
 - Marco del enemigo: élite en dorado, raro en plateado y jefe en rojo, con el borde entero y la palabra al lado del nombre.
 - Barritas sobre los enemigos con el diseño que elegiste. Rojo vivo: te ataca. Naranja: está por atacarte. Verde: pelea con otro. Apagado: no está peleando. Si sos tanque, el verde es que lo tenés vos.
