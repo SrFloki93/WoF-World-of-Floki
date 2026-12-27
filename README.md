@@ -64,6 +64,76 @@ Para salir usá **WoF → Menú de la app → Salir del juego**: así el juego g
 2. Descomprimí `WoF.zip` y copiá las carpetas que trae a `Interface\AddOns` de tu WoW.
 3. Entrá con tu personaje y escribí `/wof`.
 
+## Cuatro estilos
+
+Elegís un estilo y cambia todo junto: ventanas, botones, mapa, bolsas, descripciones, barra de lanzamiento y **la forma de tu vida**. Los colores que avisan algo, como peligro o cura, significan lo mismo en los cuatro.
+
+### En la app
+
+En la pantalla de inicio, tocá las flechas al lado de **Estilo**. Cambia la app y también el juego.
+
+| Drakkar | Neón |
+|---|---|
+| ![La app en Drakkar](capturas/app-drakkar.jpg) | ![La app en Neón](capturas/app-neon.jpg) |
+
+| Minimalista | Tinta y papel |
+|---|---|
+| ![La app en Minimalista](capturas/app-minimalista.jpg) | ![La app en Tinta y papel](capturas/app-tinta.jpg) |
+
+**Así se ve jugando en el celular**
+
+| Drakkar | Neón |
+|---|---|
+| ![El juego en Drakkar](capturas/juego-drakkar.jpg) | ![El juego en Neón](capturas/juego-neon.jpg) |
+
+| Minimalista | Tinta y papel |
+|---|---|
+| ![El juego en Minimalista](capturas/juego-minimalista.jpg) | ![El juego en Tinta y papel](capturas/juego-tinta.jpg) |
+
+Los nombres de cuentas y personajes están tapados a propósito, y el fondo está desenfocado.
+
+### En el addon para PC
+
+Escribí `/wof`, entrá en **Pantalla → Estilo**, elegí uno y tocá **Aplicar**. Vale para todos los personajes de la cuenta.
+
+![La configuración del addon en los cuatro estilos](capturas/estilos-pc.jpg)
+
+## Las barras de vida
+
+Cada estilo muestra tu vida y la del enemigo a su manera, igual en el celular y en la PC. En todas ves el escudo que absorbe daño y las curaciones que llegan. El borde dorado es élite; el plateado, raro; el rojo, jefe.
+
+**Drakkar: escudo entero.** La pintura se borra como una torta y el canto es tu maná, furia o energía.
+
+![Drakkar: escudo entero.](capturas/vida-drakkar-escudo-es.jpg)
+
+**Drakkar: muro de escudos.** Diez escudos: cada uno es un 10 % de vida. Se elige en **Interfaz → Marcos → La vida en Drakkar** (en la PC, `/wof` → **Marcos**).
+
+![Drakkar: muro de escudos.](capturas/vida-drakkar-muro-es.jpg)
+
+**Neón: diez tubos de luz.** Cada tubo es un 10 % y se apagan a medida que perdés vida.
+
+![Neón: diez tubos de luz.](capturas/vida-neon-es.jpg)
+
+**Minimalista: bloque.** Se vacía hacia abajo como un vaso, con el porcentaje bien grande.
+
+![Minimalista: bloque.](capturas/vida-minimalista-es.jpg)
+
+**Tinta y papel: trazo de tinta.** Una barra pintada a pincel, sin marco pesado.
+
+![Tinta y papel: trazo de tinta.](capturas/vida-tinta-es.jpg)
+
+Estas imágenes de las vidas y la de la configuración de la PC son una simulación, hecha con los dibujos y el código del addon.
+
+**Qué podés cambiar**
+
+- **Color:** tu vida con el color de tu clase o sin él, y el color del escudo que absorbe daño.
+- **Qué se marca:** escudos, curaciones que vienen y el daño de tus DoTs y de tu hechizo. Cada uno se prende o se apaga.
+- **Efectos:** el pedazo perdido en rojo, el destello verde de la cura y el borde que late con poca vida, por separado.
+- **Lugar y tamaño:** cada estilo recuerda dónde pusiste tu vida, tu objetivo, el foco, la mascota y la barra de lanzamiento.
+- **Las del juego:** si las preferís, en **Marcos → Estilo de los marcos**.
+
+<p align="center"><img src="capturas/interfaz-marcos.jpg" alt="Opciones de los marcos en el celular" width="560"></p>
+
 ## Capturas
 
 | El menú WoF: todo en un botón | El mapa |
@@ -115,7 +185,7 @@ Los nombres de las cuentas están tapados a propósito.
 | **Mapa por pisos** | Dalaran, con la Ciudad y las Cloacas (en la PC: 🧪). Otras capitales y mazmorras de Rasganorte: 🧪. |
 | **Barcos y zepelines enemigos** 🧪 | Una opción del mapa, apagada de fábrica, los muestra en rojo: podés subir, pero es riesgoso. |
 | **Chat** | Pestañas, filtro de repetidos, respuestas rápidas y "Me afecta": qué te pega, qué te cura y quién te mató. |
-| **Cuatro estilos** | Drakkar, Neón, Minimalista o Tinta y papel. En el celular se eligen en la pantalla de inicio y cambian toda la app y el juego; en la PC, en WoF, Interfaz, Pantalla. Tu vida cambia de forma con cada uno: escudo vikingo, tubos de luz, bloque de color o trazo de tinta. |
+| **Cuatro estilos** | Drakkar, Neón, Minimalista o Tinta y papel. En el celular se eligen en la pantalla de inicio y cambian toda la app y el juego; en la PC, con `/wof`, en Pantalla. Tu vida cambia de forma con cada uno: escudo vikingo, tubos de luz, bloque de color o trazo de tinta. [Verlos](#cuatro-estilos). |
 | **Editor de ventanas** | Cambiá el tamaño y el lugar del libro, el mapa, las bolsas, el banco, las misiones, los talentos y más, o volvé cada una al original (en la PC: 🧪). |
 | **Medidor** | Daño, sanación, absorción, muertes y más, con hasta 4 ventanas. |
 | **Ventanas renovadas** 🧪 | Personaje, hechizos, talentos, misiones, correo, subasta, oficios, vendedor, entrenador, JcJ y marcador. Se abren y se ven bien; faltan probar algunas acciones, como mandar correo, comprar o aprender. |
@@ -175,7 +245,7 @@ Con **WoF → Editar pantalla** (en la PC, `/wof edit`) movés y cambiás de tam
 
 - **Aro:** estilo Simple o Clase, en arco o en círculo, con la cantidad de filas y barras que quieras.
 - **Mantener objetivo:** lo prendés o apagás en **Interfaz → Marcos** y queda así con todos tus personajes.
-- **Placas de nombre:** Neón, Fina o las del juego.
+- **Placas de nombre:** las del estilo elegido, Neón, Fina o las del juego.
 - **Misma pantalla para todos** tus personajes o una propia para cada uno.
 - **Accesos directos:** en el celular, dejá apretada una opción del menú WoF y queda como botón en la pantalla.
 

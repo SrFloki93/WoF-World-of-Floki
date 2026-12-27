@@ -67,6 +67,76 @@ To quit, use **WoF → Menú de la app → Salir del juego** (App menu → Quit 
 2. Unzip `WoF.zip` and copy the folders inside it to your WoW's `Interface\AddOns`.
 3. Log in to your character and type `/wof`.
 
+## Four styles
+
+Pick a style and everything changes together: windows, buttons, map, bags, tooltips, cast bar and **the shape of your health**. Colors that warn you, such as danger or healing, mean the same in all four.
+
+### In the app
+
+On the start screen, tap the arrows next to **Estilo** (Style). It changes the app and the game too.
+
+| Drakkar | Neon |
+|---|---|
+| ![The app in Drakkar](capturas/app-drakkar.jpg) | ![The app in Neon](capturas/app-neon.jpg) |
+
+| Minimalist | Ink and paper |
+|---|---|
+| ![The app in Minimalist](capturas/app-minimalista.jpg) | ![The app in Ink and paper](capturas/app-tinta.jpg) |
+
+**Playing on the phone**
+
+| Drakkar | Neon |
+|---|---|
+| ![The game in Drakkar](capturas/juego-drakkar.jpg) | ![The game in Neon](capturas/juego-neon.jpg) |
+
+| Minimalist | Ink and paper |
+|---|---|
+| ![The game in Minimalist](capturas/juego-minimalista.jpg) | ![The game in Ink and paper](capturas/juego-tinta.jpg) |
+
+Account and character names are hidden on purpose, and the background is blurred.
+
+### In the PC addon
+
+Type `/wof`, go to **Pantalla → Estilo** (Screen → Style), pick one and click **Aplicar** (Apply). It applies to every character on the account.
+
+![The addon settings in the four styles](capturas/estilos-pc.jpg)
+
+## Health bars
+
+Each style shows your health and your enemy's in its own way, the same on phone and PC. All of them show absorb shields and incoming heals. A gold border means elite; silver, rare; red, boss.
+
+**Drakkar: full shield.** The paint wears off like a pie chart and the rim is your mana, rage or energy.
+
+![Drakkar: full shield.](capturas/vida-drakkar-escudo-en.jpg)
+
+**Drakkar: shield wall.** Ten shields, each worth 10% of your health. Choose it in **Interfaz → Marcos → La vida en Drakkar** (Interface → Frames → Health in Drakkar). On PC, `/wof` → **Marcos**.
+
+![Drakkar: shield wall.](capturas/vida-drakkar-muro-en.jpg)
+
+**Neon: ten light tubes.** Each tube is 10% and they go dark as you lose health.
+
+![Neon: ten light tubes.](capturas/vida-neon-en.jpg)
+
+**Minimalist: block.** It drains downward like a glass, with a large percentage.
+
+![Minimalist: block.](capturas/vida-minimalista-en.jpg)
+
+**Ink and paper: ink stroke.** A brush-painted bar without a heavy frame.
+
+![Ink and paper: ink stroke.](capturas/vida-tinta-en.jpg)
+
+These health images and the PC settings image are a simulation made with the addon's own art and code.
+
+**What you can change**
+
+- **Color:** your health in your class color or not, and the color of the absorb shield.
+- **What is marked:** shields, incoming heals, and the damage from your DoTs and your current spell. Turn each one on or off.
+- **Effects:** the lost chunk in red, the green healing flash and the low-health pulsing border, separately.
+- **Place and size:** each style remembers where you put your health, target, focus, pet and cast bar.
+- **The game's own:** if you prefer them, in **Marcos → Estilo de los marcos** (Frames → Frame style).
+
+<p align="center"><img src="capturas/interfaz-marcos.jpg" alt="Frame options on the phone" width="560"></p>
+
 ## Screenshots
 
 | The WoF menu: everything in one button | The map |
@@ -118,7 +188,7 @@ Account names are hidden on purpose.
 | **Map floors** | Dalaran, with the City and the Underbelly (on PC: 🧪). Other capitals and Northrend dungeons: 🧪. |
 | **Enemy boats and zeppelins** 🧪 | A map option, off by default, shows them in red: you can board, but it is risky. |
 | **Chat** | Tabs, repeat filter, quick replies and "Me afecta" (Affects me): what hits you, what heals you and who killed you. |
-| **Four styles** | Drakkar, Neon, Minimalist or Ink and paper. On the phone, pick one on the start screen: it changes the whole app and the game. On PC: WoF, Interfaz, Pantalla. Your health changes shape with each one: Viking shield, light tubes, color block or ink stroke. |
+| **Four styles** | Drakkar, Neon, Minimalist or Ink and paper. On the phone, pick one on the start screen: it changes the whole app and the game. On PC: `/wof`, under Pantalla. Your health changes shape with each one: Viking shield, light tubes, color block or ink stroke. [See them](#four-styles). |
 | **Window editor** | Resize and move the spellbook, map, bags, bank, quests, talents and more, or set each one back to the original (on PC: 🧪). |
 | **Meter** | Damage, healing, absorbs, deaths and more, in up to 4 windows. |
 | **Restyled windows** 🧪 | Character, spells, talents, quests, mail, auction house, professions, vendor, trainer, PvP and scoreboard. They open and display well; some actions, such as sending mail, buying or training, still need testing. |
@@ -178,7 +248,7 @@ With **WoF → Editar pantalla** (Edit screen; `/wof edit` on PC) you can move a
 
 - **Ring:** Simple or Class style, as an arc or a circle, with as many rows and bars as you like.
 - **Mantener objetivo** (Keep target): turn it on or off in **Interfaz → Marcos** (Interface → Frames) and it stays that way on all your characters.
-- **Nameplates:** Neon, Thin or the game's own.
+- **Nameplates:** matching your style, Neon, Thin or the game's own.
 - **One layout for all** your characters, or a separate one for each.
 - **Shortcuts:** on the phone, press and hold an option in the WoF menu to keep it on screen as a button.
 
