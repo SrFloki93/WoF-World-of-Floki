@@ -67,9 +67,9 @@ To quit, use **WoF → Menú de la app → Salir del juego** (App menu → Quit 
 2. Unzip `WoF.zip` and copy the folders inside it to your WoW's `Interface\AddOns`.
 3. Log in to your character and type `/wof`.
 
-## Four styles
+## Five styles
 
-Pick a style and everything changes together: windows, buttons, map, bags, tooltips, cast bar and **the shape of your health**. Colors that warn you, such as danger or healing, mean the same in all four.
+Pick a style and everything changes together: windows, buttons, map, bags, tooltips, cast bar and **the shape of your health**. Colors that warn you, such as danger or healing, mean the same in all five.
 
 ### In the app
 
@@ -83,6 +83,10 @@ On the start screen, tap the arrows next to **Estilo** (Style). It changes the a
 |---|---|
 | ![The app in Minimalist](capturas/app-minimalista.jpg) | ![The app in Ink and paper](capturas/app-tinta.jpg) |
 
+**3 Katanas (new):** cracked stone, cut corners and lightning at the edges.
+
+<p align="center"><img src="capturas/app-katanas.jpg" alt="The app in 3 Katanas" width="300"></p>
+
 **Playing on the phone**
 
 | Drakkar | Neon |
@@ -93,13 +97,17 @@ On the start screen, tap the arrows next to **Estilo** (Style). It changes the a
 |---|---|
 | ![The game in Minimalist](capturas/juego-minimalista.jpg) | ![The game in Ink and paper](capturas/juego-tinta.jpg) |
 
+**3 Katanas**
+
+![The game in 3 Katanas](capturas/juego-katanas.jpg)
+
 Account and character names are hidden on purpose, and the background is blurred.
 
 ### In the PC addon
 
 Type `/wof`, go to **Pantalla → Estilo** (Screen → Style), pick one and click **Aplicar** (Apply). It applies to every character on the account.
 
-![The addon settings in the four styles](capturas/estilos-pc.jpg)
+![The addon settings in the five styles](capturas/estilos-pc.jpg)
 
 ## Health bars
 
@@ -124,6 +132,10 @@ Each style shows your health and your enemy's in its own way, the same on phone 
 **Ink and paper: ink stroke.** A brush-painted bar without a heavy frame.
 
 ![Ink and paper: ink stroke.](capturas/vida-tinta-en.jpg)
+
+**3 Katanas: three katanas and a medallion.** The medallion shows the percentage, the middle blade is your health and the lower one is your mana, rage or energy. The bar above enemies is a katana too.
+
+![3 Katanas: three katanas and a medallion.](capturas/vida-katanas-en.jpg)
 
 These health images and the PC settings image are a simulation made with the addon's own art and code.
 
@@ -188,7 +200,7 @@ Account names are hidden on purpose.
 | **Map floors** | Dalaran, with the City and the Underbelly (on PC: 🧪). Other capitals and Northrend dungeons: 🧪. |
 | **Enemy boats and zeppelins** 🧪 | A map option, off by default, shows them in red: you can board, but it is risky. |
 | **Chat** | Tabs, repeat filter, quick replies and "Me afecta" (Affects me): what hits you, what heals you and who killed you. |
-| **Four styles** | Drakkar, Neon, Minimalist or Ink and paper. On the phone, pick one on the start screen: it changes the whole app and the game. On PC: `/wof`, under Pantalla. Your health changes shape with each one: Viking shield, light tubes, color block or ink stroke. [See them](#four-styles). |
+| **Five styles** | Drakkar, Neon, Minimalist, Ink and paper or 3 Katanas. On the phone, pick one on the start screen: it changes the whole app and the game. On PC: `/wof`, under Pantalla. Your health changes shape with each one: Viking shield, light tubes, color block, ink stroke or katanas. [See them](#five-styles). |
 | **Window editor** | Resize and move the spellbook, map, bags, bank, quests, talents and more, or set each one back to the original (on PC: 🧪). |
 | **Meter** | Damage, healing, absorbs, deaths and more, in up to 4 windows. |
 | **Restyled windows** 🧪 | Character, spells, talents, quests, mail, auction house, professions, vendor, trainer, PvP and scoreboard. They open and display well; some actions, such as sending mail, buying or training, still need testing. |

@@ -64,9 +64,9 @@ Para salir usá **WoF → Menú de la app → Salir del juego**: así el juego g
 2. Descomprimí `WoF.zip` y copiá las carpetas que trae a `Interface\AddOns` de tu WoW.
 3. Entrá con tu personaje y escribí `/wof`.
 
-## Cuatro estilos
+## Cinco estilos
 
-Elegís un estilo y cambia todo junto: ventanas, botones, mapa, bolsas, descripciones, barra de lanzamiento y **la forma de tu vida**. Los colores que avisan algo, como peligro o cura, significan lo mismo en los cuatro.
+Elegís un estilo y cambia todo junto: ventanas, botones, mapa, bolsas, descripciones, barra de lanzamiento y **la forma de tu vida**. Los colores que avisan algo, como peligro o cura, significan lo mismo en los cinco.
 
 ### En la app
 
@@ -80,6 +80,10 @@ En la pantalla de inicio, tocá las flechas al lado de **Estilo**. Cambia la app
 |---|---|
 | ![La app en Minimalista](capturas/app-minimalista.jpg) | ![La app en Tinta y papel](capturas/app-tinta.jpg) |
 
+**3 Katanas (nuevo):** piedra agrietada, puntas cortadas y rayos en las esquinas.
+
+<p align="center"><img src="capturas/app-katanas.jpg" alt="La app en 3 Katanas" width="300"></p>
+
 **Así se ve jugando en el celular**
 
 | Drakkar | Neón |
@@ -90,13 +94,17 @@ En la pantalla de inicio, tocá las flechas al lado de **Estilo**. Cambia la app
 |---|---|
 | ![El juego en Minimalista](capturas/juego-minimalista.jpg) | ![El juego en Tinta y papel](capturas/juego-tinta.jpg) |
 
+**3 Katanas**
+
+![El juego en 3 Katanas](capturas/juego-katanas.jpg)
+
 Los nombres de cuentas y personajes están tapados a propósito, y el fondo está desenfocado.
 
 ### En el addon para PC
 
 Escribí `/wof`, entrá en **Pantalla → Estilo**, elegí uno y tocá **Aplicar**. Vale para todos los personajes de la cuenta.
 
-![La configuración del addon en los cuatro estilos](capturas/estilos-pc.jpg)
+![La configuración del addon en los cinco estilos](capturas/estilos-pc.jpg)
 
 ## Las barras de vida
 
@@ -121,6 +129,10 @@ Cada estilo muestra tu vida y la del enemigo a su manera, igual en el celular y 
 **Tinta y papel: trazo de tinta.** Una barra pintada a pincel, sin marco pesado.
 
 ![Tinta y papel: trazo de tinta.](capturas/vida-tinta-es.jpg)
+
+**3 Katanas: tres katanas y un medallón.** El medallón lleva el porcentaje, la hoja del medio es la vida y la de abajo, el maná, la furia o la energía. La barra sobre los enemigos también es una katana.
+
+![3 Katanas: tres katanas y un medallón.](capturas/vida-katanas-es.jpg)
 
 Estas imágenes de las vidas y la de la configuración de la PC son una simulación, hecha con los dibujos y el código del addon.
 
@@ -185,7 +197,7 @@ Los nombres de las cuentas están tapados a propósito.
 | **Mapa por pisos** | Dalaran, con la Ciudad y las Cloacas (en la PC: 🧪). Otras capitales y mazmorras de Rasganorte: 🧪. |
 | **Barcos y zepelines enemigos** 🧪 | Una opción del mapa, apagada de fábrica, los muestra en rojo: podés subir, pero es riesgoso. |
 | **Chat** | Pestañas, filtro de repetidos, respuestas rápidas y "Me afecta": qué te pega, qué te cura y quién te mató. |
-| **Cuatro estilos** | Drakkar, Neón, Minimalista o Tinta y papel. En el celular se eligen en la pantalla de inicio y cambian toda la app y el juego; en la PC, con `/wof`, en Pantalla. Tu vida cambia de forma con cada uno: escudo vikingo, tubos de luz, bloque de color o trazo de tinta. [Verlos](#cuatro-estilos). |
+| **Cinco estilos** | Drakkar, Neón, Minimalista, Tinta y papel o 3 Katanas. En el celular se eligen en la pantalla de inicio y cambian toda la app y el juego; en la PC, con `/wof`, en Pantalla. Tu vida cambia de forma con cada uno: escudo vikingo, tubos de luz, bloque de color, trazo de tinta o katanas. [Verlos](#cinco-estilos). |
 | **Editor de ventanas** | Cambiá el tamaño y el lugar del libro, el mapa, las bolsas, el banco, las misiones, los talentos y más, o volvé cada una al original (en la PC: 🧪). |
 | **Medidor** | Daño, sanación, absorción, muertes y más, con hasta 4 ventanas. |
 | **Ventanas renovadas** 🧪 | Personaje, hechizos, talentos, misiones, correo, subasta, oficios, vendedor, entrenador, JcJ y marcador. Se abren y se ven bien; faltan probar algunas acciones, como mandar correo, comprar o aprender. |

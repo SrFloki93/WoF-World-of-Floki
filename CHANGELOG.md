@@ -2,6 +2,15 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.18
+- Estilo nuevo: 3 Katanas. Tu vida y la del enemigo son tres katanas con un medallón que lleva el porcentaje: la hoja del medio es la vida y la de abajo, el maná, la furia o la energía. Con poca vida despierta el demonio: humo violeta, rayos y la hoja en rojo.
+- 3 Katanas: ventanas, menús, medidor y descripciones de piedra agrietada, con las puntas cortadas, filo de bronce, rayos en las cuatro esquinas, pestañas verdes y la X roja. En Livianos los rayos quedan quietos.
+- 3 Katanas: la barra sobre los enemigos es una katana corta: la hoja entera lleva el color de la vida. Solo élite (dorado), raro (plateado) y jefe (rojo) tienen contorno.
+- 3 Katanas: poderes en guardas de katana, tres hojas alrededor del botón grande, un tajo al usar un poder y letra de combate propia. El minimapa es redondo solo en este estilo.
+- 3 Katanas: los efectos del enemigo van centrados debajo de su marco; el objetivo del objetivo y el foco, arriba, en la misma columna, y tu barra de lanzamiento, debajo de tu vida. La primera vez arranca en esos lugares y después los podés mover.
+- 3 Katanas: con un druida transformado, la katana de arriba muestra tu maná, con su número.
+- Al escribir en el correo, la subasta, los oficios y el buscador del libro vuelve a verse la rayita que marca dónde va el texto.
+
 ## 0.100.17
 - Drakkar: tu vida y la del enemigo tienen dos formas nuevas. Escudo entero: la pintura se borra como una torta y el canto es el maná, la furia o la energía. Muro de escudos: diez escudos, cada uno es un 10 % de vida.
 - Drakkar: si el enemigo no usa maná, furia ni energía, ese renglón ya no aparece. En pelea el borde de tu escudo se pone rojo, y élite, raro y jefe llevan el suyo de color.
