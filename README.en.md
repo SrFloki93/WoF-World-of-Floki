@@ -194,6 +194,7 @@ Account names are hidden on purpose.
 | **Class alerts** | Original art for the important effects and moments of all 10 classes. |
 | **Unit frames and nameplates** | You, your target, party and raid, with shields, incoming heals and remaining damage. |
 | **Bags and bank** | A single window, with search, sort and split. Your options are saved for the whole account. |
+| **GS (GearScore)** 🧪 | For every item, for you and for other players just by pointing at them. Same number as GearScoreLite, with no extra addon. |
 | **Map** | Whole continents, zoom, zone levels and your party. Shows quests, objectives, dungeons, flight points and portals. |
 | **Route arrow** | Follows the real path: goes around mountains and uses lifts, boats and flights. |
 | **Best way there** 🧪 | The arrow compares flights, boats, portals, hearthstone and spells, then guides you step by step. |

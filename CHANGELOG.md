@@ -2,6 +2,17 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.21
+- El GS de otro jugador se ve al pasar por encima o al elegirlo, sin abrir la inspección, y aparece más rápido. En combate se ve el último guardado.
+
+## 0.100.20
+- GS al inspeccionar: espera a que lleguen todos los objetos del otro jugador antes de mostrar el total. Antes podía salir más bajo.
+
+## 0.100.19
+- GS (GearScore) propio, sin otro addon: en la descripción de cada objeto, al pie de tu personaje y al inspeccionar a otro jugador. Da el mismo número que GearScoreLite, y resta si falta encantar.
+- El GS de los jugadores que ya inspeccionaste queda guardado y se ve en su descripción. Se apaga en Bolsa y objetos: Mostrar el GS.
+- Los objetos que tocás en el chat de la app también muestran su GS.
+
 ## 0.100.18
 - Estilo nuevo: 3 Katanas. Tu vida y la del enemigo son tres katanas con un medallón que lleva el porcentaje: la hoja del medio es la vida y la de abajo, el maná, la furia o la energía. Con poca vida despierta el demonio: humo violeta, rayos y la hoja en rojo.
 - 3 Katanas: ventanas, menús, medidor y descripciones de piedra agrietada, con las puntas cortadas, filo de bronce, rayos en las cuatro esquinas, pestañas verdes y la X roja. En Livianos los rayos quedan quietos.
