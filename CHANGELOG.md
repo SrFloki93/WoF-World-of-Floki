@@ -2,6 +2,28 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.17
+- Drakkar: tu vida y la del enemigo tienen dos formas nuevas. Escudo entero: la pintura se borra como una torta y el canto es el maná, la furia o la energía. Muro de escudos: diez escudos, cada uno es un 10 % de vida.
+- Drakkar: si el enemigo no usa maná, furia ni energía, ese renglón ya no aparece. En pelea el borde de tu escudo se pone rojo, y élite, raro y jefe llevan el suyo de color.
+- Drakkar: al recibir un golpe, la vida que perdiste queda un instante en rojo; en los enemigos, en naranja. Al curarte, lo que recuperaste se ve en verde.
+- Drakkar: los números del escudo son mucho más grandes, también los segundos debajo de los íconos del enemigo. El del centro va sin el signo de porcentaje para que entre mejor.
+- Drakkar: los números de daño y de curación que salen sobre el escudo vuelven a tener el tamaño de siempre.
+- Se elige en Configuración, Marcos, "La vida en Drakkar". El grupo y la banda siguen con barras.
+- Minimalista: tu vida y la del enemigo son un bloque de color que se vacía hacia abajo, como un vaso, con el porcentaje bien grande encima. Al costado van el maná en una columna celeste, el nombre y los números.
+- Minimalista: el escudo que absorbe daño se ve sobre el bloque, en su color, y al lado cuánto aguanta. El golpe va en rojo (en los enemigos, en naranja) y la cura, en verde.
+- Minimalista: una cura en camino se ve como un tramo verde suave, hasta donde va a subir la vida. El escudo de JcJ es más chico y va en la punta del bloque.
+- El registro de combate del juego a veces se traba y deja de avisar: la interfaz ahora lo nota y lo destraba solo. Con el registro trabado no se contaban la Égida Divina ni los números de daño.
+- El escudo que absorbe daño ahora cuenta de verdad: Palabra de poder: Escudo y las barreras del mago suman tu poder con hechizos, y en el sacerdote también los talentos (antes salía solo el valor básico, 2230). La Égida Divina suma el 30% de cada cura crítica; antes contaba 2.
+- El escudo de otra persona empieza con el valor básico, porque el juego no dice su equipo, y se corrige cuando se lo ve romperse.
+- Minimalista: los números de al lado del bloque (la vida, el maná y lo que aguanta el escudo) son más grandes, para leerlos de un vistazo.
+- Minimalista: el cuadro del objetivo del objetivo muestra adentro, pegada al costado, una línea con su maná, furia o energía.
+- Drakkar y Neón: el escudo que absorbe daño se ve sobre la vida, en su color, y una cura en camino es un tramo verde en lugar de una línea.
+- Tu barra de lanzamiento ya no tapa tu vida: si se tocan, se corre sola debajo de los números, en todos los estilos. El lugar que le diste no cambia.
+- Mover tus marcos ya no desacomoda los otros estilos: cada estilo recuerda dónde pusiste tu vida, tu objetivo, el objetivo del objetivo, el foco, la mascota y tu barra de lanzamiento. Lo que ya tenías acomodado queda en Drakkar.
+- Neón: tu vida y la del enemigo son diez tubos de luz, cada uno un 10 %, sin el cuadro negro detrás. Los números van afuera, más grandes, y se ponen rojos con poca vida.
+- Neón: al recibir un golpe, los tubos que perdiste quedan un instante en rojo; en los enemigos, en naranja. Al curarte, lo que recuperaste se ve en verde.
+- Neón: el maná va en celeste, para no confundirlo con la vida azul, y ese renglón no aparece si el enemigo no usa maná, furia ni energía. El grupo y la banda siguen con barras.
+
 ## 0.100.16
 - Tinta y papel: el papel ahora es un papiro viejo, más oscuro y con fibras, en ventanas, bolsas, descripciones, mapa y botones.
 - Tinta y papel: la letra es blanca con borde negro, y los colores que avisan algo quedan vivos.
