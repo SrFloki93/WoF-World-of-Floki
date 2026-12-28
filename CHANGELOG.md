@@ -2,11 +2,48 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.31
+- Subasta, Comprar: botón Puedo usar, para ver solo lo que tu personaje puede usar. Queda guardado.
+- Subasta, Comprar: botón Filtros, con nivel, calidad, tipo (dagas, placas, telas...) y parte del cuerpo.
+- Subasta, Comprar: con Para mi nivel busca cosas de tu nivel y hasta 5 menos, con un solo toque.
+
+## 0.100.30
+- Subasta, Vender: la lista de subastas ahora está al costado y a toda la altura. Se ven 7 a la vez, con el precio por unidad y el del montón.
+- Subasta, Vender: tus cosas aparecen ordenadas por tipo: materiales, equipo, consumibles, gemas, recetas y glifos, y otros.
+- Subasta, Vender: el precio, las cantidades y el botón de vender quedaron juntos en el medio, con botones más grandes para el dedo.
+
+## 0.100.29
+- Subasta propia: arreglado el fondo que dejaba ver la subasta del juego por detrás, y los carteles de Cambiar, Vender y Comprar, que se abrían atrás de la ventana y la dejaban oscura.
+- Subasta, Vender: tocás cualquier subasta de la lista y usa su precio. Si es tuya, lo copia igual; si es de otro, le pone 5% menos. También hay un botón con tu último precio de ese objeto.
+- Subasta, Mis subastas: tocás una tuya y pasás a vender otra igual al mismo precio.
+
+## 0.100.28
+- Subasta propia: arreglado que se veía la subasta del juego por detrás, con las dos encimadas.
+- Subasta propia: si tocás una subasta tuya en la lista de precios, te lleva a ella en Mis subastas, para verla o cancelarla. Las monedas del precio ya no tapan el texto.
+
+## 0.100.27
+- Subasta propia: se abre sola al hablar con el subastador, con tres pestañas y botones grandes: Comprar, Vender y Mis subastas. Con Ver la de siempre volvés a la del juego (y a Auctionator, si lo tenés), y queda recordado.
+- Subasta, Vender: tocás el objeto y te propone 1 cobre menos que el más barato, o el precio que pongas vos. Lee solo las páginas que hacen falta, recuerda cada precio 30 minutos y, antes de confirmar, mira si alguien lo bajó.
+- Subasta, Comprar: busca por nombre o categoría y ordena por precio de cada unidad. Siempre muestra el total antes de comprar.
+- Subasta, Mis subastas: te dice en cuáles te ganaron el precio y desde ahí las cancelás.
+
 ## 0.100.26
 - Flecha: antes de elegir cómo ir, mide cuánto se camina de verdad. Ya no te manda a pie en línea recta sobre el agua si te conviene un vuelo que conocés: de Orgrimmar a Azshara, por ejemplo, ahora va por Puesto del Hachazo.
 - Flecha: Azshara quedaba desconectada del resto del mapa en su puente de entrada. Arreglado. Tampoco usa más como camino el río al lado de Orgrimmar.
 - Flecha: si el destino está en una isla, te lleva hasta la costa que más conviene y te avisa que el último tramo va derecho, porque ahí no se llega caminando.
 - Flecha: al salir de una ciudad ya no te manda de vuelta a la puerta que acabás de cruzar.
+
+## 0.100.25
+- 3 Katanas: todas las ventanas, las de la app y las del juego, ahora tienen haki. Relámpagos negros con borde violeta o rojo recorren el marco, sube un aura de fuego oscuro y al abrirse la ventana estalla. Los menús y las descripciones del juego llevan un efecto más suave. Detrás de tu personaje y de tu mascota, un aura de fuego oscuro reemplaza al aro quieto. En Modo liviano queda todo quieto.
+- 3 Katanas: arreglado que los efectos quedaban siempre quietos en las cuentas que habían elegido los efectos Livianos en versiones viejas.
+- Modo liviano: si lo prendías con una cuenta y lo apagabas con otra, a la primera le quedaban los efectos apagados. Ahora se acomoda sola al entrar.
+
+## 0.100.24
+- Sugerencias: la espera global (la pausa corta después de cada habilidad) se ve en todos los círculos, no solo en el principal.
+- Mientras dura esa espera, tocar una sugerencia no hace nada. Si la tocás justo antes de que termine, sale apenas se puede.
+
+## 0.100.23
+- 3 Katanas: los rayos de las esquinas ahora también chispean en las ventanas de la app: el menú WoF, Guía, Interfaz, los ajustes y la pantalla de inicio. Son más grandes. En Modo liviano quedan quietos.
 
 ## 0.100.22
 - Chat: "Ocultar a la otra facción" ahora vale en todo el mundo y también en el chat del juego. Nunca oculta a tu facción, a tu grupo, a la hermandad ni los susurros.

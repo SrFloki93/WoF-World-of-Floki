@@ -83,7 +83,7 @@ On the start screen, tap the arrows next to **Estilo** (Style). It changes the a
 |---|---|
 | ![The app in Minimalist](capturas/app-minimalista.jpg) | ![The app in Ink and paper](capturas/app-tinta.jpg) |
 
-**3 Katanas (new):** cracked stone, cut corners and lightning at the edges.
+**3 Katanas (new):** cracked stone, cut corners, lightning at the edges and a haki aura around the frame. 🧪
 
 <p align="center"><img src="capturas/app-katanas.jpg" alt="The app in 3 Katanas" width="300"></p>
 
@@ -195,6 +195,7 @@ Account names are hidden on purpose.
 | **Unit frames and nameplates** | You, your target, party and raid, with shields, incoming heals and remaining damage. |
 | **Bags and bank** | A single window, with search, sort and split. Your options are saved for the whole account. |
 | **GS (GearScore)** 🧪 | For every item, for you and for other players just by pointing at them. Same number as GearScoreLite, with no extra addon. |
+| **Custom auction house** 🧪 | Buy, sell and manage your auctions with big buttons. It compares unit prices, suggests what to sell for, tells you when you have been undercut, and filters by what you can use, level, quality and type. It always shows the total before you confirm, and one button takes you back to the original. |
 | **Hide the other faction** 🧪 | Their /say and /yell messages stay out of your chat, anywhere in the world. Turn it on in the chat filters. |
 | **Map** | Whole continents, zoom, zone levels and your party. Shows quests, objectives, dungeons, flight points and portals. |
 | **Route arrow** | Follows the real path: goes around mountains and uses lifts, boats and flights. |

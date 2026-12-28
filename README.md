@@ -80,7 +80,7 @@ En la pantalla de inicio, tocá las flechas al lado de **Estilo**. Cambia la app
 |---|---|
 | ![La app en Minimalista](capturas/app-minimalista.jpg) | ![La app en Tinta y papel](capturas/app-tinta.jpg) |
 
-**3 Katanas (nuevo):** piedra agrietada, puntas cortadas y rayos en las esquinas.
+**3 Katanas (nuevo):** piedra agrietada, puntas cortadas, rayos en las esquinas y haki alrededor del marco. 🧪
 
 <p align="center"><img src="capturas/app-katanas.jpg" alt="La app en 3 Katanas" width="300"></p>
 
@@ -192,6 +192,7 @@ Los nombres de las cuentas están tapados a propósito.
 | **Marcos y placas** | Tu personaje, objetivo, grupo y banda, con escudos, curaciones que llegan y daño que falta. |
 | **Bolsas y banco** | Una sola ventana, con buscador, ordenar y separar. Tus opciones quedan guardadas para toda la cuenta. |
 | **GS (GearScore)** 🧪 | El de cada objeto, el tuyo y el de otro jugador con solo señalarlo. Mismo número que GearScoreLite, sin instalar otro addon. |
+| **Subasta propia** 🧪 | Comprar, Vender y Mis subastas, con botones grandes. Compara por precio de cada unidad, te propone a cuánto vender, te avisa si te ganaron el precio y filtra por lo que podés usar, nivel, calidad y tipo. Siempre muestra el total antes de confirmar, y con un botón volvés a la del juego. |
 | **Ocultar a la otra facción** 🧪 | No ves en el chat lo que dicen o gritan los de la facción contraria, en todo el mundo. Se prende en los filtros del chat. |
 | **Mapa** | Continente entero, zoom, niveles de cada zona y tu grupo. Muestra misiones, objetivos, mazmorras, vuelos y portales. |
 | **Flecha de ruta** | Sigue el camino de verdad: rodea montañas y usa ascensores, barcos y vuelos. |
