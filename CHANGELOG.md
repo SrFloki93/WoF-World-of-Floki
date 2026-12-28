@@ -2,6 +2,36 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.37
+- Entre Las Estepas Ardientes y La Garganta de Fuego la flecha va por dentro de la Montaña Roca Negra: rampa, anillo sobre la lava y puerta del otro lado. También te lleva por la cadena hasta las entradas de las mazmorras.
+- En todo el mundo se cerraron las subidas falsas por laderas y terrazas: de una zona a otra pasa solo por los valles, túneles y caminos reales.
+- Si quedaste arriba de una montaña, primero te baja al camino más cercano en vez de cruzarla.
+
+## 0.100.36
+- Caminando, la flecha ya no te manda a cruzar montañas: de un mapa a otro va solo por los pasos que existen.
+- Reconoce puentes que antes ignoraba, como los del Paso de la Muerte, la Vega de Tuercespina y Las Mil Agujas.
+- Si sos chamán con Caminar sobre el agua, caballero de la muerte con Senda de Escarcha, o fantasma, también va por el agua cuando conviene, sin entrar donde da fatiga.
+- Volando en Rasganorte, rodea el mar donde da fatiga.
+- Si no conoce un paso a pie, te lo dice en vez de señalarte la montaña.
+
+## 0.100.35
+- Jugador contra jugador: mantené el dedo sobre tu marco y elegí Activado o Desactivado. En el celular faltaba esa opción.
+- Foco: ya podés ponérselo a un enemigo aunque estés sin grupo. Elegilo, mantené el dedo sobre su marco y tocá Poner como foco. Antes ese menú no se abría.
+- El foco se pone y se quita al instante, sin pasar por el chat.
+
+## 0.100.34
+- Exportar e Importar ahora son dos ventanas separadas y con menos botones. Exportar: ponés un nombre y elegís qué guardar. Importar: tocás uno de la lista y confirmás.
+- Exportar nunca borra nada: si el nombre ya existe, el que estaba queda en la lista como "(anterior)".
+- Antes de importar te dice qué cambia, y en la lista se ve de qué carpeta vino cada uno.
+
+## 0.100.33
+- Libro de hechizos: Anterior y Siguiente se ven blancos cuando se pueden usar. Antes quedaban grises siempre.
+- Estilo 3 Katanas: las pestañas sin elegir y los botones apagados ahora se leen bien, en todas las ventanas.
+
+## 0.100.32
+- Perfiles: lo que exportás aparece en todas tus cuentas y en todas tus carpetas del juego. Exportá, salí del juego y tocá JUGAR con la otra cuenta o carpeta.
+- Tu interfaz no cambia hasta que toques "Importar configuración".
+
 ## 0.100.31
 - Subasta, Comprar: botón Puedo usar, para ver solo lo que tu personaje puede usar. Queda guardado.
 - Subasta, Comprar: botón Filtros, con nivel, calidad, tipo (dagas, placas, telas...) y parte del cuerpo.
