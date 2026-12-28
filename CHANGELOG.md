@@ -2,6 +2,9 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.22
+- Chat: "Ocultar a la otra facción" ahora vale en todo el mundo y también en el chat del juego. Nunca oculta a tu facción, a tu grupo, a la hermandad ni los susurros.
+
 ## 0.100.21
 - El GS de otro jugador se ve al pasar por encima o al elegirlo, sin abrir la inspección, y aparece más rápido. En combate se ve el último guardado.
 

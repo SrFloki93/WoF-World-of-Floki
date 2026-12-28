@@ -192,6 +192,7 @@ Los nombres de las cuentas están tapados a propósito.
 | **Marcos y placas** | Tu personaje, objetivo, grupo y banda, con escudos, curaciones que llegan y daño que falta. |
 | **Bolsas y banco** | Una sola ventana, con buscador, ordenar y separar. Tus opciones quedan guardadas para toda la cuenta. |
 | **GS (GearScore)** 🧪 | El de cada objeto, el tuyo y el de otro jugador con solo señalarlo. Mismo número que GearScoreLite, sin instalar otro addon. |
+| **Ocultar a la otra facción** 🧪 | No ves en el chat lo que dicen o gritan los de la facción contraria, en todo el mundo. Se prende en los filtros del chat. |
 | **Mapa** | Continente entero, zoom, niveles de cada zona y tu grupo. Muestra misiones, objetivos, mazmorras, vuelos y portales. |
 | **Flecha de ruta** | Sigue el camino de verdad: rodea montañas y usa ascensores, barcos y vuelos. |
 | **Mejor camino** 🧪 | La flecha compara vuelos, barcos, portales, piedra y hechizos, y te lleva paso a paso. |
