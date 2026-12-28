@@ -2,6 +2,12 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.26
+- Flecha: antes de elegir cómo ir, mide cuánto se camina de verdad. Ya no te manda a pie en línea recta sobre el agua si te conviene un vuelo que conocés: de Orgrimmar a Azshara, por ejemplo, ahora va por Puesto del Hachazo.
+- Flecha: Azshara quedaba desconectada del resto del mapa en su puente de entrada. Arreglado. Tampoco usa más como camino el río al lado de Orgrimmar.
+- Flecha: si el destino está en una isla, te lleva hasta la costa que más conviene y te avisa que el último tramo va derecho, porque ahí no se llega caminando.
+- Flecha: al salir de una ciudad ya no te manda de vuelta a la puerta que acabás de cruzar.
+
 ## 0.100.22
 - Chat: "Ocultar a la otra facción" ahora vale en todo el mundo y también en el chat del juego. Nunca oculta a tu facción, a tu grupo, a la hermandad ni los susurros.
 
