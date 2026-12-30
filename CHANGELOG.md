@@ -2,6 +2,30 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.40
+- Qué equipo conviene: ahora cuenta la velocidad del arma. Un arma lenta que pega fuerte puede ganarle a una rápida con más daño por segundo, como en Chamán Mejora. También cuenta el daño que hacen algunas armas al acertar y avisa si rinde más cambiarla de mano.
+- Estilo 3 Katanas: el color y el fuego de las descripciones ahora dicen la calidad del objeto. Gris y blanco casi sin efecto, verde con luz verde, azul con algunas llamas, épico con fuego morado y legendario con fuego naranja. Antes dependía del tamaño del cartel.
+- El fuego de las descripciones ya no va acelerado ni marea, y las llamas tienen dieciséis figuras distintas, también en las ventanas.
+
+## 0.100.39
+- Botón Compartir en la ventana de tus profesiones: elegís a quién (hermandad, grupo, un canal como Comercio, los que están cerca o tu objetivo) y se manda. Está en todas, también en Minería.
+- Con enlace, el otro ve tus recetas. Los oficios que el juego no deja enlazar, como Minería, mandan el nombre y cuánto sabés.
+- Al tocar el enlace de la profesión de otro en el chat de la app, se ve qué nivel tiene.
+- Botón del objeto de misión: si una misión te da algo para usar, como las bombas que se tiran volando o lo que saca un alma, aparece solo un botón con ese objeto y se va cuando la terminás.
+- En Interfaz, Objeto de misión, elegís si va aparte, en el centro del aro (fuera de combate) o si no lo querés ver. El aparte se mueve y se agranda en el editor.
+
+## 0.100.38
+- Buscador en el mapa: tocá Buscar, escribí parte de un nombre y elegí "Ver en el mapa" o "Llevame". Encuentra mazmorras, bandas, zonas, ciudades, vuelos y más de mil lugares, en cualquier continente.
+- También entiende las siglas de los canales, como ICC, BRD o ZG, y no importan los acentos ni las mayúsculas.
+- En el mapa faltaban la Ciudadela de la Corona de Hielo, sus tres mazmorras, El Sagrario Rubí, Guarida de Alanegra y Ruinas de Ahn'Qiraj. Ya están, y se completaron los niveles que no aparecían.
+- Templo Sumergido, Gnomeregan, Maraudon y otras quedaban marcadas sobre el portal bajo tierra: ahora marcan la entrada que se ve desde afuera.
+- Qué equipo conviene: ahora lee tus talentos. Los que convierten una estadística en otra, como Maña mental del chamán o Afinar la puntería del cazador, se cuentan según los puntos que les pusiste, en todas las clases.
+- Chamán Mejora: la comparación muestra también poder con hechizos, crítico con hechizos y maná.
+- Guía de talentos "A tu manera", en todas las clases: mira cómo jugás (solo o en grupo, con cuidado o al límite, si buscás jugadores y si te falta maná) y elige los puntos que siguen. Sirve del 10 al 80 y recién llegado al 80.
+- Dice por qué va cada punto y si te conviene reiniciar o seguir con lo que tenés. Cada rasgo se puede corregir a mano. Nada se aprende solo: lo confirmás con Aprender.
+- Rotación: con poco maná deja de sugerir hechizos caros, como los choques y la Nova de Fuego del chamán, salvo que el enemigo esté por caer.
+- El símbolo de JcJ del grupo y la banda es más chico. El del grupo va al costado izquierdo, afuera de las barras. En el editor tocá el de cualquier compañero para moverlo, achicarlo o agrandarlo: cambia en todos. Se ve aunque estés sin grupo, con el tamaño escrito.
+
 ## 0.100.37
 - Entre Las Estepas Ardientes y La Garganta de Fuego la flecha va por dentro de la Montaña Roca Negra: rampa, anillo sobre la lava y puerta del otro lado. También te lleva por la cadena hasta las entradas de las mazmorras.
 - En todo el mundo se cerraron las subidas falsas por laderas y terrazas: de una zona a otra pasa solo por los valles, túneles y caminos reales.
