@@ -184,7 +184,8 @@ Los nombres de las cuentas están tapados a propósito.
 | | |
 |---|---|
 | **Aro de poderes** | Tus hechizos alrededor de un botón grande, en varias barras. Cambia con la forma, la actitud o el sigilo. |
-| **Barras que se arman solas** 🧪 | Llena los huecos vacíos u ordena todo por uso, con vista previa y Deshacer. |
+| **Barras que se arman solas** 🧪 | Llena los huecos vacíos u ordena todo por uso, con vista previa y Deshacer. En la vista previa podés llevar un poder sobre otro, de cualquier barra, y se cambian de lugar. |
+| **Floki Auras** 🧪 | Tus efectos, enfriamientos y recursos en un tablero. Los ves todos juntos, cambiás cada uno (tamaño, color, opacidad, tiempo, cuándo se ve) y lo llevás a donde quieras. |
 | **Cambio de armas** 🧪 | Marcás qué va en cada mano y los poderes con escudo cambian las armas y la actitud por vos: un toque prepara y el otro usa el poder. |
 | **Guía** | Talentos recomendados, qué poder conviene y por qué, y qué te falta antes de pelear. **Solo sugiere: nunca pelea por vos.** |
 | **Sugerencias en pantalla** 🧪 | Tres ayudas separadas: preparación, rotación y momento. |

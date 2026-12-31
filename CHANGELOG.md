@@ -2,6 +2,18 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.52
+- Floki Auras: ventana nueva para verlas y cambiarlas una por una. Con un botón ves todas, ninguna o solo una, y la muestra las prende todas para que veas cuánto ocupan. Está en WoF > Interfaz > Pantalla.
+- Cada aura tiene lo suyo: tamaño, opacidad, color del borde, tiempo, cargas, si late y cuándo se ve. También la podés sacar del tablero y arrastrarla adonde quieras.
+- Si tenés más de nueve efectos a la vez, los que no entraban ahora se ven en otro renglón, arriba.
+- Guía > Mis pestañas > Ordenar mis barras: podés llevar un poder sobre otro, de cualquier barra, y se cambian de lugar. La próxima vez que ordenes, la guía lo recuerda.
+- Al ordenar las barras, si hacés daño, lo que pega a varios enemigos va antes que las curas para otros.
+- En el minimapa, cada compañero de grupo se ve con un solo punto, del color de su clase. Antes algunos aparecían dos veces.
+- Las ventanas que agrandaste, achicaste o moviste se abren directo con su tamaño y en su lugar. Antes aparecían un instante como de fábrica y después saltaban.
+- Qué equipo conviene: en Chamán Mejora y Guerrero Furia, un arma de dos manos ahora descuenta los golpes de la segunda arma que se pierden.
+- Subasta > Comprar: se agregó la categoría Glifos. En Filtros elegís de qué clase los querés y si son mayores o menores.
+- Subasta > Comprar: "Puedo usar" y los filtros ya no quedan prendidos de una vez para la otra. Y si buscás algo por su nombre y un filtro lo escondía, los saca y lo busca de nuevo.
+
 ## 0.100.51
 - El teclado del celular ya no se come letras: con SwiftKey y otros teclados que mandan palabras enteras, todo lo que escribís llega al juego.
 - Avisos nuevos y animados del Guerrero, Cazador, Brujo y Druida. Ya no se confunden entre ellos y el color dice qué pasa: rojo es peligro, verde te cura, celeste es maná y violeta es que pegás más fuerte.

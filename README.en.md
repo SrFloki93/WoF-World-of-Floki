@@ -187,7 +187,8 @@ Account names are hidden on purpose.
 | | |
 |---|---|
 | **Spell ring** | Your spells around one big button, on several bars. Changes with your form, stance or stealth. |
-| **Bars that fill themselves** 🧪 | Fills empty slots or sorts everything by use, with preview and Undo. |
+| **Bars that fill themselves** 🧪 | Fills empty slots or sorts everything by use, with preview and Undo. In the preview you can drag one ability onto another, on any bar, and they swap places. |
+| **Floki Auras** 🧪 | Your effects, cooldowns and resources on one board. See them all at once, change each one (size, color, opacity, timer, when it shows) and move it anywhere. |
 | **Weapon swap** 🧪 | Choose what goes in each hand and shield abilities swap your weapons and stance for you: one tap prepares, the next one casts. |
 | **Guide** | Recommended talents, which spell to use and why, and what you are missing before a fight. **It only suggests: it never plays for you.** |
 | **On-screen suggestions** 🧪 | Three separate helpers: preparation, rotation and key moments. |
