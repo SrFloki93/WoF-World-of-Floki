@@ -199,6 +199,7 @@ Account names are hidden on purpose.
 | **Custom auction house** 🧪 | Buy, sell and manage your auctions with big buttons. It compares unit prices, suggests what to sell for, tells you when you have been undercut, and filters by what you can use, level, quality and type. It always shows the total before you confirm, and one button takes you back to the original. |
 | **Hide the other faction** 🧪 | Their /say and /yell messages stay out of your chat, anywhere in the world. Turn it on in the chat filters. |
 | **Map** | Whole continents, zoom, zone levels and your party. Shows quests, objectives, dungeons, flight points and portals. |
+| **Flight map** 🧪 | When you talk to a flight master: big points, a list of destinations with how long each one takes, and the route and price before you leave. |
 | **Route arrow** | Follows the real path: between zones it uses the passes, bridges and tunnels that exist, plus lifts, boats and flights. If you can walk on water, it also uses rivers and coasts. |
 | **Export and import your interface** 🧪 | Save your setup under a name and use it on another character. Exporting never deletes the previous one. |
 | **Best way there** 🧪 | The arrow compares flights, boats, portals, hearthstone and spells, then guides you step by step. |

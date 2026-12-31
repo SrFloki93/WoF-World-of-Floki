@@ -2,6 +2,11 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.53
+- El maestro de vuelo tiene ventana propia: puntos grandes, lista de destinos con lo que tarda cada uno, y el recorrido y el precio antes de salir.
+- Más ordenado por dentro: las tareas que se repiten comparten un solo reloj.
+- Arreglado: "equipo", "cerebro" y otras partes se apagaban solas con el aviso "falló varias veces". Era una falla al armar la versión para descargar, y la tenían también las anteriores.
+
 ## 0.100.52
 - Floki Auras: ventana nueva para verlas y cambiarlas una por una. Con un botón ves todas, ninguna o solo una, y la muestra las prende todas para que veas cuánto ocupan. Está en WoF > Interfaz > Pantalla.
 - Cada aura tiene lo suyo: tamaño, opacidad, color del borde, tiempo, cargas, si late y cuándo se ve. También la podés sacar del tablero y arrastrarla adonde quieras.
