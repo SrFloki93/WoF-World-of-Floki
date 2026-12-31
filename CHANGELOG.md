@@ -2,6 +2,48 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.50
+- Tres avisos nuevos del Pícaro, con dibujos que se mueven. Envenenar: veneno verde a los costados con las 5 dosis de Veneno mortal y 4 puntos de combo o más. Cortale el hechizo: un aro de polvo que gira en el botón central y polvo a los costados, cuando tu objetivo lanza algo que Patada puede cortar. Tu momento de pegar: sombras con rayos rojos y los segundos que quedan, con Danza de las Sombras, Subidón de adrenalina o Exterminio.
+- Cada aviso se puede apagar solo: abrí la ventana de avisos, tocá uno y usá "Este aviso: prendido".
+
+## 0.100.49
+- Avisos del Caballero de la Muerte: Máquina de matar es violeta y ya no se confunde con Niebla helada. En Sangre, a los pies, Barrera de hojas es blanca y Venganza sangrienta, violeta.
+
+## 0.100.48
+- Avisos del Sacerdote Sagrado: Serendipia es verde y ya no se confunde con Oleada de Luz. Concentración sagrada es celeste y Resistencia bendita, blanca.
+- Aros del Sacerdote: rojo si se te vence Toque vampírico, verde para Peste devoradora y Supresión de dolor, y celeste si te queda poco maná.
+- La barra de tótems ya no se corre al invocar los lobos (ni cuando se van) en combate: queda donde la pusiste.
+
+## 0.100.47
+- Aros del Paladín: los siete eran casi el mismo dorado. Ahora cada uno tiene su color: rojo si perdés la amenaza, verde para Imposición de manos, blanco para Protección divina, azul para Escudo sagrado, violeta si te falta el sello y celeste para Súplica divina. Señal de la Luz sigue dorada.
+- Avisos de los pies del Paladín: Gracia de la Luz son alas celestes, Reducto un destello azul y Venganza una espada roja, para que no se mezclen con los dorados.
+
+## 0.100.46
+- Avisos del Mago de Fuego: cuatro eran casi la misma llama. Ahora Impacto es roca fundida, Iniciafuegos una bola de fuego fucsia y Determinación ardiente una llama dorada. Racha de calor queda igual.
+
+## 0.100.45
+- Avisos del Chamán: tres eran casi el mismo rayo azul. Ahora Foco elemental es un destello dorado, Arma vorágine una tormenta violeta y Ráfaga un viento verde con hojas.
+
+## 0.100.44
+- Al acercar un módulo a otro aparece una sombra que muestra dónde quedaría: si soltás ahí, queda pegado, parejo y con el tamaño del otro. Si seguís de largo, no pasa nada. Funciona en el editor y con los medidores.
+- Nada se sale de la pantalla: al mover o agrandar íconos, barras, el aro o las ventanas en el editor, frenan en el borde.
+- La barra de formas mide lo justo para tu personaje: un ícono en el Sacerdote Sombra, dos en el Pícaro.
+
+## 0.100.43
+- Qué equipo conviene: ahora cuenta las gemas que tenés puestas con lo que suman de verdad, y dice aparte cuánto perdés por el encantamiento y si conviene encantar el nuevo antes de cambiar.
+- Libro de hechizos más chico: las ramas van en una fila arriba, los hechizos ocupan menos y las flechas de página aparecen solo si hay más de una. El consejo de cómo usar un hechizo está en el signo de pregunta.
+- Talentos más angosta: las ramas van arriba con sus puntos al lado del nombre, y Aprender y Reiniciar aparecen cuando hay puntos a prueba. Entran más filas del árbol sin bajar.
+- Las marcas de la guía de talentos: cuántos puntos faltan ahora se lee dentro del ícono.
+
+## 0.100.42
+- Bolsas y banco más angostos y más bajos: los botones de arriba ahora son dibujos chicos que dicen su nombre al pasar el mouse o tocarlos, y el buscador se abre con el catalejo. Si tenés puesta la barra de bolsas, el buscador sigue siempre a la vista.
+- Bolsas por categorías: con pocas columnas elegidas, los objetos ahora usan todo el ancho de la ventana. Antes quedaba vacío el lado derecho.
+- El botón Opciones de la bolsa aparece solo con el banco, un vendedor, el correo, un comercio o la subasta abiertos. En el resto de los casos, sostené el dedo sobre el objeto, con el Puntero apagado: es el mismo menú.
+
+## 0.100.41
+- Bolsas y banco por categorías: ocupan mucho menos lugar. Los grupos chicos comparten renglón y los casilleros libres se juntan en uno solo con el número de los que quedan. Para guardar algo, soltalo ahí.
+- La bolsa y el banco ahora se ajustan por separado: categorías, tamaño del ícono, orden y todo lo demás. Cada uno arranca con lo que ya tenías elegido.
+
 ## 0.100.40
 - Qué equipo conviene: ahora cuenta la velocidad del arma. Un arma lenta que pega fuerte puede ganarle a una rápida con más daño por segundo, como en Chamán Mejora. También cuenta el daño que hacen algunas armas al acertar y avisa si rinde más cambiarla de mano.
 - Estilo 3 Katanas: el color y el fuego de las descripciones ahora dicen la calidad del objeto. Gris y blanco casi sin efecto, verde con luz verde, azul con algunas llamas, épico con fuego morado y legendario con fuego naranja. Antes dependía del tamaño del cartel.

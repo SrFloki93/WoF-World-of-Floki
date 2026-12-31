@@ -191,7 +191,7 @@ Account names are hidden on purpose.
 | **Weapon swap** 🧪 | Choose what goes in each hand and shield abilities swap your weapons and stance for you: one tap prepares, the next one casts. |
 | **Guide** | Recommended talents, which spell to use and why, and what you are missing before a fight. **It only suggests: it never plays for you.** |
 | **On-screen suggestions** 🧪 | Three separate helpers: preparation, rotation and key moments. |
-| **Class alerts** | Original art for the important effects and moments of all 10 classes. |
+| **Class alerts** | Original art for the important effects and moments of all 10 classes. Each one can be turned off separately (🧪), and the new Rogue alerts have moving art (🧪). |
 | **Unit frames and nameplates** | You, your target, party and raid, with shields, incoming heals and remaining damage. |
 | **Bags and bank** | A single window, with search, sort and split. Your options are saved for the whole account. |
 | **GS (GearScore)** 🧪 | For every item, for you and for other players just by pointing at them. Same number as GearScoreLite, with no extra addon. |

@@ -188,7 +188,7 @@ Los nombres de las cuentas están tapados a propósito.
 | **Cambio de armas** 🧪 | Marcás qué va en cada mano y los poderes con escudo cambian las armas y la actitud por vos: un toque prepara y el otro usa el poder. |
 | **Guía** | Talentos recomendados, qué poder conviene y por qué, y qué te falta antes de pelear. **Solo sugiere: nunca pelea por vos.** |
 | **Sugerencias en pantalla** 🧪 | Tres ayudas separadas: preparación, rotación y momento. |
-| **Avisos por clase** | Dibujos propios para los efectos y momentos importantes de las 10 clases. |
+| **Avisos por clase** | Dibujos propios para los efectos y momentos importantes de las 10 clases. Cada uno se puede apagar por separado (🧪), y los nuevos del Pícaro tienen dibujos que se mueven (🧪). |
 | **Marcos y placas** | Tu personaje, objetivo, grupo y banda, con escudos, curaciones que llegan y daño que falta. |
 | **Bolsas y banco** | Una sola ventana, con buscador, ordenar y separar. Tus opciones quedan guardadas para toda la cuenta. |
 | **GS (GearScore)** 🧪 | El de cada objeto, el tuyo y el de otro jugador con solo señalarlo. Mismo número que GearScoreLite, sin instalar otro addon. |
