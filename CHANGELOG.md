@@ -2,6 +2,15 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.51
+- El teclado del celular ya no se come letras: con SwiftKey y otros teclados que mandan palabras enteras, todo lo que escribís llega al juego.
+- Avisos nuevos y animados del Guerrero, Cazador, Brujo y Druida. Ya no se confunden entre ellos y el color dice qué pasa: rojo es peligro, verde te cura, celeste es maná y violeta es que pegás más fuerte.
+- Todas las ventanas se arrastran de la franja del título, como la bolsa: personaje, libro, talentos, misiones, amigos, correo y las demás. Cada una recuerda dónde la dejaste. En combate el juego no deja mover algunas.
+- Ventana del personaje mucho más chica: arriba el nombre, el nivel y el GS en un renglón, y las otras páginas son un dibujo. Los efectos de tu estilo siguen igual.
+- Las estadísticas se abren y se cierran con la solapa Estadísticas del costado, también en combate, y queda como la dejaste.
+- El título se cambia tocando el nombre. La camisa y el tabardo van abajo, más chicos, junto al estado del equipo.
+- Mascotas, Reputación, Habilidades y Monedas también son más chicas.
+
 ## 0.100.50
 - Tres avisos nuevos del Pícaro, con dibujos que se mueven. Envenenar: veneno verde a los costados con las 5 dosis de Veneno mortal y 4 puntos de combo o más. Cortale el hechizo: un aro de polvo que gira en el botón central y polvo a los costados, cuando tu objetivo lanza algo que Patada puede cortar. Tu momento de pegar: sombras con rayos rojos y los segundos que quedan, con Danza de las Sombras, Subidón de adrenalina o Exterminio.
 - Cada aviso se puede apagar solo: abrí la ventana de avisos, tocá uno y usá "Este aviso: prendido".
