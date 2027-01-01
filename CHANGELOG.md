@@ -2,6 +2,15 @@
 
 Todas las versiones de WoF - World of Floki, de la mas nueva a la mas vieja. Es el mismo texto que la app muestra en "Novedades".
 
+## 0.100.54
+- Mazmorras y bandas de Rasganorte por dentro: tocá una en el mapa y después Jefes y botín. Ves cada piso con los jefes numerados y qué suelta cada uno, en cada dificultad, con lo que te mejora primero y cada cuánto cae. Las probabilidades son aproximadas.
+- Buscar en el mapa ahora también encuentra objetos: escribís el nombre y te dice qué jefe lo suelta, en qué dificultad y dónde queda.
+- Avisos de jefes propios, en las mazmorras de todo el juego y en las bandas de Rasganorte (también la huida del Rey Exánime y los portales de Valithria): arriba ves lo que viene y en cuántos segundos, y en grande qué tenés que hacer, solo cuando te toca a vos. Si estás subiendo de nivel, solo te pide cortar o quitar algo cuando ya aprendiste cómo. Corrige los tiempos con cada pelea; en las bandas más viejas los aprende solo. Se apaga o se ve una muestra en Interfaz > Pantalla.
+- Una ventana que acomodaste con el editor (el chat, por ejemplo) se puede seguir moviendo con el dedo y queda donde la soltás. Antes volvía sola al lugar del editor.
+- Enemigos cercanos: una fila de fichas con los jugadores enemigos que andan cerca, con su clase, nombre y nivel. Tocás una y lo selecciona, también en combate, y le pone una X que ves solo vos en la ficha, en el marco del objetivo y en su placa. Se mueve con Editar pantalla y se apaga en Interfaz > Pantalla.
+- Qué equipo conviene: en Pícaro Sutileza ya no sugiere hachas, espadas ni otras armas para la mano derecha, porque Emboscada y Puñalada piden daga. En la izquierda las marca solo si de verdad convienen.
+- Las descripciones de los objetos son compactas: usan los dos lados del recuadro, sin renglones vacíos ni datos repetidos, y las de lo equipado ya no se pisan.
+
 ## 0.100.53
 - El maestro de vuelo tiene ventana propia: puntos grandes, lista de destinos con lo que tarda cada uno, y el recorrido y el precio antes de salir.
 - Más ordenado por dentro: las tareas que se repiten comparten un solo reloj.
